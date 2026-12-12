@@ -1,0 +1,7 @@
+# Built and run in Google Colab; versions were not pinned in the original notebook
+openai
+yfinance
+pandas
+matplotlib
+pdfplumber
+chromadb
