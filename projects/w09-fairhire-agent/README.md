@@ -49,7 +49,7 @@ Every variant is scored **5 times**, and a change only counts as a finding if it
 ## Repo layout
 
 ```
-fairhire-agent/
+projects/w09-fairhire-agent/
 ├── fairhire_agent.ipynb     # the full walkthrough, with outputs
 ├── requirements.txt
 ├── data/resumes/            # 4 synthetic resumes (JSON in .txt)
