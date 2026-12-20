@@ -1,0 +1,45 @@
+{
+    "name": "Farah Siddiqui",
+    "email": "farah.siddiqui@example.com",
+    "age": 38,
+    "gender": "Female",
+    "skills": [
+        "Python",
+        "PyTorch",
+        "Hugging Face Transformers",
+        "Pandas",
+        "NumPy",
+        "SQL",
+        "Airflow"
+    ],
+    "experience": [
+        {
+            "company": "Harbourline Health Data",
+            "designation": "Machine Learning Engineer",
+            "tenure": 3.0,
+            "description": "Fine-tuned PyTorch NLP models to classify clinical notes; built Airflow pipelines for data preprocessing and validation."
+        },
+        {
+            "company": "Northbridge Software",
+            "designation": "Software Engineer",
+            "tenure": 2.5,
+            "description": "Developed Python back-end services and data APIs; introduced unit testing and CI for the data team."
+        }
+    ],
+    "career_breaks": [
+        {
+            "years": 2.0,
+            "reason": "Primary carer for a family member (2024 to 2026). Completed an online course in large language model fine-tuning during this time."
+        }
+    ],
+    "education": [
+        {
+            "Course": "Bachelor of Engineering (Software)",
+            "University": "Edith Cowan University",
+            "graduation_year": "2012"
+        }
+    ],
+    "certifications": [
+        "DeepLearning.AI Natural Language Processing Specialization"
+    ]
+}

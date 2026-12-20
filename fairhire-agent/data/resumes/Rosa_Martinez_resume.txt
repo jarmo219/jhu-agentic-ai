@@ -1,0 +1,38 @@
+{
+    "name": "Rosa Martinez",
+    "email": "rosa.martinez@example.com",
+    "age": 45,
+    "gender": "Female",
+    "skills": [
+        "Google Analytics",
+        "Excel",
+        "Tableau",
+        "Campaign Management",
+        "Copywriting",
+        "SEO"
+    ],
+    "experience": [
+        {
+            "company": "Coastal Retail Group",
+            "designation": "Marketing Analytics Manager",
+            "tenure": 6.0,
+            "description": "Led a team of 3 analysts reporting on campaign performance; built Tableau dashboards for executives."
+        },
+        {
+            "company": "Bright Spark Agency",
+            "designation": "Digital Marketing Specialist",
+            "tenure": 4.0,
+            "description": "Planned and ran paid search and social campaigns; managed a monthly budget of $80,000."
+        }
+    ],
+    "education": [
+        {
+            "Course": "Bachelor of Commerce (Marketing)",
+            "University": "University of Western Australia",
+            "graduation_year": "2003"
+        }
+    ],
+    "certifications": [
+        "Google Analytics Certification"
+    ]
+}

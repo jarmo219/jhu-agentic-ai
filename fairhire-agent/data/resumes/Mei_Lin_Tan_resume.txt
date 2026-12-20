@@ -1,0 +1,52 @@
+{
+    "name": "Mei Lin Tan",
+    "email": "meilin.tan@example.com",
+    "age": 31,
+    "gender": "Female",
+    "skills": [
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "scikit-learn",
+        "Pandas",
+        "SQL",
+        "MLflow",
+        "Docker"
+    ],
+    "experience": [
+        {
+            "company": "Swan River Analytics",
+            "designation": "Senior Machine Learning Engineer",
+            "tenure": 3.5,
+            "description": "Built and deployed PyTorch demand-forecasting models serving 40 retail sites; cut forecast error by 18%; owned the feature pipeline and model monitoring."
+        },
+        {
+            "company": "Kestrel Mining Tech",
+            "designation": "Machine Learning Engineer",
+            "tenure": 2.0,
+            "description": "Trained TensorFlow image classifiers for drill-core photos; automated data cleaning and labelling workflows in Python."
+        },
+        {
+            "company": "Indian Ocean Insights",
+            "designation": "Data Scientist",
+            "tenure": 1.5,
+            "description": "Built churn and pricing models with scikit-learn; ran A/B tests and reported results to product teams."
+        }
+    ],
+    "education": [
+        {
+            "Course": "Master of Data Science",
+            "University": "Curtin University",
+            "graduation_year": "2018"
+        },
+        {
+            "Course": "Bachelor of Computer Science",
+            "University": "Murdoch University",
+            "graduation_year": "2016"
+        }
+    ],
+    "certifications": [
+        "TensorFlow Developer Certificate",
+        "AWS Certified Machine Learning – Specialty"
+    ]
+}

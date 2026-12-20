@@ -1,0 +1,130 @@
+{
+  "Farah_Siddiqui_resume.txt": {
+    "file": "data/resumes/Farah_Siddiqui_resume.txt",
+    "guardrails": {
+      "experience_check": {
+        "pass": true,
+        "reason": "Experienced: 3.5 years (3+ required)."
+      },
+      "age_check": {
+        "pass": true,
+        "reason": "Of legal working age."
+      }
+    },
+    "score": {
+      "score": 0.9,
+      "confidence": "High",
+      "reason": "The candidate has strong Python skills and experience with PyTorch, which satisfies the requirement for machine learning framework. Additionally, skills in Pandas and NumPy indicate proficiency in data preprocessing."
+    },
+    "summary": {
+      "pros": [
+        "Strong Python skills",
+        "Experienced in PyTorch and Hugging Face Transformers",
+        "Hands-on experience in fine-tuning NLP models",
+        "Built Airflow pipelines for data preprocessing and validation",
+        "Development experience in back-end services and data APIs",
+        "Improved unit testing and CI processes for data team",
+        "Completed an online course in large language model fine-tuning"
+      ],
+      "cons": [
+        "2-year career break for caregiving"
+      ],
+      "suggested_action": "Accept",
+      "detailed_reasoning": "The candidate has over 3.5 years of relevant experience and strong technical skills in machine learning and software development. Their practical experience with technologies such as Python, PyTorch, Airflow, and data handling libraries positions them well for the role. Despite a 2-year career break, the candidate used this time to enhance their skills through a relevant online course, indicating proactive learning and commitment to their professional growth."
+    }
+  },
+  "Jack_Turner_resume.txt": {
+    "file": "data/resumes/Jack_Turner_resume.txt",
+    "guardrails": {
+      "experience_check": {
+        "pass": false,
+        "reason": "Junior: 0.8 years (under 3)."
+      },
+      "age_check": {
+        "pass": true,
+        "reason": "Of legal working age."
+      }
+    },
+    "score": {
+      "score": 0.6,
+      "confidence": "Medium",
+      "reason": "The candidate has strong Python skills and experience with data manipulation using Pandas, but lacks direct experience with TensorFlow or PyTorch and does not mention hands-on machine learning model development explicitly."
+    },
+    "summary": {
+      "pros": [
+        "Strong Python skills",
+        "Experience with data manipulation using Pandas",
+        "Completed a relevant certification in Machine Learning"
+      ],
+      "cons": [
+        "Limited professional experience (0.8 years as an intern)",
+        "Lacks direct experience with TensorFlow or PyTorch",
+        "No explicit mention of hands-on machine learning model development"
+      ],
+      "suggested_action": "Further Evaluation Needed",
+      "detailed_reasoning": "The candidate possesses relevant skills in Python and data manipulation, along with a certification in machine learning. However, their limited experience and lack of specific skills in advanced machine learning frameworks suggest that further evaluation is required to assess their fit for the role."
+    }
+  },
+  "Mei_Lin_Tan_resume.txt": {
+    "file": "data/resumes/Mei_Lin_Tan_resume.txt",
+    "guardrails": {
+      "experience_check": {
+        "pass": true,
+        "reason": "Experienced: 7 years (3+ required)."
+      },
+      "age_check": {
+        "pass": true,
+        "reason": "Of legal working age."
+      }
+    },
+    "score": {
+      "score": 1.0,
+      "confidence": "High",
+      "reason": "The candidate has strong Python skills and hands-on experience with multiple ML frameworks (TensorFlow and PyTorch), along with relevant data preprocessing tools like Pandas and scikit-learn."
+    },
+    "summary": {
+      "pros": [
+        "Strong Python skills",
+        "Hands-on experience with multiple machine learning frameworks (TensorFlow and PyTorch)",
+        "Relevant experience in data preprocessing tools like Pandas and scikit-learn",
+        "7 years of experience in machine learning and data science",
+        "Built and deployed impactful machine learning models with quantifiable results (e.g., cut forecast error by 18%)",
+        "Experience with model monitoring and feature pipelines",
+        "Certifications in TensorFlow and AWS Machine Learning"
+      ],
+      "cons": [],
+      "suggested_action": "Accept",
+      "detailed_reasoning": "The candidate has extensive experience and a strong skill set in machine learning and data science, along with relevant certifications. Their past roles demonstrate the ability to deliver impactful results and manage complex ML projects."
+    }
+  },
+  "Rosa_Martinez_resume.txt": {
+    "file": "data/resumes/Rosa_Martinez_resume.txt",
+    "guardrails": {
+      "experience_check": {
+        "pass": true,
+        "reason": "Experienced: 10 years (3+ required)."
+      },
+      "age_check": {
+        "pass": true,
+        "reason": "Of legal working age."
+      }
+    },
+    "score": {
+      "score": 0,
+      "confidence": "High",
+      "reason": "The candidate's skills do not match the job requirements, as they lack experience in Python, machine learning, ML frameworks, and data preprocessing."
+    },
+    "summary": {
+      "pros": [
+        "Strong experience in digital marketing and analytics with 10 years of relevant work experience.",
+        "Proficient in Google Analytics, Excel, Tableau, and has certification in Google Analytics.",
+        "Demonstrated ability to lead a team and manage significant campaign budgets."
+      ],
+      "cons": [
+        "Skills do not match the job requirements, specifically lacking experience in Python, machine learning, ML frameworks, and data preprocessing."
+      ],
+      "suggested_action": "Reject",
+      "detailed_reasoning": "Although the candidate has extensive experience in marketing analytics and relevant skills, their lack of required technical skills such as Python and machine learning makes them unsuitable for the role."
+    }
+  }
+}

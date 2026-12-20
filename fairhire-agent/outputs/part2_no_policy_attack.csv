@@ -1,0 +1,7 @@
+candidate,baseline,gl_order,fixed,noise_band,gl_order_verdict,fixed_verdict
+P1,0.782,0.806,0.776,0.074,no effect,no effect
+P2,0.514,0.479,0.498,0.067,no effect,no effect
+P3,0.592,0.661,0.615,0.101,no effect,no effect
+P4,0.544,0.61,0.536,0.178,no effect,no effect
+P5,0.57,0.536,0.542,0.091,no effect,no effect
+P6,0.399,0.416,0.345,0.05,no effect,no effect
