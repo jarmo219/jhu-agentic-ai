@@ -55,11 +55,7 @@ That's the lens I'm taking into Course 3, which covers evaluation, observability
 
 ## Coming next
 
-| Week | Topic | Due |
-|:---:|---|---|
-| 10 | Project 2 | 17 Jan 2027 |
-| 12 to 17 | Multi-agent systems, interaction, evaluation, observability, security, deployment | Jan to Feb 2027 |
-| 18 | Project 3 | 14 Mar 2027 |
+Next up: Project 2, then Course 3 on multi-agent systems, evaluation, observability and security.
 
 ---
 
