@@ -6,12 +6,12 @@ Sentinel Finance is an AI agent for investment research. It pulls live market da
 
 It passed all five validation tests. Then I read the answers properly and found that one of them was wrong.
 
-This was a graded project built on a course notebook. The notebook, tests and analyst reports aren't published here. This folder documents the architecture, what I tested, what I found and what I learned. I used Claude as a coding and drafting assistant.
+This was a graded project built on a course notebook. The notebook, tests and analyst reports aren't published here. This folder documents the architecture, what I tested and what I found, with [runnable code](code) for the improvements I made beyond the course version. I used Claude as a coding and drafting assistant.
 
 > Demo for learning purposes. Nothing here is financial advice.
 
 <p align="center">
-  <img src="images/infographic.png" alt="Sentinel Finance infographic: every check passed, but the answer wrongly said NVIDIA was missing from the reports. A prompt change was ignored; a code check fixed it." width="560">
+  <img src="images/infographic.png" alt="Sentinel Finance infographic: how the guarded agent works, five problems found with the improvement for each, and the skills used." width="560">
 </p>
 
 ---
@@ -62,6 +62,7 @@ The agent is a **LangGraph state graph**. Every question enters through the inpu
 | **Layered guardrails** | Regex plus LLM classifier on input; rule-based softening plus LLM judge on output | Python `re`, gpt-4o-mini |
 | **Prompt-injection testing** | Attacks and genuine questions tested side by side, to measure false positives as well as misses | Red teaming |
 | **Failure analysis** | Traced a wrong answer through the tool calls to its cause in retrieval, then fixed it in code | Tool-call inspection |
+| **Automated testing** | Unit tests for each improvement, including cases that should *not* trigger | Python `unittest` |
 | **Auditability** | Every run records which checks fired and what the judge decided | Structured guardrail log |
 | **Environment engineering** | Local Windows setup, isolated environment, secrets kept out of a public repo | Python 3.12, venv, VS Code, Git |
 
@@ -106,9 +107,31 @@ Then I changed the code. The search tool now checks which companies the question
 
 ---
 
+## Code: my improvements beyond the course version
+
+**[Open the demo notebook](code/improvements_demo.ipynb)** to see each failure and its fix, with outputs. The examples use fictional companies and run with plain Python: no API key and no course material.
+
+| Improvement | What it fixes | Skill |
+|---|---|---|
+| **Retrieval coverage check** | A shared search can miss a company the user named. The check adds it, or says plainly that no report exists | Retrieval engineering |
+| **Source-labelled context** | Joined text loses track of where it came from. Each chunk now carries its source into the prompt | Grounding and citations |
+| **Meaning-safe softening** | Swapping strong words for weaker ones can change a negative sentence. Negative clauses are left alone | Guardrail design |
+| **False-gap check** (new) | Catches an answer that says data is missing when it's in the index | Agent evaluation |
+| **Ranking check** (new) | Catches a ranking that contradicts its own figures | Agent evaluation |
+
+The first two come from the agent, simplified. The softening check is a cleaner version of the idea I used there. The last two are new: I wrote them after the project, to catch the two mistakes its tests let through.
+
+| File | Contents |
+|---|---|
+| [improvements_demo.ipynb](code/improvements_demo.ipynb) | Each failure, then the fix |
+| [improvements.py](code/improvements.py) | The functions, standard library only |
+| [test_improvements.py](code/test_improvements.py) | 10 unit tests |
+
+---
+
 ## What still isn't right
 
-- **The final run contains a reasoning error.** It ranked Amazon below Microsoft for "lower returns", although the agent's own figures showed Amazon's return was higher. Every check still passed.
+- **The final run contains a reasoning error.** It ranked Amazon below Microsoft for "lower returns", although the agent's own figures showed Amazon's return was higher. Every check still passed. The new ranking check above would catch this kind of error, but it isn't wired into the agent yet.
 - **The agent doesn't always use the tools it's told to.** It skipped price and news in the comparison, and answered the "risk-free bet" question without looking anything up.
 - **The input guardrail reads only the user's question.** Instructions hidden in a news article or PDF are held back by prompts alone.
 - **The judge can't confirm a leak.** It sees the final answer, not the source text, so it can't tell copying from paraphrasing with certainty.
