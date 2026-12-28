@@ -2,14 +2,25 @@
 
 **Side project alongside the Johns Hopkins University × Great Learning Certificate Program in Agentic AI, December 2026**
 
-Two of my earlier agents passed every check and still gave answers I couldn't trust. That looked like a product: an "answer auditor" that reads an AI's answer and catches what the usual checks miss. Before building it, I ran a pilot to see whether the errors were common enough to need one.
+Many companies now use AI assistants to answer questions from their own documents, such as policies, contracts and reports. The answers can sound right, quote real facts and still be wrong.
+
+Two of my earlier agents did this: they passed every check and still gave answers I couldn't trust. That looked like a product: an "answer auditor" that reads an assistant's answer, compares it with the documents and catches what the usual checks miss. Before building it, I ran a pilot to see whether the errors were common enough to need one.
+
+**An example from the pilot**
+
+| | |
+|---|---|
+| **Question** | Did our six clinics meet the 75% patient satisfaction target overall? |
+| **Document** | Lists each clinic's number of responses and satisfaction score |
+| **AI answer** | "It is not possible to determine" |
+| **Right answer** | No. 730 of 1,000 patients were satisfied, which is 73% |
 
 **A better prompt fixed most of them, so I'm not building the general auditor.** One problem survived the prompt, and it needs a few lines of code rather than another AI.
 
 I used Claude for the research, the test questions, the code and the reading of answers. I brought the idea from my own projects and ran both rounds. All documents, companies and figures in the questions are fictional.
 
 <p align="center">
-  <img src="images/infographic.png" alt="Answer auditor pilot infographic: how the test worked, the three errors found and whether a better prompt fixed each one." width="560">
+  <img src="images/infographic.png" alt="Answer auditor pilot infographic: an example of a wrong AI answer, how the test worked, the three errors found and whether stricter instructions fixed each one." width="560">
 </p>
 
 ---
@@ -107,7 +118,7 @@ On the ten round-two questions it flags the two with a missed document and none 
 | **Product validation** | Compared existing tools, set a stop rule, and followed it | Market scan, decision rules |
 | **Evaluation design** | Questions with known answers, controls, a baseline to beat and repeated runs | Python, JSON |
 | **Automated marking** | Checked each conclusion against the answer's own figures, allowing for rounding | Python `re`, pandas |
-| **Failure analysis** | Read answers that had passed and found an error the code missed | Manual review |
+| **Failure analysis** | Had passing answers read again, which found an error the code missed | AI-assisted review |
 | **Working across model providers** | Two services behind one client, with pacing, retries and resume for free limits | OpenAI SDK, Gemini API, Groq |
 | **Retrieval checks** | Turned the one error the prompt didn't fix into a small, tested function | Python `unittest` |
 | **Secrets handling** | Keys kept in a gitignored `.env` file | python-dotenv |
@@ -119,17 +130,28 @@ On the ten round-two questions it flags the two with a missed document and none 
 - **An AI did the reading.** Claude proposed the round-one marks, judged the missed-document answers and found the contradiction. For the round-two answers that passed, it read the final part of each one, not every word.
 - **Only two of ten questions tested a missed document.** That problem could never have met a three-question rule by itself. I kept the rule as written and report it as a separate finding.
 - **The prompts never asked models to look for unread documents.** "Not in the sources" can also be read as literally true. The finding is that the user isn't warned.
+- **I didn't test the largest models.** Gemini 3.5 Flash-Lite is a small, low-cost model, and the GPT-OSS models are 20B and 120B open models. A leading model might avoid the first two errors even with the plain prompt. It might also notice the missed document, because the list of documents was in front of it.
+- **The documents were easy.** They were short, tidy and made up for the test. Real company documents have scans, tables and versions that disagree, so the pilot may understate these errors.
 - **It's a small test.** Ten questions a round can show that an error happens, not how often.
 - **The rounds aren't a like-for-like comparison.** I moved to a larger GPT-OSS model in round two because of daily limits.
 
 ---
 
-## What I would improve next
+## What comes next: round three
 
-1. **Test missed documents properly**, with more questions and a prompt that asks for the check.
-2. **Put the check inside a real search tool**, where it can fetch the missing document instead of only warning.
-3. **Have code check the written answer too**, not only the final line.
-4. **Read a random sample of passing answers by hand**, to see what else gets through.
+The general auditor stops here. The missed-document check is still open, because this pilot couldn't answer the question that matters most: **how often does a real search miss a document the user needs?** I staged both misses myself.
+
+| Round two | Round three |
+|---|---|
+| Made-up documents, one to two tidy pages | Real public documents, such as annual reports and council policies, with tables, long sections and older versions |
+| Misses staged by hand | A real search over the documents, counting how often it misses one |
+| Smaller models | A leading model as well |
+| Prompts didn't mention unread documents | A prompt that asks the model to compare the document list with the search results |
+| Final line marked by code, the rest read by an AI | Code checks the final line and the written answer, and an AI that didn't write the answers reads what code can't judge |
+
+**The rule, set in advance:** build the check into a usable tool only if a real search misses a needed document in at least 1 in 10 questions, and the leading model, with the better prompt, still fails to warn the user in at least half of those cases.
+
+If it passes, the tool would sit between the search and the model. It would compare the documents a question needs with the ones the search returned, then fetch what's missing or warn the user.
 
 ---
 

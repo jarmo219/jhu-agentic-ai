@@ -14,7 +14,7 @@ I work in strategic partnerships and go-to-market, most recently helping generat
 | 8 | [**LexAgent**](projects/w08-lexagent) | A ReAct agent that answers New York rental-law questions, with its tools served over MCP and an evaluation layer on top | The agent passed every process check and still gave an ungrounded answer | LangGraph, MCP, RAG, GPT-4o judge |
 | 9 | [**FAIRHire**](projects/w09-fairhire-agent) | A resume-screening agent with guardrails and privacy controls, stress-tested with bias probes and prompt injection | LLM noise (up to 0.20) was bigger than every bias effect I tested for | smolagents, counterfactual testing, red teaming |
 | 10 | [**Sentinel Finance**](projects/w10-sentinel-finance) | An investment-research agent with two-layer guardrails on both input and output, and an audit log | It passed every check with a wrong answer. Changing the prompt didn't fix it; changing the code did | LangGraph, MCP, RAG, guardrails |
-| Side project | [**Answer auditor pilot**](projects/answer-auditor-pilot) | Tests whether AI answers go wrong often enough to need a checking tool, before building one | A better prompt fixed two of three error types. The third needs a few lines of code, not another AI | Evaluation design, Gemini, GPT-OSS, automated marking |
+| Side project | [**Answer auditor pilot**](projects/answer-auditor-pilot) | Tests how often AI assistants give wrong answers from a company's own documents, to decide whether a checking tool is worth building | A better prompt fixed two of three error types. The third needs a few lines of code, not another AI | Evaluation design, Gemini, GPT-OSS, automated marking |
 
 <table>
   <tr>
