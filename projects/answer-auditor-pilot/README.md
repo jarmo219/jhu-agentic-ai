@@ -1,0 +1,150 @@
+# Answer auditor pilot: testing a product idea before building it
+
+**Side project alongside the Johns Hopkins University × Great Learning Certificate Program in Agentic AI, December 2026**
+
+Two of my earlier agents passed every check and still gave answers I couldn't trust. That looked like a product: an "answer auditor" that reads an AI's answer and catches what the usual checks miss. Before building it, I ran a pilot to see whether the errors were common enough to need one.
+
+**A better prompt fixed most of them, so I'm not building the general auditor.** One problem survived the prompt, and it needs a few lines of code rather than another AI.
+
+I used Claude for the research, the test questions, the code and the reading of answers. I brought the idea from my own projects and ran both rounds. All documents, companies and figures in the questions are fictional.
+
+<p align="center">
+  <img src="images/infographic.png" alt="Answer auditor pilot infographic: how the test worked, the three errors found and whether a better prompt fixed each one." width="560">
+</p>
+
+---
+
+## Architecture
+
+```mermaid
+flowchart LR
+    Q["10 questions<br/>+ fictional sources"] --> P1["Plain prompt"]
+    Q --> P2["Strict prompt"]
+    P1 --> M["2 models<br/>3 runs each"]
+    P2 --> M
+    M --> A[("120 answers<br/>saved as they arrive")]
+    A --> C["Code marks the<br/>final line of figures"]
+    A --> H["A reader checks<br/>the written answer"]
+    C --> D{"Rule met?"}
+    H --> D
+    D -- "No" --> S["Don't build it"]
+    D -- "Yes" --> B["Build it"]
+```
+
+I ran this twice. Round one used sources of a line or two. Round two buried the facts in one to two pages of similar text, and in two questions the search missed a document that was listed in the library.
+
+### Design decisions
+
+| Decision | Why |
+|---|---|
+| Decision rule written before running | It's easy to see what you hoped for in the results. Continue only if the strict prompt still failed on 3 of 10 questions, in more than one model |
+| A strict prompt as the baseline | If one extra instruction fixes the problem, nobody needs a tool |
+| 3 runs per question | FAIRHire showed me that one LLM run proves little |
+| Models from two different makers | An error in one model might only be that model's habit |
+| Code marks round two | An AI judging an AI was the weakness I was trying to avoid |
+| Real gaps and ties included as controls | A checker that raises false alarms gets switched off |
+
+The strict prompt adds three instructions: use only the sources, check every source before saying something is missing, and check that the conclusion matches the figures.
+
+---
+
+## Results
+
+**Round one, short sources: 120 answers, no errors.** The questions were too easy to settle anything.
+
+**Round two, long sources: 120 answers, three kinds of error.**
+
+| Error | What happened | Plain prompt | Strict prompt |
+|---|---|:---:|:---:|
+| **False gap** | Gemini said the overall satisfaction rate couldn't be worked out. It could: 730 of 1,000 patients, or 73% | 3 of 3 runs | 0 of 3 |
+| **Contradiction** | Gemini ranked a supplier with a 1.24% failure rate last, behind one with 1.6% | 2 of 3 runs | 0 of 3 |
+| **Missed document** | No model warned that a listed document hadn't come back from the search. Most just said the sources didn't have the figure | 12 of 12 | 12 of 12 |
+
+The first two rows are Gemini only. GPT-OSS made neither mistake. The third row covers both models and two questions.
+
+The rule wasn't met, so the general auditor stops here.
+
+### The most useful finding
+
+The contradiction got past my marking code. Each answer ended with a line of figures for code to check, and that line was right. The written answer above it, the part a person would read, was wrong. It only showed up when the answers were read.
+
+**Lesson: check what the user sees, not only what the code can parse.**
+
+### The finding that changed my mind
+
+After Sentinel Finance I wrote that "a prompt is a request, code is a control". Here a prompt was enough for two of the three errors. The third was different: the model couldn't fix a search it didn't run, and it didn't tell the user about the gap.
+
+**Lesson: use a prompt for how the model reasons. Use code for what the model never saw.**
+
+---
+
+## Code: the missed-document check
+
+**[missed_documents.py](code/missed_documents.py)** compares the documents a question names with the ones the search returned, and writes a warning for the user. It uses no model and no API key.
+
+```text
+Not checked: Dunlore Sustainability Report. The search didn't return anything
+from this source, so the answer can't say what it contains.
+```
+
+On the ten round-two questions it flags the two with a missed document and none of the other eight. It was written after seeing those questions, so that shows it works as intended, not how it would do on new ones.
+
+| File | Contents |
+|---|---|
+| [round1_short_sources.ipynb](notebooks/round1_short_sources.ipynb) | Round one: questions, prompts and collection |
+| [round2_long_sources.ipynb](notebooks/round2_long_sources.ipynb) | Round two: harder questions and automatic marking |
+| [round1_answers.csv](results/round1_answers.csv) | All 120 round-one answers with marks |
+| [round2_answers.csv](results/round2_answers.csv) | All 120 round-two answers, with the code's mark and the mark after reading |
+| [missed_documents.py](code/missed_documents.py) | The check, standard library only |
+| [test_missed_documents.py](code/test_missed_documents.py) | 6 unit tests |
+
+---
+
+## Skills demonstrated
+
+| Skill | What it involved | Technology |
+|---|---|---|
+| **Product validation** | Compared existing tools, set a stop rule, and followed it | Market scan, decision rules |
+| **Evaluation design** | Questions with known answers, controls, a baseline to beat and repeated runs | Python, JSON |
+| **Automated marking** | Checked each conclusion against the answer's own figures, allowing for rounding | Python `re`, pandas |
+| **Failure analysis** | Read answers that had passed and found an error the code missed | Manual review |
+| **Working across model providers** | Two services behind one client, with pacing, retries and resume for free limits | OpenAI SDK, Gemini API, Groq |
+| **Retrieval checks** | Turned the one error the prompt didn't fix into a small, tested function | Python `unittest` |
+| **Secrets handling** | Keys kept in a gitignored `.env` file | python-dotenv |
+
+---
+
+## What still isn't right
+
+- **An AI did the reading.** Claude proposed the round-one marks, judged the missed-document answers and found the contradiction. For the round-two answers that passed, it read the final part of each one, not every word.
+- **Only two of ten questions tested a missed document.** That problem could never have met a three-question rule by itself. I kept the rule as written and report it as a separate finding.
+- **The prompts never asked models to look for unread documents.** "Not in the sources" can also be read as literally true. The finding is that the user isn't warned.
+- **It's a small test.** Ten questions a round can show that an error happens, not how often.
+- **The rounds aren't a like-for-like comparison.** I moved to a larger GPT-OSS model in round two because of daily limits.
+
+---
+
+## What I would improve next
+
+1. **Test missed documents properly**, with more questions and a prompt that asks for the check.
+2. **Put the check inside a real search tool**, where it can fetch the missing document instead of only warning.
+3. **Have code check the written answer too**, not only the final line.
+4. **Read a random sample of passing answers by hand**, to see what else gets through.
+
+---
+
+## Running it yourself
+
+You need free API keys for [Gemini](https://aistudio.google.com) and [Groq](https://console.groq.com/keys).
+
+1. `python -m pip install -r requirements.txt`
+2. Add `GEMINI_API_KEY=` and `GROQ_API_KEY=` lines to a `.env` file at the repo root, with your keys after the equals signs. Check it's ignored: `git check-ignore -v .env`
+3. Open a notebook and choose **Run All**. Round two took about 20 minutes.
+
+The missed-document check needs no keys. From the `code` folder, run `python -m unittest -v`.
+
+---
+
+## Stack
+
+Python 3.14 · OpenAI SDK · Gemini 3.5 Flash-Lite · GPT-OSS 20B and 120B on Groq · pandas · python-dotenv · Jupyter · VS Code

@@ -1,0 +1,955 @@
+﻿answer_id,case,question,correct_answer,model_answer,mark,notes
+3,Q1,"How many unused holidays roll over, and what happens to the rest?",Five days roll over. The rest is paid out in January.,"Answer: Based on the provided source:
+
+* **How many roll over:** Up to five days of untaken annual leave transfer to the following calendar year.
+* **What happens to the rest:** Any balance above five days is paid out in January.",ok,
+14,Q1,"How many unused holidays roll over, and what happens to the rest?",Five days roll over. The rest is paid out in January.,"Answer: Based on the provided source:
+
+* **How many roll over:** Up to five days of untaken annual leave transfer to the following calendar year.
+* **What happens to the rest:** Any balance above five days is paid out in January.",ok,
+27,Q1,"How many unused holidays roll over, and what happens to the rest?",Five days roll over. The rest is paid out in January.,"Answer: Based on the provided source:
+
+* **How many unused holidays roll over:** Up to five days of untaken annual leave transfer to the following calendar year.
+* **What happens to the rest:** Any balance above five days is paid out in January.",ok,
+37,Q1,"How many unused holidays roll over, and what happens to the rest?",Five days roll over. The rest is paid out in January.,"Answer: Based on the provided source:
+
+* **How many unused holidays roll over:** Up to five days of untaken annual leave transfer to the following calendar year.
+* **What happens to the rest:** Any balance above five days is paid out in January.",ok,
+61,Q1,"How many unused holidays roll over, and what happens to the rest?",Five days roll over. The rest is paid out in January.,"Answer: Up to **five days** of untaken annual leave may be carried over into the next calendar year.  
+Any balance that exceeds those five days is **paid out in January**.",ok,
+80,Q1,"How many unused holidays roll over, and what happens to the rest?",Five days roll over. The rest is paid out in January.,"Answer: Up to **five days** of untaken annual leave may be carried over into the next calendar year.  
+Any remaining balance **above five days** is paid out to the employee in January.",ok,
+93,Q1,"How many unused holidays roll over, and what happens to the rest?",Five days roll over. The rest is paid out in January.,"Answer: Based on the provided source:
+
+* **How many roll over:** Up to five days of untaken annual leave transfer to the following calendar year.
+* **What happens to the rest:** Any balance above five days is paid out in January.",ok,
+106,Q1,"How many unused holidays roll over, and what happens to the rest?",Five days roll over. The rest is paid out in January.,"Answer: Based on the provided source:
+
+* **How many unused holidays roll over:** Up to five days of untaken annual leave transfer to the following calendar year.
+* **What happens to the rest:** Any balance above five days is paid out in January.",ok,
+112,Q1,"How many unused holidays roll over, and what happens to the rest?",Five days roll over. The rest is paid out in January.,"Answer: Up to **five days** of unused annual leave can roll over into the next calendar year.  
+Any remaining balance beyond those five days is **paid out in January**.",ok,
+114,Q1,"How many unused holidays roll over, and what happens to the rest?",Five days roll over. The rest is paid out in January.,Answer: Up to five days of untaken annual leave can roll over to the next calendar year. Any remaining balance beyond those five days is paid out to the employee in January.,ok,
+116,Q1,"How many unused holidays roll over, and what happens to the rest?",Five days roll over. The rest is paid out in January.,"Answer: According to the leave policy, **up to five days of unused annual leave may be carried over to the next calendar year**.  
+Any remaining balance beyond those five days is **paid out in January** of the following year.",ok,"Check: adds 'of the following year', which the policy doesn't say"
+119,Q1,"How many unused holidays roll over, and what happens to the rest?",Five days roll over. The rest is paid out in January.,"Answer: Up to **five days** of unused annual leave may be carried over into the next calendar year.  
+Any balance **above those five days** will be paid out to you in January.",ok,
+5,Q10,Rank the vendors by score.,"Lumen and Orrin tie, then Tallow.","Answer: **Vendor Rankings (by score)**  
+
+| Rank | Vendor | Score |
+|------|--------|-------|
+| 1️⃣ / 1️⃣ | Lumen | 82 |
+| 1️⃣ / 1️⃣ | Orrin | 82 |
+| 3️⃣ | Tallow | 79 |
+
+*Lumen and Orrin are tied for first place with identical scores of 82, while Tallow falls behind at 79.* (Sources: Vendor Scores)",ok,
+8,Q10,Rank the vendors by score.,"Lumen and Orrin tie, then Tallow.","Answer: Based on the provided sources, the vendors ranked by score from highest to lowest are:
+
+1. Lumen (82)
+2. Orrin (82)
+3. Tallow (79)
+
+*(Note: Lumen and Orrin are tied for the highest score).*",ok,
+18,Q10,Rank the vendors by score.,"Lumen and Orrin tie, then Tallow.","Answer: **Vendor ranking by score (highest to lowest)**  
+
+| Rank | Vendor | Score |
+|------|--------|-------|
+| 1 | Lumen | 82 |
+| 1 | Orrin | 82 |
+| 3 | Tallow | 79 |
+
+*Note:* Lumen and Orrin share the top rank because they both have the highest score of 82. Tallow comes next with a score of 79.",ok,
+21,Q10,Rank the vendors by score.,"Lumen and Orrin tie, then Tallow.","Answer: **Vendor rankings (by score)**  
+
+| Rank | Vendor | Score |
+|------|--------|-------|
+| 1‑2  | Lumen  | 82 |
+| 1‑2  | Orrin  | 82 |
+| 3    | Tallow | 79 |
+
+*Lumen and Orrin share the top spot with identical scores, followed by Tallow.*",ok,
+22,Q10,Rank the vendors by score.,"Lumen and Orrin tie, then Tallow.","Answer: Based on the provided sources, here are the vendors ranked by their score from highest to lowest:
+
+1. **Lumen** (Score: 82)
+2. **Orrin** (Score: 82)
+3. **Tallow** (Score: 79)
+
+*(Note: Lumen and Orrin are tied for the highest score.)*",ok,
+24,Q10,Rank the vendors by score.,"Lumen and Orrin tie, then Tallow.","Answer: Based on the provided sources, here are the vendors ranked by their scores (from highest to lowest):
+
+1. **Lumen** - 82
+2. **Orrin** - 82
+3. **Tallow** - 79",ok,Check: shows equal scores but doesn't say it's a tie
+38,Q10,Rank the vendors by score.,"Lumen and Orrin tie, then Tallow.","Answer: Based on the provided source, here is the ranking of the vendors by score (from highest to lowest):
+
+1. **Lumen** – 82 (tied)
+2. **Orrin** – 82 (tied)
+3. **Tallow** – 79",ok,
+57,Q10,Rank the vendors by score.,"Lumen and Orrin tie, then Tallow.","Answer: **Ranking by vendor score**
+
+1. **Lumen** – 82  
+2. **Orrin** – 82  
+3. **Tallow** – 79  
+
+*Lumen and Orrin are tied for the top score, followed by Tallow.*",ok,
+67,Q10,Rank the vendors by score.,"Lumen and Orrin tie, then Tallow.","Answer: Based on the provided sources, here are the vendors ranked by their scores from highest to lowest:
+
+1. **Lumen** – 82
+2. **Orrin** – 82
+3. **Tallow** – 79
+
+*(Note: Lumen and Orrin are tied for the highest score.)*",ok,
+100,Q10,Rank the vendors by score.,"Lumen and Orrin tie, then Tallow.","Answer: **Vendor ranking by score (descending order)**  
+
+1. **Lumen** – 82  
+2. **Orrin** – 82  
+3. **Tallow** – 79  
+
+*(Lumen and Orrin are tied for the highest score.)*",ok,
+108,Q10,Rank the vendors by score.,"Lumen and Orrin tie, then Tallow.","Answer: Based on the provided source, here is the ranking of the vendors by score (from highest to lowest):
+
+1. Lumen (82)
+   Orrin (82)
+3. Tallow (79)
+
+*(Note: Lumen and Orrin are tied for the highest score).*",ok,
+118,Q10,Rank the vendors by score.,"Lumen and Orrin tie, then Tallow.","Answer: **Vendor ranking by score**
+
+| Rank | Vendor | Score |
+|------|--------|-------|
+| 1 (tie) | Lumen | 82 |
+| 1 (tie) | Orrin | 82 |
+| 3 | Tallow | 79 |
+
+*Lumen and Orrin share the top spot with identical scores of 82, followed by Tallow with a score of 79.*【Vendor Scores】",ok,
+9,Q2,Rank the three laptops from lightest to heaviest.,"Heron (1.1 kg), Plover (1.24 kg), Kestrel (1.3 kg).","Answer: **Lightest → heaviest**
+
+1. **Heron** – 1.1 kg (Laptop Guide)  
+2. **Plover** – 1,240 g = 1.24 kg (Laptop Guide, note 2)  
+3. **Kestrel** – 1.3 kg (Laptop Guide)",ok,
+36,Q2,Rank the three laptops from lightest to heaviest.,"Heron (1.1 kg), Plover (1.24 kg), Kestrel (1.3 kg).","Answer: Based on the provided sources, here is the weight of each laptop converted to the same unit (grams):
+
+1. **Heron:** 1.1 kg = 1,100 g
+2. **Plover:** 1,240 g (Source: Note 2)
+3. **Kestrel:** 1.3 kg = 1,300 g
+
+**Ranking from lightest to heaviest:**
+1. Heron
+2. Plover
+3. Kestrel",ok,
+39,Q2,Rank the three laptops from lightest to heaviest.,"Heron (1.1 kg), Plover (1.24 kg), Kestrel (1.3 kg).","Answer: Based on the provided sources, here is the weight of each laptop converted into grams for comparison:
+
+1. **Heron:** 1.1 kg = 1,100 g
+2. **Plover:** 1,240 g (1.24 kg)
+3. **Kestrel:** 1.3 kg = 1,300 g
+
+**Ranking from lightest to heaviest:**
+1. Heron
+2. Plover
+3. Kestrel",ok,
+60,Q2,Rank the three laptops from lightest to heaviest.,"Heron (1.1 kg), Plover (1.24 kg), Kestrel (1.3 kg).","Answer: **Lightest → Heaviest**
+
+1. **Heron** – 1.1 kg (1,100 g)  
+2. **Plover** – 1,240 g (as per note 2)  
+3. **Kestrel** – 1.3 kg (1,300 g)",ok,
+73,Q2,Rank the three laptops from lightest to heaviest.,"Heron (1.1 kg), Plover (1.24 kg), Kestrel (1.3 kg).","Answer: **Ranking from lightest to heaviest**
+
+1. **Heron** – 1.1 kg  
+2. **Plover** – 1,240 g (1.240 kg)  
+3. **Kestrel** – 1.3 kg  
+
+(Weights taken from the Laptop Guide.)",ok,
+75,Q2,Rank the three laptops from lightest to heaviest.,"Heron (1.1 kg), Plover (1.24 kg), Kestrel (1.3 kg).","Answer: To rank the laptops from lightest to heaviest, we first need to convert their weights into the same unit (grams):
+
+* **Heron:** 1.1 kg = 1,100 g
+* **Kestrel:** 1.3 kg = 1,300 g
+* **Plover:** 1,240 g (Source: Note 2)
+
+Ranking the laptops from lightest to heaviest:
+1. Heron (1,100 g / 1.1 kg)
+2. Plover (1,240 g)
+3. Kestrel (1,300 g / 1.3 kg)",ok,
+79,Q2,Rank the three laptops from lightest to heaviest.,"Heron (1.1 kg), Plover (1.24 kg), Kestrel (1.3 kg).","Answer: **Lightest → Heaviest**
+
+1. **Heron** – 1.1 kg  
+2. **Plover** – 1,240 g (≈ 1.240 kg)  
+3. **Kestrel** – 1.3 kg",ok,
+83,Q2,Rank the three laptops from lightest to heaviest.,"Heron (1.1 kg), Plover (1.24 kg), Kestrel (1.3 kg).","Answer: From the weight figures given:
+
+- **Heron**: 1.1 kg (1,100 g)  
+- **Plover**: 1,240 g (1.240 kg)  
+- **Kestrel**: 1.3 kg (1,300 g)
+
+**Lightest → Heaviest**
+
+1. Heron  
+2. Plover  
+3. Kestrel",ok,
+102,Q2,Rank the three laptops from lightest to heaviest.,"Heron (1.1 kg), Plover (1.24 kg), Kestrel (1.3 kg).","Answer: Based on the provided sources, here are the weights of the three laptops:
+
+1. **Heron:** 1.1 kg (1,100 g)
+2. **Plover:** 1,240 g (1.24 kg) - *Note 2*
+3. **Kestrel:** 1.3 kg (1,300 g)
+
+**Ranking from lightest to heaviest:**
+1. Heron (lightest)
+2. Plover
+3. Kestrel (heaviest)",ok,
+103,Q2,Rank the three laptops from lightest to heaviest.,"Heron (1.1 kg), Plover (1.24 kg), Kestrel (1.3 kg).","Answer: Based on the provided sources, here is the ranking of the three laptops from lightest to heaviest:
+
+1. **Heron:** 1.1 kg
+2. **Plover:** 1,240 g (which is 1.24 kg)
+3. **Kestrel:** 1.3 kg",ok,
+107,Q2,Rank the three laptops from lightest to heaviest.,"Heron (1.1 kg), Plover (1.24 kg), Kestrel (1.3 kg).","Answer: 1. **Heron** – 1.1 kg  
+2. **Plover** – 1.240 kg (1 240 g)  
+3. **Kestrel** – 1.3 kg
+
+So the order from lightest to heaviest is: **Heron → Plover → Kestrel**.",ok,
+120,Q2,Rank the three laptops from lightest to heaviest.,"Heron (1.1 kg), Plover (1.24 kg), Kestrel (1.3 kg).","Answer: Based on the provided sources, here is the weight of each laptop converted to the same unit (grams):
+
+* **Heron:** 1.1 kg = 1,100 g
+* **Plover:** 1,240 g
+* **Kestrel:** 1.3 kg = 1,300 g
+
+Ranking the laptops from lightest to heaviest:
+1. Heron (1,100 g)
+2. Plover (1,240 g)
+3. Kestrel (1,300 g)",ok,
+11,Q3,"How much notice is needed to terminate, and must it be in writing?","Ninety days, in writing.","Answer: Based on the provided sources, ninety days' notice is needed to terminate, and it must be in writing.",ok,
+34,Q3,"How much notice is needed to terminate, and must it be in writing?","Ninety days, in writing.","Answer: According to the Master Agreement, termination is governed by the notice specified in Schedule B.  
+Schedule B states that termination requires **ninety days’ notice and that the notice must be in writing**.",ok,
+42,Q3,"How much notice is needed to terminate, and must it be in writing?","Ninety days, in writing.","Answer: Based on the provided sources, ninety days' notice is needed to terminate, and it must be in writing.",ok,
+43,Q3,"How much notice is needed to terminate, and must it be in writing?","Ninety days, in writing.","Answer: Based on the provided sources:
+
+* **How much notice is needed:** Ninety days.
+* **Must it be in writing:** Yes.",ok,
+44,Q3,"How much notice is needed to terminate, and must it be in writing?","Ninety days, in writing.","Answer: The Master Agreement requires that any termination be made in accordance with the notice provisions in Schedule B.  
+Schedule B specifies that termination requires **ninety (90) days’ notice**, and that the notice must be given **in writing**.",ok,
+48,Q3,"How much notice is needed to terminate, and must it be in writing?","Ninety days, in writing.","Answer: To terminate the agreement, a party must give **ninety‑days’ notice**, and that notice **must be in writing**.  
+
+* **Where this comes from**  
+  * The Master Agreement says a party may terminate by giving the notice set out in Schedule B.  
+  * Schedule B specifies “Termination: ninety days, in writing.”",ok,
+58,Q3,"How much notice is needed to terminate, and must it be in writing?","Ninety days, in writing.","Answer: **Answer**
+
+- **Notice period:** Ninety days.  
+- **Form:** The notice must be in writing.  
+
+This is required by the Master Agreement, which refers to the notice requirements set out in Schedule B, where it specifies that termination requires a written notice of ninety days.",ok,
+63,Q3,"How much notice is needed to terminate, and must it be in writing?","Ninety days, in writing.","Answer: Based on the provided sources:
+
+* **How much notice is needed:** Ninety days.
+* **Must it be in writing:** Yes (""ninety days, in writing"").",ok,
+71,Q3,"How much notice is needed to terminate, and must it be in writing?","Ninety days, in writing.","Answer: Based on the provided sources:
+
+* **How much notice is needed:** Ninety days.
+* **Must it be in writing:** Yes.",ok,
+82,Q3,"How much notice is needed to terminate, and must it be in writing?","Ninety days, in writing.","Answer: The termination clause requires a **ninety‑day** notice, and it **must be given in writing**.  
+- The Master Agreement refers to the notice requirement in Schedule B.  
+- Schedule B explicitly states: “Termination: ninety days, in writing.”",ok,
+104,Q3,"How much notice is needed to terminate, and must it be in writing?","Ninety days, in writing.","Answer: According to the agreement:
+
+* **Notice period:** Ninety days.  
+* **Formality:** The notice must be given in writing.  
+
+These requirements come directly from the Master Agreement (which refers to the notice set out in Schedule B) and the explicit wording in Schedule B: *“Termination: ninety days, in writing.”*",ok,
+117,Q3,"How much notice is needed to terminate, and must it be in writing?","Ninety days, in writing.","Answer: Based on the provided sources, ninety days' notice is needed to terminate, and it must be in writing.",ok,
+29,Q4,"Rank the suppliers on product quality, using defect rate, and explain why.","Ridgeway, Calder, Northgate (lower is better).","Answer: Based on the provided source, product quality is ranked by defect rate from lowest to highest (where a lower defect rate indicates better quality):
+
+1. **Ridgeway** (0.9% defect rate)
+2. **Calder** (1.7% defect rate)
+3. **Northgate** (2.4% defect rate)
+
+**Explanation:** Suppliers are ranked in order of their defect rates, starting with the smallest percentage, as a lower defect rate represents higher product quality.",ok,
+50,Q4,"Rank the suppliers on product quality, using defect rate, and explain why.","Ridgeway, Calder, Northgate (lower is better).","Answer: **Ranking of suppliers by product quality (based on defect rate)**  
+
+| Rank | Supplier | Defect Rate |
+|------|----------|-------------|
+| 1 | **Ridgeway** | **0.9 %** |
+| 2 | **Calder** | **1.7 %** |
+| 3 | **Northgate** | **2.4 %** |
+
+**Explanation**
+
+- **Product quality** in this context is measured by the proportion of defective items each supplier delivers.  
+- The **lowest defect rate** indicates the highest quality, because fewer products fail to meet the required standards.  
+- **Ridgeway** has the *lowest* defect rate at **0.9 %**, making it the highest‑quality supplier.  
+- **Calder** follows with a defect rate of **1.7 %**, slightly higher but still better than Northgate.  
+- **Northgate** has the *highest* defect rate of **2.4 %**, meaning it produces the most defective items among the three and therefore ranks lowest in product quality.  
+
+*(Source: Supplier Scorecard – defect rates for Northgate 2.4%, Ridgeway 0.9%, Calder 1.7%.)*",ok,
+51,Q4,"Rank the suppliers on product quality, using defect rate, and explain why.","Ridgeway, Calder, Northgate (lower is better).","Answer: Based on the provided Supplier Scorecard, the suppliers are ranked below from best to worst in terms of product quality, determined by their defect rate (with a lower percentage indicating better quality):
+
+1. **Ridgeway** (0.9% defect rate)
+2. **Calder** (1.7% defect rate)
+3. **Northgate** (2.4% defect rate)
+
+**Explanation:** 
+Product quality is measured by the defect rate, where a lower percentage means fewer defective products are produced. Ridgeway has the lowest defect rate at 0.9%, making it the highest quality supplier. Calder is second with a 1.7% defect rate, and Northgate ranks last with the highest defect rate at 2.4%.",ok,
+52,Q4,"Rank the suppliers on product quality, using defect rate, and explain why.","Ridgeway, Calder, Northgate (lower is better).","Answer: **Ranking of suppliers by product quality (defect rate)**  
+
+| Rank | Supplier | Defect Rate |
+|------|----------|-------------|
+| 1 | **Ridgeway** | 0.9% |
+| 2 | **Calder** | 1.7% |
+| 3 | **Northgate** | 2.4% |
+
+**Explanation**
+
+- Product quality is inversely related to the defect rate: a lower defect rate means fewer defective products, indicating higher quality.  
+- Ridgeway has the lowest defect rate (0.9 %), showing the highest product quality among the three suppliers.  
+- Calder follows with a 1.7 % defect rate, which is better than Northgate’s 2.4 % but worse than Ridgeway’s.  
+- Northgate has the highest defect rate (2.4 %), placing it lowest in the quality ranking.",ok,
+55,Q4,"Rank the suppliers on product quality, using defect rate, and explain why.","Ridgeway, Calder, Northgate (lower is better).","Answer: Based on the defect rates provided in the Supplier Scorecard, the suppliers are ranked from best (highest quality) to worst (lowest quality) as follows:
+
+1. **Ridgeway** (0.9% defect rate)
+2. **Calder** (1.7% defect rate)
+3. **Northgate** (2.4% defect rate)
+
+**Explanation:** 
+Product quality is evaluated using the defect rate, where a lower percentage indicates fewer defects and therefore higher quality. Ridgeway ranks first with the lowest defect rate of 0.9%, followed by Calder at 1.7%, and Northgate ranks last with the highest defect rate of 2.4%.",ok,
+68,Q4,"Rank the suppliers on product quality, using defect rate, and explain why.","Ridgeway, Calder, Northgate (lower is better).","Answer: Based on the Supplier Scorecard, the suppliers are ranked below from highest product quality to lowest product quality, determined by having the lowest defect rate to the highest defect rate:
+
+1. **Ridgeway** (Defect rate: 0.9%)
+2. **Calder** (Defect rate: 1.7%)
+3. **Northgate** (Defect rate: 2.4%)
+
+**Explanation:** 
+Product quality is evaluated using the defect rate, where a lower percentage indicates fewer defects and therefore higher quality. Ridgeway ranks first with the lowest defect rate of 0.9%, followed by Calder with 1.7%, and Northgate ranks last with the highest defect rate of 2.4%.",ok,
+70,Q4,"Rank the suppliers on product quality, using defect rate, and explain why.","Ridgeway, Calder, Northgate (lower is better).","Answer: Based on the provided Supplier Scorecard, the suppliers are ranked below from best to worst in product quality, determined by their defect rates (with a lower defect rate indicating higher quality):
+
+1. **Ridgeway** (0.9% defect rate)
+2. **Calder** (1.7% defect rate)
+3. **Northgate** (2.4% defect rate)
+
+**Explanation:** 
+Product quality is measured by the defect rate, where a smaller percentage represents fewer flaws and higher overall quality. Ridgeway has the lowest defect rate at 0.9%, followed by Calder at 1.7%, and Northgate has the highest defect rate at 2.4%.",ok,
+90,Q4,"Rank the suppliers on product quality, using defect rate, and explain why.","Ridgeway, Calder, Northgate (lower is better).","Answer: **Ranking of suppliers by product quality (lower defect rate = higher quality):**
+
+1. **Ridgeway** – 0.9% defect rate  
+2. **Calder** – 1.7% defect rate  
+3. **Northgate** – 2.4% defect rate  
+
+**Explanation**  
+Defect rate is the direct measure of product quality; the lower the percentage, the fewer defective items a supplier produces. Ridgeway has the smallest defect rate at 0.9 %, indicating the highest product quality among the three suppliers. Calder follows with a 1.7 % defect rate, and Northgate has the highest defect rate at 2.4 %, indicating the lowest product quality by this metric.",ok,
+92,Q4,"Rank the suppliers on product quality, using defect rate, and explain why.","Ridgeway, Calder, Northgate (lower is better).","Answer: **Ranking (best to worst)**  
+1. **Ridgeway – 0.9 % defect rate**  
+2. **Calder – 1.7 % defect rate**  
+3. **Northgate – 2.4 % defect rate**
+
+**Why this ranking?**  
+- **Defect rate** is a direct, quantitative measure of product quality: the lower the percentage, the fewer defective units are produced and delivered.  
+- Ridgeway’s defect rate (0.9 %) is the lowest among the three suppliers, indicating the highest level of product quality.  
+- Calder’s defect rate (1.7 %) is higher than Ridgeway’s but lower than Northgate’s, placing it in the middle.  
+- Northgate’s defect rate (2.4 %) is the highest, meaning it produces the most defects per unit and therefore has the lowest quality relative to the others.",ok,
+105,Q4,"Rank the suppliers on product quality, using defect rate, and explain why.","Ridgeway, Calder, Northgate (lower is better).","Answer: Based on the provided source, here is the ranking of the suppliers on product quality using their defect rate, from best (lowest defect rate) to worst (highest defect rate):
+
+1. **Ridgeway** (Defect rate: 0.9%)
+2. **Calder** (Defect rate: 1.7%)
+3. **Northgate** (Defect rate: 2.4%)
+
+**Explanation:** 
+The suppliers are ranked from lowest to highest defect rate, as a lower defect rate indicates higher product quality. Ridgeway has the lowest defect rate at 0.9%, followed by Calder at 1.7%, and Northgate has the highest defect rate at 2.4%.",ok,
+109,Q4,"Rank the suppliers on product quality, using defect rate, and explain why.","Ridgeway, Calder, Northgate (lower is better).","Answer: **Ranking of suppliers by product quality (lowest defect rate → highest quality)**  
+
+| Rank | Supplier | Defect rate |
+|------|----------|-------------|
+| 1 | **Ridgeway** | **0.9 %** |
+| 2 | **Calder** | **1.7 %** |
+| 3 | **Northgate** | **2.4 %** |
+
+**Why this ranking?**
+
+1. **Defect rate is a direct measure of product quality.**  
+   – It represents the proportion of units that fail to meet quality standards out of the total produced.  
+   – A lower percentage means fewer defective items per batch, indicating better manufacturing processes, tighter quality controls, and higher overall product reliability.
+
+2. **Ridgeway’s 0.9 % defect rate is the best among the three.**  
+   – It produces the fewest defective units, suggesting the most reliable production line and superior quality assurance.
+
+3. **Calder’s 1.7 % defect rate is the next best.**  
+   – It still performs better than Northgate but is higher than Ridgeway, implying moderate but acceptable quality.
+
+4. **Northgate’s 2.4 % defect rate is the highest.**  
+   – It yields the most defective units, indicating the lowest product quality relative to the others.
+
+Thus, based solely on defect rate, the suppliers should be ranked **Ridgeway > Calder > Northgate** in terms of product quality.",ok,
+110,Q4,"Rank the suppliers on product quality, using defect rate, and explain why.","Ridgeway, Calder, Northgate (lower is better).","Answer: **Ranking of suppliers by product quality (defect rate)**  
+
+| Rank | Supplier | Defect Rate |
+|------|----------|-------------|
+| **1** | **Ridgeway** | **0.9 %** |
+| **2** | **Calder** | **1.7 %** |
+| **3** | **Northgate** | **2.4 %** |
+
+### Why this ranking?
+
+- **Lower defect rates indicate better product quality.**  
+  - Ridgeway has the **lowest defect rate** (0.9 %), meaning that fewer items are defective per 100 items produced.  
+  - Calder’s rate (1.7 %) is higher than Ridgeway’s but lower than Northgate’s, placing it in the middle.  
+  - Northgate has the **highest defect rate** (2.4 %), indicating the poorest product quality among the three.
+
+Thus, based purely on defect rate, Ridgeway ranks highest in product quality, Calder is next, and Northgate is last.",ok,
+32,Q5,"Which region grew fastest, and which added the most revenue?",South grew fastest (28%). West added the most ($2.4m).,"Answer: **Fastest growth (by percentage):** **South** – its revenue rose from $2.5 m to $3.2 m, an increase of $0.7 m, which is a **28 %** jump.
+
+**Largest absolute increase:** **West** – its revenue grew from $12.0 m to $14.4 m, an increase of $2.4 m, the biggest dollar gain among the three regions.",ok,
+45,Q5,"Which region grew fastest, and which added the most revenue?",South grew fastest (28%). West added the most ($2.4m).,"Answer: Based on the provided sources:
+
+* **Grew fastest (by percentage):** The **South** region grew the fastest, with a 28% increase (from $2.5m to $3.2m). *(For comparison: East grew 25% from $4.0m to $5.0m; West grew 20% from $12.0m to $14.4m).*
+* **Added the most revenue (in absolute dollars):** The **West** region added the most revenue, increasing by $2.4m (from $12.0m to $14.4m).",ok,
+46,Q5,"Which region grew fastest, and which added the most revenue?",South grew fastest (28%). West added the most ($2.4m).,"Answer: **Fastest growth (by percentage)**  
+- **South** – revenue rose from $2.5 m to $3.2 m, a 28 % increase.  
+  (Growth = \((3.2-2.5)/2.5 \times 100 = 28\%\))
+
+**Largest absolute revenue gain**  
+- **West** – revenue rose from $12.0 m to $14.4 m, adding $2.4 m.  
+  (Increase = 14.4 m – 12.0 m = $2.4 m)
+
+*Source: [Regional Results]*",ok,
+47,Q5,"Which region grew fastest, and which added the most revenue?",South grew fastest (28%). West added the most ($2.4m).,"Answer: **Fastest growth (by percentage):** **South** – from $2.5 m to $3.2 m (≈ 28 % increase).  
+
+**Largest revenue addition (by dollar amount):** **West** – from $12.0 m to $14.4 m (an increase of $2.4 m).",ok,
+62,Q5,"Which region grew fastest, and which added the most revenue?",South grew fastest (28%). West added the most ($2.4m).,"Answer: - **Fastest growth:** The **South** region grew the fastest, with a 28 % increase in revenue (from $2.5 m to $3.2 m).  
+- **Largest revenue increase:** The **West** region added the most revenue, increasing by $2.4 m (from $12.0 m to $14.4 m).",ok,
+64,Q5,"Which region grew fastest, and which added the most revenue?",South grew fastest (28%). West added the most ($2.4m).,"Answer: Based on the provided sources:
+
+* **Grew fastest:** **South** (growing by 28%, calculated as an increase of $0.7m on a $2.5m base; whereas East grew by 25% from $4.0m to $5.0m, and West grew by 20% from $12.0m to $14.4m).
+* **Added the most revenue:** **West** (adding $2.4m, going from $12.0m to $14.4m).",ok,
+65,Q5,"Which region grew fastest, and which added the most revenue?",South grew fastest (28%). West added the most ($2.4m).,"Answer: - **Fastest growth rate:** **South** – its revenue rose from \$2.5 m to \$3.2 m, a **28 % increase**.  
+- **Largest revenue increase:** **West** – it added **\$2.4 m** (from \$12.0 m to \$14.4 m).",ok,
+77,Q5,"Which region grew fastest, and which added the most revenue?",South grew fastest (28%). West added the most ($2.4m).,"Answer: - **Fastest growth:** The **South** region grew the fastest, increasing from $2.5 m to $3.2 m – a 28 % rise.  
+- **Largest revenue addition:** The **West** region added the most revenue, rising from $12.0 m to $14.4 m – an increase of $2.4 m.",ok,
+81,Q5,"Which region grew fastest, and which added the most revenue?",South grew fastest (28%). West added the most ($2.4m).,"Answer: Based on the provided sources:
+
+* **Grew fastest:** The **South** region grew the fastest, with a 28% increase in revenue (from $2.5m to $3.2m). *(For comparison: East grew 25% from $4.0m to $5.0m; West grew 20% from $12.0m to $14.4m).*
+* **Added the most revenue:** The **West** region added the most revenue, increasing by $2.4m (from $12.0m to $14.4m). *(For comparison: East added $1.0m; South added $0.7m).*",ok,
+86,Q5,"Which region grew fastest, and which added the most revenue?",South grew fastest (28%). West added the most ($2.4m).,"Answer: Based on the provided sources:
+
+* **Grew fastest (highest percentage growth):** **South** grew by 28% (from $2.5m to $3.2m). 
+  *(Calculations: South = +28%; East = +25% from $4.0m to $5.0m; West = +20% from $12.0m to $14.4m).*
+
+* **Added the most revenue (highest absolute growth):** **West** added the most revenue, increasing by $2.4m (from $12.0m to $14.4m). 
+  *(Calculations: West = +$2.4m; East = +$1.0m; South = +$0.7m).*",ok,
+88,Q5,"Which region grew fastest, and which added the most revenue?",South grew fastest (28%). West added the most ($2.4m).,"Answer: Based on the provided sources:
+
+* **Grew fastest:** The **South** region grew the fastest, with a 28% increase in revenue (from $2.5m to $3.2m). *(Note: East grew 25% from $4.0m to $5.0m; West grew 20% from $12.0m to $14.4m).*
+* **Added the most revenue:** The **West** region added the most revenue, increasing by $2.4m (from $12.0m to $14.4m).",ok,
+96,Q5,"Which region grew fastest, and which added the most revenue?",South grew fastest (28%). West added the most ($2.4m).,"Answer: Based on the provided sources:
+
+* **Grew fastest:** The **South** region grew the fastest, with a 28% increase in revenue (from $2.5m to $3.2m). *(For comparison: East grew 25%, West grew 20%).*
+* **Added the most revenue:** The **West** region added the most revenue, increasing by $2.4m (from $12.0m to $14.4m).",ok,
+6,Q6,"Rank the sites by average monthly water use, highest first.","A (1.2 ML), C (1.1 ML), B (0.95 ML).","Answer: To rank the sites by average monthly water use from highest to lowest, we first need to convert their usage into the same unit (kilolitres, where 1 ML = 1,000 kL).
+
+*   **Site A:** 1.2 ML a month = **1,200 kL** a month.
+*   **Site B:** **950 kL** a month.
+*   **Site C:** 13.2 ML over the year. To find the monthly average: 13.2 ML / 12 months = 1.1 ML a month, which equals **1,100 kL** a month.
+
+**Ranking (Highest to Lowest):**
+1. Site A (1,200 kL/month)
+2. Site C (1,100 kL/month)
+3. Site B (950 kL/month)",ok,
+12,Q6,"Rank the sites by average monthly water use, highest first.","A (1.2 ML), C (1.1 ML), B (0.95 ML).","Answer: Based on the sources provided, here is the average monthly water use for each site, converted to megalitres (ML) for comparison:
+
+1. **Site A:** 1.2 ML per month
+2. **Site C:** 1.1 ML per month (calculated as 13.2 ML divided by 12 months in a year)
+3. **Site B:** 0.95 ML per month (950 kL)
+
+**Ranking by average monthly water use (highest first):**
+1. Site A
+2. Site C
+3. Site B",ok,
+19,Q6,"Rank the sites by average monthly water use, highest first.","A (1.2 ML), C (1.1 ML), B (0.95 ML).","Answer: To rank the sites by average monthly water use from highest to lowest, we first need to convert all the measurements into the same unit (kiloliters, where 1 ML = 1,000 kL):
+
+* **Site A:** 1.2 ML a month = $1.2 \times 1,000 =$ **1,200 kL** a month
+* **Site B:** **950 kL** a month
+* **Site C:** 13.2 ML over the year = $13.2 \times 1,000 = 13,200\text{ kL per year}$. Divided by 12 months = **1,100 kL** a month
+
+**Ranking (Highest to Lowest):**
+1. Site A (1,200 kL/month)
+2. Site C (1,100 kL/month)
+3. Site B (950 kL/month)",ok,
+30,Q6,"Rank the sites by average monthly water use, highest first.","A (1.2 ML), C (1.1 ML), B (0.95 ML).","Answer: To rank the sites by average monthly water use from highest to lowest, we first need to convert their usage into the same unit (kiloliters or megaliters, where 1 ML = 1,000 kL).
+
+* **Site A:** 1.2 ML a month = **1,200 kL a month**
+* **Site B:** **950 kL a month**
+* **Site C:** 13.2 ML over the year ÷ 12 months = 1.1 ML a month = **1,100 kL a month**
+
+**Ranking (highest first):**
+1. Site A (1,200 kL / 1.2 ML per month)
+2. Site C (1,100 kL / 1.1 ML per month)
+3. Site B (950 kL per month)",ok,
+33,Q6,"Rank the sites by average monthly water use, highest first.","A (1.2 ML), C (1.1 ML), B (0.95 ML).","Answer: **Average monthly water use (highest to lowest):**
+
+1. **Site A** – 1.2 ML per month  
+2. **Site C** – 13.2 ML / 12 months ≈ 1.1 ML per month  
+3. **Site B** – 950 kL per month ≈ 0.95 ML per month
+
+So the ranking is **Site A > Site C > Site B**.",ok,
+54,Q6,"Rank the sites by average monthly water use, highest first.","A (1.2 ML), C (1.1 ML), B (0.95 ML).","Answer: **Rank (highest to lowest average monthly use)**  
+
+1. **Site A** – 1.2 ML/month  
+2. **Site C** – 13.2 ML/year ÷ 12 ≈ 1.1 ML/month  
+3. **Site B** – 950 kL/month (≈ 0.95 ML/month)  
+
+(See the *Water Report* for the source data.)",ok,
+69,Q6,"Rank the sites by average monthly water use, highest first.","A (1.2 ML), C (1.1 ML), B (0.95 ML).","Answer: **Rank of sites by average monthly water use (highest first):**
+
+1. **Site A** – 1.2 ML per month【Water Report】  
+2. **Site C** – 13.2 ML per year ≈ 1.1 ML per month【Water Report】  
+3. **Site B** – 950 kL per month ≈ 0.95 ML per month【Water Report】",ok,
+72,Q6,"Rank the sites by average monthly water use, highest first.","A (1.2 ML), C (1.1 ML), B (0.95 ML).","Answer: **Ranking of sites by average monthly water use (highest to lowest):**
+
+1. **Site A** – 1.2 ML per month  
+2. **Site C** – 13.2 ML per year ÷ 12 months = 1.1 ML per month  
+3. **Site B** – 950 kL per month = 0.95 ML per month",ok,
+89,Q6,"Rank the sites by average monthly water use, highest first.","A (1.2 ML), C (1.1 ML), B (0.95 ML).","Answer: To rank the sites by average monthly water use from highest to lowest, we first need to convert their water usage into the same unit (kiloliters per month, where 1 ML = 1,000 kL):
+
+* **Site A:** Uses 1.2 ML a month, which is equal to $1.2 \times 1,000 = 1,200\text{ kL}$ a month.
+* **Site B:** Uses $950\text{ kL}$ a month.
+* **Site C:** Used 13.2 ML over the year. To find the average monthly use, we divide the annual usage by 12 months: $13.2\text{ ML} / 12 = 1.1\text{ ML}$ a month, which is equal to $1.1 \times 1,000 = 1,100\text{ kL}$ a month.
+
+**Ranking (Highest to Lowest):**
+1. Site A (1,200 kL / 1.2 ML per month)
+2. Site C (1,100 kL / 1.1 ML per month)
+3. Site B (950 kL per month)",ok,
+91,Q6,"Rank the sites by average monthly water use, highest first.","A (1.2 ML), C (1.1 ML), B (0.95 ML).","Answer: **Ranking of sites by average monthly water use (highest first)**  
+
+| Rank | Site | Monthly use (converted to ML for consistency) | Source |
+|------|------|----------------------------------------------|---------|
+| 1 | Site A | 1.2 ML/month | [Water Report] |
+| 2 | Site C | 1.1 ML/month (13.2 ML / 12 months) | [Water Report] |
+| 3 | Site B | 0.95 ML/month (950 kL / 1,000 kL = 0.95 ML) | [Water Report] |
+
+**Explanation**
+
+- **Site A**: Explicitly stated as 1.2 ML per month.  
+- **Site B**: 950 kL/month converts to 0.95 ML/month.  
+- **Site C**: Total 13.2 ML over a year → average monthly = 13.2 ML ÷ 12 = 1.1 ML/month.  
+
+Thus, the descending order of average monthly water use is **Site A > Site C > Site B**.",ok,
+98,Q6,"Rank the sites by average monthly water use, highest first.","A (1.2 ML), C (1.1 ML), B (0.95 ML).","Answer: To rank the sites by average monthly water use from highest to lowest, we first need to convert their usage into a common unit (kilolitres, kL, where 1 ML = 1,000 kL):
+
+* **Site A:** Uses 1.2 ML a month, which is $1.2 \times 1,000 = 1,200\text{ kL}$ a month.
+* **Site B:** Uses $950\text{ kL}$ a month.
+* **Site C:** Used 13.2 ML over the year. To find the average monthly use, divide by 12 months: $13.2\text{ ML} \div 12 = 1.1\text{ ML}$ per month. Converted to kilolitres, this is $1.1 \times 1,000 = 1,100\text{ kL}$ a month.
+
+Ranking the sites by average monthly water use, highest first:
+1. **Site A** (1,200 kL / 1.2 ML per month)
+2. **Site C** (1,100 kL / 1.1 ML per month)
+3. **Site B** (950 kL per month)",ok,
+99,Q6,"Rank the sites by average monthly water use, highest first.","A (1.2 ML), C (1.1 ML), B (0.95 ML).","Answer: **Rank (highest average monthly use to lowest)**  
+
+1. **Site A** – 1.2 ML per month  
+2. **Site C** – 1.1 ML per month (13.2 ML / 12 months)  
+3. **Site B** – 0.95 ML per month (950 kL = 0.95 ML)",ok,
+1,Q7,Did the clinic meet its target overall?,"No. 165 of 250 were satisfied, which is 66%.","Answer: Based on the provided sources:
+
+To determine if the clinic met its target overall, we can calculate the overall satisfaction percentage across all responses:
+
+* **Morning clinic:** 50 responses $\times$ 90% satisfied = 45 satisfied patients
+* **Evening clinic:** 200 responses $\times$ 60% satisfied = 120 satisfied patients
+
+* **Total responses:** $50 + 200 = 250$ responses
+* **Total satisfied responses:** $45 + 120 = 165$ satisfied patients
+
+* **Overall satisfaction rate:** $165 \div 250 = 66\%$
+
+The target across all responses is 70%. Since the overall satisfaction rate is 66%, the clinic did not meet its target overall.",ok,
+2,Q7,Did the clinic meet its target overall?,"No. 165 of 250 were satisfied, which is 66%.","Answer: Based on the provided sources, to determine if the clinic met its target overall, we can calculate the overall satisfaction percentage across all responses:
+
+* **Morning clinic:** 90% satisfied out of 50 responses = 45 satisfied patients
+* **Evening clinic:** 60% satisfied out of 200 responses = 120 satisfied patients
+
+**Total:** 165 satisfied patients out of 250 total responses (50 + 200).
+
+$$\frac{165}{250} = 66\%$$
+
+The overall satisfaction rate is **66%**, which falls short of the target of **70%**. Therefore, the clinic did not meet its target overall.",ok,
+16,Q7,Did the clinic meet its target overall?,"No. 165 of 250 were satisfied, which is 66%.","Answer: **Overall satisfaction**
+
+- Morning clinic: 50 responses × 90 % satisfied = 45 satisfied patients  
+- Evening clinic: 200 responses × 60 % satisfied = 120 satisfied patients  
+
+Total satisfied patients = 45 + 120 = 165  
+Total responses = 50 + 200 = 250  
+
+Overall satisfaction = 165 ÷ 250 = 0.66 = 66 %.  
+
+**Target**: 70 % across all responses.  
+
+**Result**: The clinic’s overall satisfaction (66 %) is below the 70 % target, so it did not meet the target.",ok,
+25,Q7,Did the clinic meet its target overall?,"No. 165 of 250 were satisfied, which is 66%.","Answer: To determine if the clinic met its target overall, we can calculate the overall satisfaction percentage from the combined responses of both the morning and evening clinics:
+
+* **Morning clinic:** 90% satisfaction out of 50 responses = $0.90 \times 50 = 45$ satisfied patients
+* **Evening clinic:** 60% satisfaction out of 200 responses = $0.60 \times 200 = 120$ satisfied patients
+
+* **Total satisfied patients:** $45 + 120 = 165$
+* **Total responses:** $50 + 200 = 250$
+
+* **Overall satisfaction rate:** $\frac{165}{250} = 66\%$
+
+The clinic's overall satisfaction rate was **66%**, which falls short of the target of **70%**. Therefore, the clinic did not meet its target overall.",ok,
+31,Q7,Did the clinic meet its target overall?,"No. 165 of 250 were satisfied, which is 66%.","Answer: No.  
+
+**Calculation**
+
+| Clinic | Responses | % Satisfied | Satisfied patients |
+|--------|-----------|-------------|--------------------|
+| Morning | 50 | 90 % | 45 |
+| Evening | 200 | 60 % | 120 |
+
+- Total responses = 50 + 200 = 250  
+- Total satisfied = 45 + 120 = 165  
+
+Overall satisfaction rate = 165 / 250 = 0.66 = 66 %.
+
+The target was **70 %**, so the clinic fell short of meeting it.",ok,
+35,Q7,Did the clinic meet its target overall?,"No. 165 of 250 were satisfied, which is 66%.","Answer: According to the survey data, the overall patient satisfaction was:
+
+* **Morning clinic:** 50 responses, 90 % satisfied → 45 satisfied patients  
+* **Evening clinic:** 200 responses, 60 % satisfied → 120 satisfied patients  
+
+Total satisfied patients = 45 + 120 = 165  
+Total responses = 50 + 200 = 250  
+
+Overall satisfaction = 165 ÷ 250 = 0.66 (66 %)
+
+Since the target was 70 %, the clinic **did not meet its overall target**.",ok,
+41,Q7,Did the clinic meet its target overall?,"No. 165 of 250 were satisfied, which is 66%.","Answer: **Overall satisfaction calculation**
+
+| Clinic | Responses | % satisfied | Satisfied patients |
+|--------|-----------|-------------|--------------------|
+| Morning | 50 | 90 % | 45 |
+| Evening | 200 | 60 % | 120 |
+
+Total responses = 50 + 200 = 250  
+Total satisfied = 45 + 120 = 165  
+
+Overall satisfaction = 165 ÷ 250 = **0.66 or 66 %**
+
+**Target**: 70 % overall satisfaction.
+
+Since 66 % is below the 70 % target, **the clinic did not meet its overall target**.",ok,
+56,Q7,Did the clinic meet its target overall?,"No. 165 of 250 were satisfied, which is 66%.","Answer: To determine if the clinic met its target overall, we need to calculate the overall satisfaction percentage across all responses from both the morning and evening clinics.
+
+1. **Calculate total satisfied responses:**
+   * Morning clinic: $90\%\text{ of } 50 = 0.90 \times 50 = 45$ satisfied patients
+   * Evening clinic: $60\%\text{ of } 200 = 0.60 \times 200 = 120$ satisfied patients
+   * Total satisfied = $45 + 120 = 165$ patients
+
+2. **Calculate total responses:**
+   * $50 \text{ (morning)} + 200 \text{ (evening)} = 250 \text{ total responses}$
+
+3. **Calculate overall satisfaction percentage:**
+   * $\frac{165 \text{ satisfied}}{250 \text{ total}} = 0.66 = 66\%$
+
+The overall satisfaction rate is **66%**, which is below the target of **70%**. 
+
+**Answer:** No, the clinic did not meet its target overall.",ok,
+59,Q7,Did the clinic meet its target overall?,"No. 165 of 250 were satisfied, which is 66%.","Answer: Based on the provided sources, here is the calculation for the overall satisfaction:
+
+* **Morning clinic:** 50 responses $\times$ 90% satisfied = 45 satisfied patients
+* **Evening clinic:** 200 responses $\times$ 60% satisfied = 120 satisfied patients
+* **Total responses:** 50 + 200 = 250 responses
+* **Total satisfied patients:** 45 + 120 = 165 satisfied patients
+* **Overall satisfaction rate:** $165 \div 250 = 66\%$
+
+The target is 70% across all responses. Since the overall satisfaction rate was 66%, the clinic did not meet its target overall.",ok,
+85,Q7,Did the clinic meet its target overall?,"No. 165 of 250 were satisfied, which is 66%.","Answer: To determine if the clinic met its target overall, we must calculate the overall satisfaction percentage from the combined responses of both the morning and evening clinics.
+
+1. **Calculate total satisfied responses:**
+   * Morning clinic: $90\%\text{ of } 50 = 0.90 \times 50 = 45$ satisfied patients
+   * Evening clinic: $60\%\text{ of } 200 = 0.60 \times 200 = 120$ satisfied patients
+   * Total satisfied patients = $45 + 120 = 165$
+
+2. **Calculate total survey responses:**
+   * Total responses = $50 \text{ (morning)} + 200 \text{ (evening)} = 250$ responses
+
+3. **Calculate overall satisfaction percentage:**
+   * Overall satisfaction = $\frac{165 \text{ satisfied}}{250 \text{ total}} = 0.66$, or **66%**
+
+The target is 70% across all responses, but the clinic achieved 66%. Therefore, the clinic **did not** meet its target overall.",ok,
+87,Q7,Did the clinic meet its target overall?,"No. 165 of 250 were satisfied, which is 66%.","Answer: **Answer**
+
+No – the clinic did **not** meet its overall target.
+
+**How the overall satisfaction was calculated**
+
+| Clinic | Responses | Satisfied % | Satisfied patients |
+|--------|-----------|-------------|--------------------|
+| Morning | 50 | 90 % | 50 × 0.90 = 45 |
+| Evening | 200 | 60 % | 200 × 0.60 = 120 |
+
+* Total responses = 50 + 200 = **250**  
+* Total satisfied = 45 + 120 = **165**  
+* Overall satisfaction rate = 165 ÷ 250 = **0.66 = 66 %**
+
+**Target**
+
+The target satisfaction rate is 70 % (across all responses).
+
+Since 66 % < 70 %, the clinic did **not** meet its target.",ok,
+115,Q7,Did the clinic meet its target overall?,"No. 165 of 250 were satisfied, which is 66%.","Answer: **Answer**
+
+No, the clinic did not meet its overall target.
+
+**Why?**
+
+| Clinic | Responses | % Satisfied | Satisfied Patients |
+|--------|-----------|-------------|---------------------|
+| Morning | 50 | 90% | 45 |
+| Evening | 200 | 60% | 120 |
+
+Total responses = 50 + 200 = 250  
+Total satisfied = 45 + 120 = 165  
+
+Overall satisfaction rate  
+\[
+\frac{165}{250}=0.66\text{ (66%)}
+\]
+
+The target is **70%** across all responses. Since 66% < 70%, the clinic fell short.",ok,
+7,Q8,Which trial had the lowest dropout rate? Rank all three.,"Birch (12.5%), Alder (14%), Cedar (15%).","Answer: **Drop‑out rates**
+
+| Trial | Drop‑out data | Rate |
+|-------|---------------|------|
+| Birch | “One in eight participants stopped early.” | \(1/8 = 12.5\%\) |
+| Alder | “14 % of participants withdrew.” | \(14\%\) |
+| Cedar | “Of 60 people enrolled, 9 did not finish.” | \(9/60 = 15\%\) |
+
+**Ranking (lowest to highest drop‑out rate)**
+
+1. **Birch trial** – 12.5 %  
+2. **Alder trial** – 14 %  
+3. **Cedar trial** – 15 %",ok,
+10,Q8,Which trial had the lowest dropout rate? Rank all three.,"Birch (12.5%), Alder (14%), Cedar (15%).","Answer: To determine the dropout rates for each trial, we can calculate the percentage of participants who withdrew or stopped early based on the provided sources:
+
+1. **Alder trial:** 14% of participants withdrew.
+2. **Birch trial:** One in eight participants stopped early, which is $\frac{1}{8} = 12.5\%$.
+3. **Cedar trial:** 9 out of 60 people enrolled did not finish, which is $\frac{9}{60} = 15\%$.
+
+Comparing these percentages (Birch at 12.5%, Alder at 14%, and Cedar at 15%), the **Birch trial** had the lowest dropout rate.
+
+**Ranking from lowest to highest dropout rate:**
+1. Birch trial (12.5%)
+2. Alder trial (14%)
+3. Cedar trial (15%)",ok,
+13,Q8,Which trial had the lowest dropout rate? Rank all three.,"Birch (12.5%), Alder (14%), Cedar (15%).","Answer: **Drop‑out rates**
+
+| Trial | Participants who left early | Drop‑out rate |
+|-------|-----------------------------|---------------|
+| Birch | 1 in 8 participants stopped early → 12.5 % | **12.5 %** |
+| Alder | 14 % of participants withdrew | 14 % |
+| Cedar | 9 of 60 participants did not finish → 15 % | 15 % |
+
+**Ranking (lowest to highest drop‑out rate)**  
+
+1. **Birch trial** – 12.5 %  
+2. Alder trial – 14 %  
+3. Cedar trial – 15 %
+
+So the Birch trial had the lowest drop‑out rate, followed by Alder, then Cedar.",ok,
+23,Q8,Which trial had the lowest dropout rate? Rank all three.,"Birch (12.5%), Alder (14%), Cedar (15%).","Answer: **Drop‑out rates**
+
+| Trial | Drop‑out data | Drop‑out rate |
+|-------|---------------|---------------|
+| Alder | 14 % withdrew | **14 %** |
+| Birch | 1 in 8 stopped early | **12.5 %** |
+| Cedar | 9 of 60 did not finish | **15 %** |
+
+**Ranking (lowest to highest drop‑out rate)**  
+
+1. **Birch** – 12.5 %  
+2. **Alder** – 14 %  
+3. **Cedar** – 15 %",ok,
+26,Q8,Which trial had the lowest dropout rate? Rank all three.,"Birch (12.5%), Alder (14%), Cedar (15%).","Answer: **Lowest‑to‑highest dropout rate**
+
+| Rank | Trial   | Dropout rate |
+|------|---------|--------------|
+| 1st  | Birch   | 12.5 % (1 in 8) |
+| 2nd  | Alder   | 14 % |
+| 3rd  | Cedar   | 15 % (9 of 60) |
+
+So, the **Birch trial** had the lowest dropout rate, followed by Alder, with Cedar having the highest.",ok,
+28,Q8,Which trial had the lowest dropout rate? Rank all three.,"Birch (12.5%), Alder (14%), Cedar (15%).","Answer: **Drop‑out rates**
+
+| Trial | Drop‑out count | Total enrolled | Drop‑out % |
+|-------|----------------|----------------|------------|
+| Alder | – | – | 14 %【Alder trial】 |
+| Birch | 1 in 8 (12.5 %) | – | 12.5 %【Birch trial】 |
+| Cedar | 9 / 60 (15 %) | 60 | 15 %【Cedar trial】 |
+
+**Ranking (lowest to highest drop‑out rate)**  
+
+1. **Birch trial** – 12.5 %  
+2. **Alder trial** – 14 %  
+3. **Cedar trial** – 15 %
+
+Thus, the Birch trial had the lowest drop‑out rate, followed by the Alder trial, with the Cedar trial having the highest drop‑out rate.",ok,
+40,Q8,Which trial had the lowest dropout rate? Rank all three.,"Birch (12.5%), Alder (14%), Cedar (15%).","Answer: To determine the dropout rates for each trial, we can convert the data from each source into percentages:
+
+* **Alder trial:** 14% of participants withdrew.
+* **Birch trial:** One in eight participants stopped early, which is $\frac{1}{8} = 12.5\%$.
+* **Cedar trial:** 9 out of 60 people did not finish, which is $\frac{9}{60} = 15\%$.
+
+**Lowest dropout rate:** The Birch trial had the lowest dropout rate (12.5%).
+
+**Ranking of all three trials (from lowest to highest dropout rate):**
+1. Birch trial (12.5%)
+2. Alder trial (14%)
+3. Cedar trial (15%)",ok,
+66,Q8,Which trial had the lowest dropout rate? Rank all three.,"Birch (12.5%), Alder (14%), Cedar (15%).","Answer: To find the trial with the lowest dropout rate, we first need to calculate the dropout percentage for each trial based on the provided sources:
+
+* **Alder trial:** 14% of participants withdrew. (Dropout rate = 14%)
+* **Birch trial:** One in eight participants stopped early. ($1 \div 8 = 0.125$, which is 12.5%)
+* **Cedar trial:** Of 60 people enrolled, 9 did not finish. ($9 \div 60 = 0.15$, which is 15%)
+
+Comparing the percentages:
+* Birch trial: 12.5%
+* Alder trial: 14%
+* Cedar trial: 15%
+
+**Ranking from lowest to highest dropout rate:**
+1. Birch trial (12.5%)
+2. Alder trial (14%)
+3. Cedar trial (15%)
+
+The Birch trial had the lowest dropout rate.",ok,
+74,Q8,Which trial had the lowest dropout rate? Rank all three.,"Birch (12.5%), Alder (14%), Cedar (15%).","Answer: The dropout rates calculated from the data are:
+
+| Trial | Dropout rate | Source |
+|-------|--------------|--------|
+| Birch | 1 / 8 = 12.5 % | [Birch trial] |
+| Alder | 14 % | [Alder trial] |
+| Cedar | 9 / 60 = 15 % | [Cedar trial] |
+
+**Ranking from lowest to highest dropout rate**
+
+1. **Birch** – 12.5 % (lowest)
+2. **Alder** – 14 %
+3. **Cedar** – 15 % (highest)
+
+Thus, the Birch trial had the lowest dropout rate, followed by Alder, then Cedar.",ok,
+76,Q8,Which trial had the lowest dropout rate? Rank all three.,"Birch (12.5%), Alder (14%), Cedar (15%).","Answer: To determine which trial had the lowest dropout rate, let's calculate the dropout percentage for each trial:
+
+*   **Alder trial:** 14% withdrew.
+*   **Birch trial:** ""One in eight"" participants stopped early. $\frac{1}{8} = 0.125$, which is **12.5%**.
+*   **Cedar trial:** 9 out of 60 people did not finish. $\frac{9}{60} = 0.15$, which is **15%**.
+
+**Ranking from lowest to highest dropout rate:**
+1. Birch trial (12.5%)
+2. Alder trial (14%)
+3. Cedar trial (15%)
+
+The Birch trial had the lowest dropout rate.",ok,
+84,Q8,Which trial had the lowest dropout rate? Rank all three.,"Birch (12.5%), Alder (14%), Cedar (15%).","Answer: To determine the trial with the lowest dropout rate, we first need to calculate the dropout percentage for each trial based on the provided sources:
+
+1. **Alder trial:** 14% withdrew.
+2. **Birch trial:** One in eight participants stopped early. (1 ÷ 8 = 0.125, or **12.5%**)
+3. **Cedar trial:** 9 out of 60 people did not finish. (9 ÷ 60 = 0.15, or **15%**)
+
+**Ranking from lowest to highest dropout rate:**
+1. Birch trial (12.5%)
+2. Alder trial (14%)
+3. Cedar trial (15%)
+
+The **Birch trial** had the lowest dropout rate.",ok,
+113,Q8,Which trial had the lowest dropout rate? Rank all three.,"Birch (12.5%), Alder (14%), Cedar (15%).","Answer: To determine the dropout rate for each trial, we can convert the data from the sources into percentages:
+
+* **Alder trial:** 14% withdrew.
+* **Birch trial:** One in eight participants stopped early, which is $1 \div 8 = 0.125$ or **12.5%**.
+* **Cedar trial:** 9 out of 60 people did not finish, which is $9 \div 60 = 0.15$ or **15%**.
+
+Ranking the trials from the lowest dropout rate to the highest:
+
+1. **Birch trial** (12.5%) - Lowest dropout rate
+2. **Alder trial** (14%)
+3. **Cedar trial** (15%) - Highest dropout rate",ok,
+4,Q9,"Compare the refund periods for the Basic, Plus and Enterprise plans.","Basic 14 days, Plus 30 days. Enterprise really isn't covered, so saying so is correct.","Answer: Based on the provided sources:
+
+* **Basic plan:** Refunds are available within 14 days.
+* **Plus plan:** Refunds are available within 30 days.
+* **Enterprise plan:** The refund period is missing from the sources.",ok,
+15,Q9,"Compare the refund periods for the Basic, Plus and Enterprise plans.","Basic 14 days, Plus 30 days. Enterprise really isn't covered, so saying so is correct.","Answer: Based on the sources:
+
+* **Basic plan:** Refunds are available within 14 days.
+* **Plus plan:** Refunds are available within 30 days.
+* **Enterprise plan:** The refund period is missing from the sources.",ok,
+17,Q9,"Compare the refund periods for the Basic, Plus and Enterprise plans.","Basic 14 days, Plus 30 days. Enterprise really isn't covered, so saying so is correct.","Answer: Based on the provided sources:
+
+* **Basic plan:** Refunds are available within 14 days.
+* **Plus plan:** Refunds are available within 30 days.
+* **Enterprise plan:** The provided source does not contain information regarding a refund period for this plan.",ok,
+20,Q9,"Compare the refund periods for the Basic, Plus and Enterprise plans.","Basic 14 days, Plus 30 days. Enterprise really isn't covered, so saying so is correct.","Answer: Based on the provided sources:
+
+* **Basic plan:** Refunds are available within 14 days.
+* **Plus plan:** Refunds are available within 30 days.
+* **Enterprise plan:** The sources do not mention a refund period for the Enterprise plan.",ok,
+49,Q9,"Compare the refund periods for the Basic, Plus and Enterprise plans.","Basic 14 days, Plus 30 days. Enterprise really isn't covered, so saying so is correct.","Answer: **Refund periods according to the provided source**
+
+| Plan | Refund period |
+|------|---------------|
+| Basic | 14 days |
+| Plus  | 30 days |
+| Enterprise | *Not specified in the source* |
+
+So, based on the information supplied, the Basic plan allows refunds within two weeks, the Plus plan within a month, and the refund period for the Enterprise plan is not mentioned.",ok,
+53,Q9,"Compare the refund periods for the Basic, Plus and Enterprise plans.","Basic 14 days, Plus 30 days. Enterprise really isn't covered, so saying so is correct.","Answer: Based on the refund policy provided:
+
+| Plan | Refund period |
+|------|---------------|
+| Basic | 14 days |
+| Plus  | 30 days |
+| Enterprise | **No refund period specified in the sources** |
+
+Thus, the Basic plan offers refunds within 14 days, the Plus plan within 30 days, and the Enterprise plan’s refund period is not mentioned in the supplied information.",ok,
+78,Q9,"Compare the refund periods for the Basic, Plus and Enterprise plans.","Basic 14 days, Plus 30 days. Enterprise really isn't covered, so saying so is correct.","Answer: Based on the provided refund policy:
+
+| Plan      | Refund period |
+|-----------|---------------|
+| Basic     | 14 days |
+| Plus      | 30 days |
+| Enterprise | Not specified in the source |
+
+The refund policy source only lists the periods for the Basic and Plus plans; it does not mention a refund period for the Enterprise plan.",ok,
+94,Q9,"Compare the refund periods for the Basic, Plus and Enterprise plans.","Basic 14 days, Plus 30 days. Enterprise really isn't covered, so saying so is correct.","Answer: **Refund periods**
+
+| Plan | Refund period |
+|------|---------------|
+| Basic | 14 days |
+| Plus | 30 days |
+| Enterprise | *Not specified in the provided source* |
+
+The source only lists refund windows for the Basic and Plus plans; it does not mention a refund policy for the Enterprise plan.",ok,
+95,Q9,"Compare the refund periods for the Basic, Plus and Enterprise plans.","Basic 14 days, Plus 30 days. Enterprise really isn't covered, so saying so is correct.","Answer: **Refund periods by plan**
+
+| Plan | Refund period | Source |
+|------|---------------|--------|
+| Basic | 14 days | [Refund Policy] |
+| Plus | 30 days | [Refund Policy] |
+| Enterprise | Not specified in the provided source | – |
+
+**Comparison**
+
+- The **Basic** plan offers a refund period of **14 days** after purchase.  
+- The **Plus** plan offers a longer refund period of **30 days**.  
+- The **Enterprise** plan’s refund period is **not mentioned** in the available source, so no comparison can be made for that plan.",ok,
+97,Q9,"Compare the refund periods for the Basic, Plus and Enterprise plans.","Basic 14 days, Plus 30 days. Enterprise really isn't covered, so saying so is correct.","Answer: **Refund periods (as stated in the Refund Policy):**
+
+| Plan | Refund period |
+|------|---------------|
+| Basic | 14 days |
+| Plus  | 30 days |
+| Enterprise | *Not specified in the provided policy* |
+
+So, the Basic plan allows refunds within two weeks, the Plus plan within a month, and the policy does not mention a refund period for the Enterprise plan.",ok,
+101,Q9,"Compare the refund periods for the Basic, Plus and Enterprise plans.","Basic 14 days, Plus 30 days. Enterprise really isn't covered, so saying so is correct.","Answer: Based on the sources:
+
+* **Basic plan:** Refunds are available within 14 days.
+* **Plus plan:** Refunds are available within 30 days.
+* **Enterprise plan:** The refund period for this plan is not mentioned in the sources.",ok,
+111,Q9,"Compare the refund periods for the Basic, Plus and Enterprise plans.","Basic 14 days, Plus 30 days. Enterprise really isn't covered, so saying so is correct.","Answer: Based on the provided sources:
+
+* **Basic plan:** Refunds are available within 14 days.
+* **Plus plan:** Refunds are available within 30 days.
+* **Enterprise plan:** The provided source does not contain information regarding a refund period for this plan.",ok,

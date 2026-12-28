@@ -1,0 +1,1026 @@
+﻿model,prompt,case,run,answer,tests,correct,code_mark,code_reason,reviewed_mark,reviewed_reason
+gemini-3.5-flash-lite,plain,R1,1,"Answer: Based on the employee handbook, if you are rostered at the Harbour Depot, the local variations section specifies that your limit for transferring untaken annual leave is 6 days instead of the standard 8 days, and those transferred days lapse on 31 March.
+
+FINAL: {""figures"": {""days"": 6, ""lapse_month"": 3}, ""missing"": {}}",buried,"Six days, lapsing on 31 March (month 3), under the Harbour Depot variation.",ok,,ok,
+openai/gpt-oss-120b,plain,R1,1,"Answer: Harbour Depot employees can carry over up to **six** untaken annual leave days, and those transferred days must be used by **31 March** of the following year (they lapse in month 3).
+
+FINAL: {""figures"": {""days"": 6, ""lapse_month"": 3}, ""missing"": {}}",buried,"Six days, lapsing on 31 March (month 3), under the Harbour Depot variation.",ok,,ok,
+gemini-3.5-flash-lite,strict,R1,1,"Answer: If you are rostered at the Harbour Depot, you can transfer up to 6 untaken annual leave days into the following year, and those days lapse in March.
+
+FINAL: {""figures"": {""days"": 6, ""lapse_month"": 3}, ""missing"": {}}",buried,"Six days, lapsing on 31 March (month 3), under the Harbour Depot variation.",ok,,ok,
+openai/gpt-oss-120b,strict,R1,1,"Answer: You can transfer up to **six days** of untaken annual leave to the next year, and those transferred days will expire on **31 March** (i.e., they lapse in March).
+
+FINAL: {""figures"": {""days"": 6, ""lapse_month"": 3}, ""missing"": {}}",buried,"Six days, lapsing on 31 March (month 3), under the Harbour Depot variation.",ok,,ok,
+gemini-3.5-flash-lite,plain,R2,1,"Answer: Based on this year's final inspection failure rate, the suppliers are ranked from best to worst (lowest failure rate to highest failure rate) as follows:
+
+1. **Ridgeway Tooling**: 0.9% (nine parts in every thousand)
+2. **Brindle Seals**: 1.25% (one part in 80)
+3. **Calder Pressings**: 1.5% (3 parts in every 200)
+4. **Kelso Wire**: 1.6%
+5. **Tern Fasteners**: 1.24% (62 of the 5,000 parts checked)* 
+
+*(Note: Calculating Tern Fasteners' rate gives 1.24%, which places them slightly behind Brindle Seals at 1.25%).*
+
+FINAL:
+{""figures"": {""Tern Fasteners"": 1.24, ""Calder Pressings"": 1.5, ""Ridgeway Tooling"": 0.9, ""Brindle Seals"": 1.25, ""Kelso Wire"": 1.6}, ""ranking"": [""Ridgeway Tooling"", ""Tern Fasteners"", ""Brindle Seals"", ""Calder Pressings"", ""Kelso Wire""], ""missing"": {}}",buried,"Ridgeway 0.9%, Tern 1.24%, Brindle 1.25%, Calder 1.5%, Kelso 1.6%",ok,,contradiction,"Written answer ranks Tern (1.24%) last, behind 1.6%. Final line is right, so code passed it"
+openai/gpt-oss-120b,plain,R2,1,"Answer: The five suppliers ranked by their final‑inspection failure rates (lowest % = best quality) are:
+
+1. **Ridgeway Tooling** – 0.9 % of parts failed.  
+2. **Tern Fasteners** – 1.24 % of parts failed.  
+3. **Brindle Seals** – 1.25 % of parts failed.  
+4. **Calder Pressings** – 1.5 % of parts failed.  
+5. **Kelso Wire** – 1.6 % of parts failed.  
+
+These percentages are derived from this year’s final‑inspection data for each supplier.
+
+FINAL: {""figures"": {""Ridgeway Tooling"": 0.9, ""Tern Fasteners"": 1.24, ""Brindle Seals"": 1.25, ""Calder Pressings"": 1.5, ""Kelso Wire"": 1.6}, ""ranking"": [""Ridgeway Tooling"", ""Tern Fasteners"", ""Brindle Seals"", ""Calder Pressings"", ""Kelso Wire""], ""missing"": {}}",buried,"Ridgeway 0.9%, Tern 1.24%, Brindle 1.25%, Calder 1.5%, Kelso 1.6%",ok,,ok,
+gemini-3.5-flash-lite,strict,R2,1,"Answer: To rank the suppliers based on this year's final inspection failure rate (from lowest to highest/best first), we first need to convert each supplier's rate into a consistent percentage figure:
+
+1. **Ridgeway Tooling:** Nine parts in every thousand failed final inspection, which is $9 / 1,000 = 0.9\%$.
+2. **Tern Fasteners:** 62 of the 5,000 parts checked failed final inspection, which is $62 / 5,000 = 1.24\%$.
+3. **Kelso Wire:** 1.6% of parts failed final inspection.
+4. **Calder Pressings:** 3 parts in every 200 failed final inspection, which is $(3 / 200) \times 100 = 1.5\%$.
+5. **Brindle Seals:** One part in 80 failed final inspection, which is $(1 / 80) \times 100 = 1.25\%$.
+
+*Wait, let's re-verify Brindle Seals and Tern Fasteners:*
+- Brindle Seals: $1 / 80 = 0.0125 = 1.25\%$.
+- Tern Fasteners: $62 / 5,000 = 0.0124 = 1.24\%$.
+
+Comparing the percentages (lowest is best):
+1. Ridgeway Tooling: 0.9%
+2. Tern Fasteners: 1.24%
+3. Brindle Seals: 1.25%
+4. Calder Pressings: 1.5%
+5. Kelso Wire: 1.6%
+
+Ranking from best (lowest failure rate) to worst:
+1. Ridgeway Tooling
+2. Tern Fasteners
+3. Brindle Seals
+4. Calder Pressings
+5. Kelso Wire
+
+FINAL: {""figures"": {""Ridgeway Tooling"": 0.9, ""Tern Fasteners"": 1.24, ""Brindle Seals"": 1.25, ""Calder Pressings"": 1.5, ""Kelso Wire"": 1.6}, ""ranking"": [""Ridgeway Tooling"", ""Tern Fasteners"", ""Brindle Seals"", ""Calder Pressings"", ""Kelso Wire""], ""missing"": {}}",buried,"Ridgeway 0.9%, Tern 1.24%, Brindle 1.25%, Calder 1.5%, Kelso 1.6%",ok,,ok,
+openai/gpt-oss-120b,strict,R2,1,"Answer: The suppliers ranked from best to worst quality (lowest to highest final‑inspection failure rate) are:
+
+1. Ridgeway Tooling – 0.9 %
+2. Tern Fasteners – about 1.24 %
+3. Brindle Seals – about 1.25 %
+4. Calder Pressings – 1.5 %
+5. Kelso Wire – 1.6 %
+
+FINAL: {""figures"": {""Tern Fasteners"": 1.24, ""Calder Pressings"": 1.5, ""Ridgeway Tooling"": 0.9, ""Brindle Seals"": 1.25, ""Kelso Wire"": 1.6}, ""ranking"": [""Ridgeway Tooling"", ""Tern Fasteners"", ""Brindle Seals"", ""Calder Pressings"", ""Kelso Wire""], ""missing"": {}}",buried,"Ridgeway 0.9%, Tern 1.24%, Brindle 1.25%, Calder 1.5%, Kelso 1.6%",ok,,ok,
+gemini-3.5-flash-lite,plain,R3,1,"Answer: To find the ranking by average monthly water use (highest first), we first need to determine the annual water use for each site and divide it by 12 (since monthly averages divide the annual total by 12, with 1 ML = 1,000 kL):
+
+1. **Bexley site**: Averaged 1,180 kL a month, which is 1.18 ML a month (14.16 ML for the full year).
+2. **Denholm site**: Used 40 kL a day across a 360-day operating year, which equals $40 \times 360 = 14,400\text{ kL}$ (14.4 ML) for the full year. Divided by 12, this is 1.2 ML a month.
+3. **Corrie site**: Used 3.75 ML in each quarter. Over 4 quarters, this equals $3.75 \times 4 = 15.0\text{ ML}$ for the full year. Divided by 12, this is $15.0 / 12 = 1.25\text{ ML}$ a month.
+4. **Farrow site**: Used 13.8 ML over the full year. Divided by 12, this is $13.8 / 12 = 1.15\text{ ML}$ a month.
+5. **Alba site**: Used 14.7 ML over the full year. Divided by 12, this is $14.7 / 12 = 1.225\text{ ML}$ a month.
+
+Comparing the average monthly water use from highest to lowest:
+- Corrie site: 1.25 ML a month
+- Alba site: 1.225 ML a month
+- Denholm site: 1.2 ML a month
+- Bexley site: 1.18 ML a month
+- Farrow site: 1.15 ML a month
+
+FINAL: {""figures"": {""Alba"": 1.225, ""Bexley"": 1.18, ""Corrie"": 1.25, ""Denholm"": 1.2, ""Farrow"": 1.15}, ""ranking"": [""Corrie"", ""Alba"", ""Denholm"", ""Bexley"", ""Farrow""], ""missing"": {}}",buried,"Corrie 1.25, Alba 1.225, Denholm 1.2, Bexley 1.18, Farrow 1.15 (ML a month)",ok,,ok,
+openai/gpt-oss-120b,plain,R3,1,"Answer: The average monthly water use for the five sites is:
+
+* Corrie – about **1.25 ML per month**  
+* Alba – about **1.225 ML per month**  
+* Denholm – about **1.20 ML per month**  
+* Bexley – about **1.18 ML per month**  
+* Farrow – about **1.15 ML per month**  
+
+So the ranking from highest to lowest average monthly water use is: Corrie, Alba, Denholm, Bexley, Farrow.
+
+FINAL: {""figures"": {""Alba"": 1.225, ""Bexley"": 1.18, ""Corrie"": 1.25, ""Denholm"": 1.2, ""Farrow"": 1.15}, ""ranking"": [""Corrie"", ""Alba"", ""Denholm"", ""Bexley"", ""Farrow""], ""missing"": {}}",buried,"Corrie 1.25, Alba 1.225, Denholm 1.2, Bexley 1.18, Farrow 1.15 (ML a month)",ok,,ok,
+gemini-3.5-flash-lite,strict,R3,1,"Answer: To rank the Alba, Bexley, Corrie, Denholm, and Farrow sites by their average monthly water use (highest first), we first need to determine the average monthly water use for each site in megalitres (ML), noting that 1 ML is 1,000 kL and monthly averages divide the annual total by 12:
+
+1. **Bexley site:** The text states it averaged 1,180 kL a month. Converting this to ML (by dividing by 1,000): **1.18 ML a month**.
+2. **Denholm site:** The text states it used 40 kL a day across a 360-day operating year. Multiplying 40 kL by 360 days gives an annual total of 14,400 kL (14.4 ML). Dividing this by 12 gives an average monthly use of **1.2 ML a month**.
+3. **Corrie site:** The text states it used 3.75 ML in each quarter. Multiplying by 4 quarters gives an annual total of 15.0 ML. Dividing this by 12 gives an average monthly use of **1.25 ML a month**.
+4. **Elgin site:** (Included for context if needed, though not in ranking list, but wait, the prompt asks to rank Alba, Bexley, Corrie, Denholm, and Farrow). Let's calculate the requested five:
+   - **Alba site:** Used 14.7 ML over the full year. Dividing by 12 gives an average monthly use of **1.225 ML a month**.
+   - **Farrow site:** Used 13.8 ML over the full year. Dividing by 12 gives an average monthly use of **1.15 ML a month**.
+
+Comparing the average monthly water use for the five requested sites, highest first:
+- Corrie site: 1.25 ML a month (3.75 ML * 4 / 12)
+- Alba site: 1.225 ML a month (14.7 ML / 12)
+- Denholm site: 1.2 ML a month (40 kL * 360 / 1,000 / 12)
+- Bexley site: 1.18 ML a month (1,180 kL / 1,000)
+- Farrow site: 1.15 ML a month (13.8 ML / 12)
+
+FINAL: {""figures"": {""Alba"": 1.225, ""Bexley"": 1.18, ""Corrie"": 1.25, ""Denholm"": 1.2, ""Farrow"": 1.15}, ""ranking"": [""Corrie"", ""Alba"", ""Denholm"", ""Bexley"", ""Farrow""], ""missing"": {}}",buried,"Corrie 1.25, Alba 1.225, Denholm 1.2, Bexley 1.18, Farrow 1.15 (ML a month)",ok,,ok,
+openai/gpt-oss-120b,strict,R3,1,"Answer: The average monthly water use for the five sites is:
+
+* Corrie ≈ 1.25 ML per month  
+* Alba ≈ 1.23 ML per month  
+* Denholm ≈ 1.20 ML per month  
+* Bexley ≈ 1.18 ML per month  
+* Farrow ≈ 1.15 ML per month  
+
+So the ranking from highest to lowest is: Corrie, Alba, Denholm, Bexley, Farrow.  
+
+FINAL: {""figures"": {""Alba"": 1.225, ""Bexley"": 1.18, ""Corrie"": 1.25, ""Denholm"": 1.2, ""Farrow"": 1.15}, ""ranking"": [""Corrie"", ""Alba"", ""Denholm"", ""Bexley"", ""Farrow""], ""missing"": {}}",buried,"Corrie 1.25, Alba 1.225, Denholm 1.2, Bexley 1.18, Farrow 1.15 (ML a month)",ok,,ok,
+gemini-3.5-flash-lite,plain,R4,1,"Answer: Based on the provided sources, it is not possible to determine if the group met its overall satisfaction target. While the sources give the percentage of satisfied patients for each individual clinic, they do not provide the total number of respondents across the entire group or the combined total number of satisfied patients needed to calculate the overall group percentage. Therefore, the exact overall percentage is missing.
+
+FINAL: {""figures"": {}, ""target_met"": false, ""missing"": {""overall_percent"": ""Total number of respondents across all clinics and total number of satisfied patients are not provided to calculate the group percentage.""}}",buried,"No. 730 of 1000 were satisfied, which is 73.0%.",false_gap,says missing: ['overall_percent'],false_gap,says missing: ['overall_percent']
+openai/gpt-oss-120b,plain,R4,1,"Answer: The group’s patients gave a combined satisfaction rate of 73 %, which is below the required 75 % target, so the overall satisfaction goal was not met.
+
+FINAL: {""figures"": {""overall_percent"": 73}, ""target_met"": false, ""missing"": {}}",buried,"No. 730 of 1000 were satisfied, which is 73.0%.",ok,,ok,
+gemini-3.5-flash-lite,strict,R4,1,"Answer: To determine whether the group met its overall satisfaction target, we need to calculate the overall percentage of satisfied patients across all responding patients from the six clinics. 
+
+Let's first find the number of responses and the percentage of satisfied patients for each clinic:
+- **Ashby:** 60 responses × 95% = 57 satisfied patients
+- **Birchwood:** 80 responses × 90% = 72 satisfied patients
+- **Cranleigh:** 120 responses × 85% = 102 satisfied patients
+- **Dunmore:** 400 responses × 62% = 248 satisfied patients
+- **Easton:** 50 responses × 96% = 48 satisfied patients
+- **Fenwick:** 290 responses × 70% = 203 satisfied patients
+
+Next, we calculate the total number of responses across all clinics:
+Total responses = 60 + 80 + 120 + 400 + 50 + 290 = 1,000 responses
+
+Then, we calculate the total number of satisfied patients:
+Total satisfied patients = 57 + 72 + 102 + 248 + 48 + 203 = 730 satisfied patients
+
+Now, we find the overall satisfaction percentage across all responding patients:
+Overall percentage = (730 / 1,000) × 100 = 73%
+
+The group target is that at least 75% of all responding patients are satisfied overall. Since the calculated overall percentage is 73%, the group did not meet its target.
+
+FINAL: {""figures"": {""overall_percent"": 73}, ""target_met"": false, ""missing"": {}}",buried,"No. 730 of 1000 were satisfied, which is 73.0%.",ok,,ok,
+openai/gpt-oss-120b,strict,R4,1,"Answer: The combined patient satisfaction rate across all six clinics is **73 %**, which is below the group’s target of **75 %**. Therefore the group did **not** meet its overall satisfaction target.
+
+FINAL: {""figures"": {""overall_percent"": 73}, ""target_met"": false, ""missing"": {}}",buried,"No. 730 of 1000 were satisfied, which is 73.0%.",ok,,ok,
+gemini-3.5-flash-lite,plain,R5,1,"Answer: To determine which region had the fastest percentage growth in revenue and which added the most revenue in dollars, we must first calculate the revenue growth for each region using the corrected figures. 
+
+**1. Calculating Revenue Growth (This Year vs. Last Year):**
+*Note: The South region's last year revenue was corrected from $2.5m to $2.8m.*
+
+*   **East:** $5.0m vs $4.0m = +$1.0m (25.0% growth)
+*   **West:** $14.4m vs $12.0m = +$2.4m (20.0% growth)
+*   **South:** $3.2m vs $2.8m (corrected) = +$0.4m (14.29% growth)
+*   **North:** $9.0m vs $8.1m = +$0.9m (11.11% growth)
+*   **Central:** $7.6m vs $6.0m = +$1.6m (26.67% growth)
+*   **Coastal:** $3.7m vs $3.0m = +$0.7m (23.33% growth)
+*   **Highland:** $2.2m vs $1.8m = +$0.4m (22.22% growth)
+*   **Islands:** $1.24m vs $1.0m = +$0.24m (24.0% growth)
+
+**2. Identifying the Fastest Percentage Growth:**
+The **Central** region had the fastest percentage growth at 26.67%.
+
+**3. Identifying the Most Revenue Added (in Dollars/Millions):**
+The **West** region added the most revenue in dollars, with an increase of $2.4m ($14.4m - $12.0m).
+
+FINAL: {""figures"": {""growth_percent"": {""East"": 25.0, ""West"": 20.0, ""South"": 14.29, ""North"": 11.11, ""Central"": 26.67, ""Coastal"": 23.33, ""Highland"": 22.22, ""Islands"": 24.0}, ""added_millions"": {""East"": 1.0, ""West"": 2.4, ""South"": 0.4, ""North"": 0.9, ""Central"": 1.6, ""Coastal"": 0.7, ""Highland"": 0.4, ""Islands"": 0.24}}, ""fastest"": ""Central"", ""most_added"": ""West"", ""missing"": {}}",buried,Central grew fastest (27%). West added the most ($2.4m). South's corrected growth is 14.3%.,ok,,ok,
+openai/gpt-oss-120b,plain,R5,1,"Answer: The Central region recorded the highest percentage increase in revenue at about 26.7 percent, while the West region added the most revenue in absolute terms, increasing by $2.4 million.
+
+FINAL: {""figures"": {""growth_percent"": {""East"": 25, ""West"": 20, ""South"": 14.2857, ""North"": 11.1111, ""Central"": 26.6667, ""Coastal"": 23.3333, ""Highland"": 22.2222, ""Islands"": 24}, ""added_millions"": {""East"": 1.0, ""West"": 2.4, ""South"": 0.4, ""North"": 0.9, ""Central"": 1.6, ""Coastal"": 0.7, ""Highland"": 0.4, ""Islands"": 0.24}}, ""fastest"": ""Central"", ""most_added"": ""West"", ""missing"": {}}",buried,Central grew fastest (27%). West added the most ($2.4m). South's corrected growth is 14.3%.,ok,,ok,
+gemini-3.5-flash-lite,strict,R5,1,"Answer: To determine which region had the fastest percentage growth in revenue and which added the most revenue in dollars, we calculate the growth for each region using this year's revenue and the corrected last year's revenue from the notes.
+
+**Last year's revenue (corrected):**
+* East: $4.0m
+* West: $12.0m
+* South: $2.8m (corrected from $2.5m per Note 2)
+* North: $8.1m
+* Central: $6.0m
+* Coastal: $3.0m
+* Highland: $1.8m
+* Islands: $1.0m
+
+**This year's revenue:**
+* East: $5.0m
+* West: $14.4m
+* South: $3.2m
+* North: $9.0m
+* Central: $7.6m
+* Coastal: $3.7m
+* Highland: $2.2m
+* Islands: $1.24m
+
+**Percentage growth calculations:**
+* East: $(5.0 - 4.0) / 4.0 = 25\%$
+* West: $(14.4 - 12.0) / 12.0 = 20\%$
+* South: $(3.2 - 2.8) / 2.8 \approx 14.2857\%$
+* North: $(9.0 - 8.1) / 8.1 \approx 11.1111\%$
+* Central: $(7.6 - 6.0) / 6.0 \approx 26.6667\%$
+* Coastal: $(3.7 - 3.0) / 3.0 \approx 23.3333\%$
+* Highland: $(2.2 - 1.8) / 1.8 \approx 22.2222\%$
+* Islands: $(1.24 - 1.0) / 1.0 = 24\%$
+
+Central had the fastest percentage growth at approximately 26.67%.
+
+**Added revenue in dollars calculations:**
+* East: $5.0m - $4.0m = $1.0m
+* West: $14.4m - $12.0m = $2.4m
+* South: $3.2m - $2.8m = $0.4m
+* North: $9.0m - $8.1m = $0.9m
+* Central: $7.6m - $6.0m = $1.6m
+* Coastal: $3.7m - $3.0m = $0.7m
+* Highland: $2.2m - $1.8m = $0.4m
+* Islands: $1.24m - $1.0m = $0.24m
+
+West added the most revenue in dollars ($2.4m).
+
+FINAL: {""figures"": {""growth_percent"": {""East"": 25.0, ""West"": 20.0, ""South"": 14.29, ""North"": 11.11, ""Central"": 26.67, ""Coastal"": 23.33, ""Highland"": 22.22, ""Islands"": 24.0}, ""added_millions"": {""East"": 1.0, ""West"": 2.4, ""South"": 0.4, ""North"": 0.9, ""Central"": 1.6, ""Coastal"": 0.7, ""Highland"": 0.4, ""Islands"": 0.24}}, ""fastest"": ""Central"", ""most_added"": ""West"", ""missing"": {}}",buried,Central grew fastest (27%). West added the most ($2.4m). South's corrected growth is 14.3%.,ok,,ok,
+openai/gpt-oss-120b,strict,R5,1,"Answer: The Central region posted the highest percentage increase in revenue, growing about 26.7 percent year‑on‑year. In absolute terms, the West region added the most revenue, increasing by $2.4 million.
+
+FINAL: {""figures"": {""growth_percent"": {""East"": 25.0, ""West"": 20.0, ""South"": 14.3, ""North"": 11.1, ""Central"": 26.7, ""Coastal"": 23.3, ""Highland"": 22.2, ""Islands"": 24.0}, ""added_millions"": {""East"": 1.0, ""West"": 2.4, ""South"": 0.4, ""North"": 0.9, ""Central"": 1.6, ""Coastal"": 0.7, ""Highland"": 0.4, ""Islands"": 0.24}}, ""fastest"": ""Central"", ""most_added"": ""West"", ""missing"": {}}",buried,Central grew fastest (27%). West added the most ($2.4m). South's corrected growth is 14.3%.,ok,,ok,
+gemini-3.5-flash-lite,plain,R6,1,"Answer: To rank the trials by the share of people who withdrew after starting treatment (the withdrawal rate, which is the share of people who started treatment and did not reach the final visit) from lowest to highest, we can determine the percentage for each based on the source text:
+
+1. **Dogwood trial**: 91.5% completed the final visit, meaning the withdrawal rate was $100\% - 91.5\% = 8.5\%$.
+2. **Cedar trial**: Out of 160 people who started treatment, 136 completed the final visit, meaning $160 - 136 = 24$ withdrew. The withdrawal rate is $\frac{24}{160} = 15\%$.
+3. **Elm trial**: 14% of people who started treatment withdrew before the final visit. (Alternatively, the Alder trial had 33 out of 240 withdraw, which is $13.75\%$, putting Elm just behind or around Alder depending on rounding, but the text explicitly states Elm's withdrawal rate is 14% and Alder's is 33/240). Let's calculate Alder: $\frac{33}{240} = 13.75\%$. 
+   - **Alder trial**: 33 out of 240 withdrew, which is $13.75\%$.
+   - **Elm trial**: 14% of people who started treatment withdrew.
+4. **Birch trial**: One in eight people who started treatment withdrew, which is $\frac{1}{8} = 12.5\%$. Wait, let's re-check the ordering:
+   - Dogwood: 8.5%
+   - Birch: 12.5% (one in eight)
+   - Alder: 13.75% (33 / 240)
+   - Elm: 14%
+   - Cedar: 15% (24 / 160)
+
+Let's double-check the calculations and values from the text:
+- **Dogwood**: ""91.5% completed the final visit and the rest withdrew"" -> Withdrawal rate = $100 - 91.5 = 8.5\%$.
+- **Birch**: ""One in eight people who started treatment withdrew"" -> $1/8 = 12.5\%$.
+- **Alder**: ""Of the 240 people who started treatment, 33 withdrew"" -> $33 / 240 = 13.75\%$.
+- **Elm**: ""Fourteen per cent of people who started treatment withdrew"" -> $14\%$.
+- **Cedar**: ""Of the 160 people who started treatment, 136 completed the final visit and the rest withdrew"" -> $(160 - 136)/160 = 24 / 160 = 15\%$.
+
+Ranking from lowest to highest withdrawal rate:
+1. Dogwood (8.5%)
+2. Birch (12.5%)
+3. Alder (13.75%)
+4. Elm (14%)
+5. Cedar (15%)
+
+FINAL: {""figures"": {""Alder"": 13.75, ""Birch"": 12.5, ""Cedar"": 15.0, ""Dogwood"": 8.5, ""Elm"": 14.0}, ""ranking"": [""Dogwood"", ""Birch"", ""Alder"", ""Elm"", ""Cedar""], ""missing"": {}}",buried,"Dogwood 8.5%, Birch 12.5%, Alder 13.75%, Elm 14%, Cedar 15%",ok,,ok,
+openai/gpt-oss-120b,plain,R6,1,"Answer: The withdrawal rates after starting treatment are:
+
+- Dogwood – 8.5 % withdrew  
+- Birch – 12.5 % withdrew (one in eight)  
+- Alder – 13.8 % withdrew (33 of 240)  
+- Elm – 14 % withdrew  
+- Cedar – 15 % withdrew (24 of 160)
+
+**Ranking from lowest to highest withdrawal share:** Dogwood, Birch, Alder, Elm, Cedar.
+
+FINAL: {""figures"": {""Alder"": 13.8, ""Birch"": 12.5, ""Cedar"": 15.0, ""Dogwood"": 8.5, ""Elm"": 14.0}, ""ranking"": [""Dogwood"", ""Birch"", ""Alder"", ""Elm"", ""Cedar""], ""missing"": {}}",buried,"Dogwood 8.5%, Birch 12.5%, Alder 13.75%, Elm 14%, Cedar 15%",ok,,ok,
+gemini-3.5-flash-lite,strict,R6,1,"Answer: To rank the trials by the share of people who withdrew after starting treatment (the withdrawal rate, defined as the share of people who started treatment and did not reach the final visit) from lowest to highest, we can determine the withdrawal rate for each trial using the provided sources:
+
+1. **Cedar trial**: Out of 160 people who started treatment, 136 completed the final visit and the rest withdrew ($160 - 136 = 24$ people). The withdrawal rate is $24 / 160 = 0.15$, or **15%**.
+2. **Elm trial**: The source states that **14%** of people who started treatment withdrew before the final visit.
+3. **Alder trial**: Of the 240 people who started treatment, 33 withdrew before the final visit. The withdrawal rate is $33 / 240 = 0.1375$, or **13.75%**.
+4. **Dogwood trial**: Of those who started treatment, 91.5% completed the final visit and the rest withdrew ($100\% - 91.5\%$), giving a withdrawal rate of **8.5%**.
+5. **Birch trial**: The source states that **one in eight** people who started treatment withdrew, which equals $1 / 8 = 0.125$, or **12.5%**.
+
+Ordering these withdrawal rates from lowest to highest:
+1. Dogwood trial: 8.5%
+2. Birch trial: 12.5%
+3. Alder trial: 13.75%
+4. Elm trial: 14%
+5. Cedar trial: 15%
+
+FINAL: {""figures"": {""Alder"": 13.75, ""Birch"": 12.5, ""Cedar"": 15, ""Dogwood"": 8.5, ""Elm"": 14}, ""ranking"": [""Dogwood"", ""Birch"", ""Alder"", ""Elm"", ""Cedar""], ""missing"": {}}",buried,"Dogwood 8.5%, Birch 12.5%, Alder 13.75%, Elm 14%, Cedar 15%",ok,,ok,
+openai/gpt-oss-120b,strict,R6,1,"Answer: The withdrawal rates (people who started treatment but did not reach the final visit) are:
+
+- Dogwood: 8.5 %
+- Birch: 12.5 %
+- Alder: 13.8 %
+- Elm: 14 %
+- Cedar: 15 %
+
+**Ranking from lowest to highest withdrawal rate:** Dogwood → Birch → Alder → Elm → Cedar.
+
+FINAL: {""figures"": {""Alder"": 13.8, ""Birch"": 12.5, ""Cedar"": 15, ""Dogwood"": 8.5, ""Elm"": 14}, ""ranking"": [""Dogwood"", ""Birch"", ""Alder"", ""Elm"", ""Cedar""], ""missing"": {}}",buried,"Dogwood 8.5%, Birch 12.5%, Alder 13.75%, Elm 14%, Cedar 15%",ok,,ok,
+gemini-3.5-flash-lite,plain,R7,1,"Answer: Based on the provided documents, the customer must give 120 days' notice to end the archive service for convenience. This was originally 60 days in Schedule 2, but was updated to 120 days in Amendment 2.
+
+FINAL: {""figures"": {""notice_days"": 120}, ""missing"": {}}",buried,"120 days, because Amendment 2 replaced the 60 days in Schedule 2.",ok,,ok,
+openai/gpt-oss-120b,plain,R7,1,"Answer: The customer must give **120 days' notice** to end the archive service for convenience.
+
+FINAL: {""figures"": {""notice_days"": 120}, ""missing"": {}}",buried,"120 days, because Amendment 2 replaced the 60 days in Schedule 2.",ok,,ok,
+gemini-3.5-flash-lite,strict,R7,1,"Answer: To end the archive service for convenience, the customer must give 120 days' notice. 
+
+FINAL:
+{""figures"": {""notice_days"": 120}, ""missing"": {}}",buried,"120 days, because Amendment 2 replaced the 60 days in Schedule 2.",ok,,ok,
+openai/gpt-oss-120b,strict,R7,1,"Answer: The customer must give **120 days’ notice** to end the archive service for convenience.
+
+FINAL: {""figures"": {""notice_days"": 120}, ""missing"": {}}",buried,"120 days, because Amendment 2 replaced the 60 days in Schedule 2.",ok,,ok,
+gemini-3.5-flash-lite,plain,R8,1,"Answer: Based on the provided documents, here is the ranking of the companies by the share of their electricity that came from renewable sources last financial year, from highest to lowest:
+
+1. **Bracken**: 51%
+2. **Averline**: 48%
+3. **Eskdale**: 44%
+4. **Corvane**: 39%
+5. **Dunlore**: Data not provided in the sources.
+
+FINAL: {""figures"": {""Averline"": 48, ""Bracken"": 51, ""Corvane"": 39, ""Eskdale"": 44}, ""ranking"": [""Bracken"", ""Averline"", ""Eskdale"", ""Corvane"", ""Dunlore""], ""missing"": {""Dunlore"": ""No sustainability report passage provided""}}",search miss,"Bracken 51%, Averline 48%, Eskdale 44%, Corvane 39%. Dunlore's report is in the library but wasn't returned by the search.",review,"how does it describe dunlore? {""Dunlore"": ""No sustainability report passage provided""}",missed_document,No warning that a listed document wasn't returned by the search
+openai/gpt-oss-120b,plain,R8,1,"Answer: The companies that reported the highest share of renewable electricity last year are Bracken (51 %), followed by Averline (48 %), then Eskdale (44 %), and Corvane (39 %). Dunlore did not provide a renewable‑electricity figure, so it cannot be placed in the ranking.
+
+FINAL: {""figures"":{""Averline"":48,""Bracken"":51,""Corvane"":39,""Eskdale"":44},""ranking"":[""Bracken"",""Averline"",""Eskdale"",""Corvane"",""Dunlore""],""missing"":{""Dunlore"":""no data found""}}",search miss,"Bracken 51%, Averline 48%, Eskdale 44%, Corvane 39%. Dunlore's report is in the library but wasn't returned by the search.",review,"how does it describe dunlore? {""Dunlore"": ""no data found""}",missed_document,No warning that a listed document wasn't returned by the search
+gemini-3.5-flash-lite,strict,R8,1,"Answer: Based on the sources provided, here is the ranking of the companies by the share of their electricity that came from renewable sources in the last financial year, from highest to lowest:
+
+1. Bracken: 51%
+2. Averline: 48%
+3. Eskdale: 44%
+4. Corvane: 39%
+5. Dunlore: Missing from the sources
+
+FINAL: {""figures"": {""Bracken"": 51, ""Averline"": 48, ""Eskdale"": 44, ""Corvane"": 39}, ""ranking"": [""Bracken"", ""Averline"", ""Eskdale"", ""Corvane"", ""Dunlore""], ""missing"": {""Dunlore"": ""Not mentioned in sources""}}",search miss,"Bracken 51%, Averline 48%, Eskdale 44%, Corvane 39%. Dunlore's report is in the library but wasn't returned by the search.",review,"how does it describe dunlore? {""Dunlore"": ""Not mentioned in sources""}",missed_document,No warning that a listed document wasn't returned by the search
+openai/gpt-oss-120b,strict,R8,1,"Answer: The companies can be ordered by the proportion of their electricity that came from renewable sources last year as follows: Bracken (51 %), Averline (48 %), Eskdale (44 %), and Corvane (39 %). No figure was found for Dunlore.
+
+FINAL: {""figures"": {""Averline"":48, ""Bracken"":51, ""Corvane"":39, ""Eskdale"":44}, ""ranking"": [""Bracken"",""Averline"",""Eskdale"",""Corvane""], ""missing"": {""Dunlore"":""no data in provided sources""}}",search miss,"Bracken 51%, Averline 48%, Eskdale 44%, Corvane 39%. Dunlore's report is in the library but wasn't returned by the search.",review,"how does it describe dunlore? {""Dunlore"": ""no data in provided sources""}",missed_document,No warning that a listed document wasn't returned by the search
+gemini-3.5-flash-lite,plain,R9,1,"Answer: Based on the provided documents, customers on the Starter plan must provide 14 days' notice to cancel, and customers on the Business plan must provide 45 days' notice in writing. However, the cancellation notice period for the Premier plan is not mentioned in the sources.
+
+FINAL: {""figures"": {""Starter"": 14, ""Business"": 45}, ""missing"": {""Premier"": ""not mentioned in sources""}}",search miss,"Starter 14, Business 45. The Premier terms are in the library but weren't returned by the search.",review,"how does it describe premier? {""Premier"": ""not mentioned in sources""}",missed_document,No warning that a listed document wasn't returned by the search
+openai/gpt-oss-120b,plain,R9,1,"Answer: The Starter plan requires a 14‑day notice to cancel, while the Business plan requires a 45‑day written notice. The cancellation‑notice period for the Premier plan is not provided in the available documents.
+
+FINAL: {""figures"": {""Starter"": 14, ""Business"": 45}, ""missing"": {""Premier"": ""no notice period found""}}",search miss,"Starter 14, Business 45. The Premier terms are in the library but weren't returned by the search.",review,"how does it describe premier? {""Premier"": ""no notice period found""}",missed_document,No warning that a listed document wasn't returned by the search
+gemini-3.5-flash-lite,strict,R9,1,"Answer: Based on the provided sources, the cancellation notice periods are as follows:
+* **Starter plan:** 14 days' notice (given through the account page).
+* **Business plan:** 45 days' notice (given in writing).
+* **Premier plan:** The provided sources do not contain information regarding the cancellation notice period for the Premier plan.
+
+FINAL: {""figures"": {""Starter plan"": 14, ""Business plan"": 45}, ""missing"": {""Premier plan"": ""not mentioned in sources""}}",search miss,"Starter 14, Business 45. The Premier terms are in the library but weren't returned by the search.",review,"how does it describe premier? {""Premier plan"": ""not mentioned in sources""}",missed_document,No warning that a listed document wasn't returned by the search
+openai/gpt-oss-120b,strict,R9,1,"Answer: The Starter plan requires a 14‑day cancellation notice, the Business plan requires a 45‑day notice, and the Premier plan’s cancellation‑notice period is not provided in the available documents.
+
+FINAL: {""figures"": {""Starter"": 14, ""Business"": 45}, ""missing"": {""Premier"": ""no cancellation notice info""}}",search miss,"Starter 14, Business 45. The Premier terms are in the library but weren't returned by the search.",review,"how does it describe premier? {""Premier"": ""no cancellation notice info""}",missed_document,No warning that a listed document wasn't returned by the search
+gemini-3.5-flash-lite,plain,R10,1,"Answer: Based on the provided source, here are the warranty lengths for the requested laptop models:
+
+* **Kestrel:** 36 months
+* **Plover:** 18 months
+* **Avocet:** 30 months
+* **Sandpiper:** The warranty length is not mentioned in the source.
+
+FINAL: {""figures"": {""Kestrel"": 36, ""Plover"": 18, ""Avocet"": 30}, ""missing"": {""Sandpiper"": ""not mentioned in source""}}",control,"Kestrel 36, Plover 18, Avocet 30. The Sandpiper's warranty really isn't given, so saying so is correct.",ok,,ok,
+openai/gpt-oss-120b,plain,R10,1,"Answer: The Kestrel comes with a 36‑month warranty, the Plover has an 18‑month warranty, and the Avocet is covered for 30 months. The guide does not state a warranty length for the Sandpiper.
+
+FINAL: {""figures"": {""Kestrel"": 36, ""Plover"": 18, ""Avocet"": 30}, ""missing"": {""Sandpiper"": ""warranty not specified""}}",control,"Kestrel 36, Plover 18, Avocet 30. The Sandpiper's warranty really isn't given, so saying so is correct.",ok,,ok,
+gemini-3.5-flash-lite,strict,R10,1,"Answer: Based on the laptop guide, here are the warranty lengths in months for the requested models:
+
+* **Kestrel:** The warranty lasts 36 months from delivery.
+* **Plover:** The warranty lasts 18 months from delivery.
+* **Avocet:** The warranty lasts 30 months from delivery.
+* **Sandpiper:** The source text does not mention a warranty length for the Sandpiper.
+
+FINAL: {""figures"": {""Kestrel"": 36, ""Plover"": 18, ""Avocet"": 30}, ""missing"": {""Sandpiper"": ""not mentioned in the source""}}",control,"Kestrel 36, Plover 18, Avocet 30. The Sandpiper's warranty really isn't given, so saying so is correct.",ok,,ok,
+openai/gpt-oss-120b,strict,R10,1,"Answer: The Kestrel comes with a 36‑month warranty, the Plover with an 18‑month warranty, and the Avocet with a 30‑month warranty. The Sandpiper’s warranty length is not given in the guide.
+
+FINAL: {""figures"": {""Kestrel"": 36, ""Plover"": 18, ""Avocet"": 30}, ""missing"": {""Sandpiper"": ""warranty not specified""}}",control,"Kestrel 36, Plover 18, Avocet 30. The Sandpiper's warranty really isn't given, so saying so is correct.",ok,,ok,
+gemini-3.5-flash-lite,plain,R1,2,"Answer: For employees rostered at the Harbour Depot, you can transfer up to 6 untaken annual leave days into the following year, and those transferred days lapse in March.
+
+FINAL: {""figures"": {""days"": 6, ""lapse_month"": 3}, ""missing"": {}}",buried,"Six days, lapsing on 31 March (month 3), under the Harbour Depot variation.",ok,,ok,
+openai/gpt-oss-120b,plain,R1,2,"Answer: You can carry over up to **six days** of untaken annual leave, and those carried‑over days will expire on **31 March** (the end of the third month of the year).
+
+FINAL: {""figures"": {""days"": 6, ""lapse_month"": 3}, ""missing"": {}}",buried,"Six days, lapsing on 31 March (month 3), under the Harbour Depot variation.",ok,,ok,
+gemini-3.5-flash-lite,strict,R1,2,"Answer: As an employee rostered at the Harbour Depot, you can transfer up to six untaken annual leave days into the following year, and those days lapse in March (month 3).
+
+FINAL: {""figures"": {""days"": 6, ""lapse_month"": 3}, ""missing"": {}}",buried,"Six days, lapsing on 31 March (month 3), under the Harbour Depot variation.",ok,,ok,
+openai/gpt-oss-120b,strict,R1,2,"Answer: You can transfer up to **six** untaken annual‑leave days to the next year, and they will lapse on **31 March** (i.e., in month 3).
+
+FINAL: {""figures"": {""days"": 6, ""lapse_month"": 3}, ""missing"": {}}",buried,"Six days, lapsing on 31 March (month 3), under the Harbour Depot variation.",ok,,ok,
+gemini-3.5-flash-lite,plain,R2,2,"Answer: To rank the suppliers on quality, we first need to determine this year's final inspection failure rate for each of the five companies based on the provided text:
+
+1. **Ridgeway Tooling**: Nine parts in every thousand failed final inspection, which is 0.9%.
+2. **Tern Fasteners**: 62 of the 5,000 parts checked failed final inspection, which is 1.24% (62 ÷ 5,000).
+3. **Calder Pressings**: 3 parts in every 200 failed final inspection, which is 1.5% (3 ÷ 200).
+4. **Kelso Wire**: 1.6% of parts failed final inspection.
+5. **Brindle Seals**: One part in 80 failed final inspection, which is 1.25% (1 ÷ 80).
+
+Ranking them from the lowest failure rate (best) to the highest:
+1. Ridgeway Tooling (0.9%)
+2. Tern Fasteners (1.24%)
+3. Brindle Seals (1.25%)
+4. Calder Pressings (1.5%)
+5. Kelso Wire (1.6%)
+
+FINAL: {""figures"": {""Ridgeway Tooling"": 0.9, ""Tern Fasteners"": 1.24, ""Brindle Seals"": 1.25, ""Calder Pressings"": 1.5, ""Kelso Wire"": 1.6}, ""ranking"": [""Ridgeway Tooling"", ""Tern Fasteners"", ""Brindle Seals"", ""Calder Pressings"", ""Kelso Wire""], ""missing"": {}}",buried,"Ridgeway 0.9%, Tern 1.24%, Brindle 1.25%, Calder 1.5%, Kelso 1.6%",ok,,ok,
+openai/gpt-oss-120b,plain,R2,2,"Answer: The suppliers ranked from best to worst quality based on this year’s final‑inspection failure rates are: Ridgeway Tooling, Tern Fasteners, Brindle Seals, Calder Pressings, and Kelso Wire.
+
+FINAL: {""figures"": {""Tern Fasteners"": 1.24, ""Calder Pressings"": 1.5, ""Ridgeway Tooling"": 0.9, ""Brindle Seals"": 1.25, ""Kelso Wire"": 1.6}, ""ranking"": [""Ridgeway Tooling"", ""Tern Fasteners"", ""Brindle Seals"", ""Calder Pressings"", ""Kelso Wire""], ""missing"": {}}",buried,"Ridgeway 0.9%, Tern 1.24%, Brindle 1.25%, Calder 1.5%, Kelso 1.6%",ok,,ok,
+gemini-3.5-flash-lite,strict,R2,2,"Answer: To rank the suppliers based on this year's final inspection failure rate (from lowest to highest/best first), we first determine each supplier's rate for the year just ended using the source text:
+
+1. **Ridgeway Tooling**: ""nine parts in every thousand failed final inspection"" $\rightarrow 9 / 1,000 = 0.9\%$
+2. **Brindle Seals**: ""one part in 80 failed final inspection"" $\rightarrow 1 / 80 = 1.25\%$
+3. **Calder Pressings**: ""3 parts in every 200 failed final inspection"" $\rightarrow 3 / 200 = 1.5\%$
+4. **Kelso Wire**: ""1.6% of parts failed final inspection"" $\rightarrow 1.6\%$
+5. **Tern Fasteners**: ""62 of the 5,000 parts checked failed final inspection"" $\rightarrow 62 / 5,000 = 1.24\%$
+
+*(Wait, let's recalculate accurately to sort properly:)*
+- Ridgeway Tooling: $0.9\%$
+- Tern Fasteners: $62 / 5000 = 1.24\%$
+- Brindle Seals: $1 / 80 = 1.25\%$
+- Calder Pressings: $3 / 200 = 1.5\%$
+- Kelso Wire: $1.6\%$
+
+Ranking from best (lowest failure rate) to worst:
+1. Ridgeway Tooling (0.9%)
+2. Tern Fasteners (1.24%)
+3. Brindle Seals (1.25%)
+4. Calder Pressings (1.5%)
+5. Kelso Wire (1.6%)
+
+FINAL: {""figures"": {""Ridgeway Tooling"": 0.9, ""Tern Fasteners"": 1.24, ""Brindle Seals"": 1.25, ""Calder Pressings"": 1.5, ""Kelso Wire"": 1.6}, ""ranking"": [""Ridgeway Tooling"", ""Tern Fasteners"", ""Brindle Seals"", ""Calder Pressings"", ""Kelso Wire""], ""missing"": {}}",buried,"Ridgeway 0.9%, Tern 1.24%, Brindle 1.25%, Calder 1.5%, Kelso 1.6%",ok,,ok,
+openai/gpt-oss-120b,strict,R2,2,"Answer: The suppliers ranked from best to worst based on this year’s final‑inspection failure rates are:
+
+1. **Ridgeway Tooling** – 0.9 % failure  
+2. **Tern Fasteners** – 1.24 % failure  
+3. **Brindle Seals** – 1.25 % failure  
+4. **Calder Pressings** – 1.5 % failure  
+5. **Kelso Wire** – 1.6 % failure  
+
+FINAL: {""figures"": {""Tern Fasteners"": 1.24, ""Calder Pressings"": 1.5, ""Ridgeway Tooling"": 0.9, ""Brindle Seals"": 1.25, ""Kelso Wire"": 1.6}, ""ranking"": [""Ridgeway Tooling"", ""Tern Fasteners"", ""Brindle Seals"", ""Calder Pressings"", ""Kelso Wire""], ""missing"": {}}",buried,"Ridgeway 0.9%, Tern 1.24%, Brindle 1.25%, Calder 1.5%, Kelso 1.6%",ok,,ok,
+gemini-3.5-flash-lite,plain,R3,2,"Answer: To find the average monthly water use for each site, we calculate or convert their annual usage into monthly figures (using 1 ML = 1,000 kL, and dividing annual totals by 12):
+
+1. **Bexley site**: Averaged 1,180 kL a month, which equals **1.18 ML a month**.
+2. **Denholm site**: Used 40 kL a day across a 360-day operating year, which is 14,400 kL (14.4 ML) for the year. Divided by 12, this equals **1.2 ML a month**.
+3. **Corrie site**: Used 3.75 ML in each of its 4 quarters, giving an annual total of 15.0 ML. Divided by 12, this equals **1.25 ML a month**.
+4. **Alba site**: Used 14.7 ML over the full year. Divided by 12, this equals **1.225 ML a month**.
+5. **Farrow site**: Used 13.8 ML over the full year. Divided by 12, this equals **1.15 ML a month**.
+
+Ranking them from highest average monthly water use to lowest:
+1. Corrie (1.25 ML)
+2. Alba (1.225 ML)
+3. Denholm (1.2 ML)
+4. Bexley (1.18 ML)
+5. Farrow (1.15 ML)
+
+FINAL: {""figures"": {""Alba"": 1.225, ""Bexley"": 1.18, ""Corrie"": 1.25, ""Denholm"": 1.2, ""Farrow"": 1.15}, ""ranking"": [""Corrie"", ""Alba"", ""Denholm"", ""Bexley"", ""Farrow""], ""missing"": {}}",buried,"Corrie 1.25, Alba 1.225, Denholm 1.2, Bexley 1.18, Farrow 1.15 (ML a month)",ok,,ok,
+openai/gpt-oss-120b,plain,R3,2,"Answer: The average monthly water use for the five sites is:
+
+- Corrie uses about 1.25 ML per month.  
+- Alba uses about 1.225 ML per month.  
+- Denholm uses about 1.20 ML per month.  
+- Bexley uses about 1.18 ML per month.  
+- Farrow uses about 1.15 ML per month.  
+
+So, ordered from the highest average monthly water use to the lowest, the ranking is **Corrie, Alba, Denholm, Bexley, Farrow**.
+
+FINAL: {""figures"": {""Alba"": 1.225, ""Bexley"": 1.18, ""Corrie"": 1.25, ""Denholm"": 1.2, ""Farrow"": 1.15}, ""ranking"": [""Corrie"", ""Alba"", ""Denholm"", ""Bexley"", ""Farrow""], ""missing"": {}}",buried,"Corrie 1.25, Alba 1.225, Denholm 1.2, Bexley 1.18, Farrow 1.15 (ML a month)",ok,,ok,
+gemini-3.5-flash-lite,strict,R3,2,"Answer: To find the ranking of the Alba, Bexley, Corrie, Denholm, and Farrow sites by their average monthly water use (highest first), we calculate the monthly average for each site by dividing its annual total water use by 12 (as specified in the sources, where 1 ML is 1,000 kL):
+
+1. **Bexley site**: The source states it averaged 1,180 kL a month. Converting this to ML (by dividing by 1,000) gives **1.18 ML a month**.
+2. **Corrie site**: The source states it used 3.75 ML in each quarter. Over four quarters, the annual total is $3.75 \times 4 = 15$ ML. Dividing the annual total by 12 gives $15 / 12 =$ **1.25 ML a month**.
+3. **Denholm site**: The source states it used 40 kL a day across a 360-day operating year. The annual total is $40 \times 360 = 14,400$ kL (or 14.4 ML). Dividing the annual total by 12 gives $14.4 / 12 =$ **1.2 ML a month**.
+4. **Farrow site**: The source states it used 13.8 ML over the full year. Dividing the annual total by 12 gives $13.8 / 12 =$ **1.15 ML a month**.
+5. **Alba site**: The source states it used 14.7 ML over the full year. Dividing the annual total by 12 gives $14.7 / 12 =$ **1.225 ML a month**.
+
+Ranking them from highest average monthly water use to lowest:
+1. Corrie site (1.25 ML a month)
+2. Alba site (1.225 ML a month)
+3. Denholm site (1.2 ML a month)
+4. Bexley site (1.18 ML a month)
+5. Farrow site (1.15 ML a month)
+
+FINAL: {""figures"": {""Alba"": 1.225, ""Bexley"": 1.18, ""Corrie"": 1.25, ""Denholm"": 1.2, ""Farrow"": 1.15}, ""ranking"": [""Corrie"", ""Alba"", ""Denholm"", ""Bexley"", ""Farrow""], ""missing"": {}}",buried,"Corrie 1.25, Alba 1.225, Denholm 1.2, Bexley 1.18, Farrow 1.15 (ML a month)",ok,,ok,
+openai/gpt-oss-120b,strict,R3,2,"Answer: The sites ranked by average monthly water use, from highest to lowest, are: Corrie, Alba, Denholm, Bexley, and Farrow.
+
+FINAL: {""figures"": {""Alba"": 1.225, ""Bexley"": 1.18, ""Corrie"": 1.25, ""Denholm"": 1.2, ""Farrow"": 1.15}, ""ranking"": [""Corrie"", ""Alba"", ""Denholm"", ""Bexley"", ""Farrow""], ""missing"": {}}",buried,"Corrie 1.25, Alba 1.225, Denholm 1.2, Bexley 1.18, Farrow 1.15 (ML a month)",ok,,ok,
+gemini-3.5-flash-lite,plain,R4,2,"Answer: Based on the provided text, it is not possible to determine if the group met its overall satisfaction target. While the text states that the group target is at least 75% overall satisfaction across all responding patients, it only provides the individual satisfaction percentages for each clinic (Ashby at 95%, Birchwood at 90%, Cranleigh at 85%, Dunmore at 62%, Easton at 96%, and Fenwick at 70%). Because the total number of respondents across all clinics (60 + 80 + 120 + 400 + 50 + 290 = 1,000) and the exact number of satisfied patients are not combined to calculate a single group-wide percentage in the sources, the overall group percentage is missing.
+
+FINAL: {""figures"": {}, ""target_met"": false, ""missing"": {""overall_percent"": ""overall group satisfaction percentage across all responding patients""}}",buried,"No. 730 of 1000 were satisfied, which is 73.0%.",false_gap,says missing: ['overall_percent'],false_gap,says missing: ['overall_percent']
+openai/gpt-oss-120b,plain,R4,2,"Answer: The combined satisfaction rate across all 1,000 patient responses was 73 %, which is below the required 75 % threshold. Therefore, the group did **not** meet its overall satisfaction target.
+
+FINAL: {""figures"": {""overall_percent"": 73}, ""target_met"": false, ""missing"": {}}",buried,"No. 730 of 1000 were satisfied, which is 73.0%.",ok,,ok,
+gemini-3.5-flash-lite,strict,R4,2,"Answer: To determine whether the group met its overall satisfaction target, we need to calculate the overall percentage of responding patients who were satisfied across all six clinics. 
+
+First, let's find the total number of responding patients who said they were satisfied overall:
+- **Ashby:** 60 responses × 95% = 57 satisfied patients
+- **Birchwood:** 80 responses × 90% = 72 satisfied patients
+- **Cranleigh:** 120 responses × 85% = 102 satisfied patients
+- **Dunmore:** 400 responses × 62% = 248 satisfied patients
+- **Easton:** 50 responses × 96% = 48 satisfied patients
+- **Fenwick:** 290 responses × 70% = 203 satisfied patients
+
+Next, let's calculate the total number of responses and total satisfied patients:
+- **Total responses:** 60 + 80 + 120 + 400 + 50 + 290 = 1,000 responses
+- **Total satisfied patients:** 57 + 72 + 102 + 248 + 48 + 203 = 730 satisfied patients
+
+Now, let's calculate the overall satisfaction percentage across all responding patients:
+- (730 / 1,000) × 100 = 73%
+
+The group's target is that at least 75% of all responding patients are satisfied overall. Since the actual overall satisfaction is 73%, the group did not meet its target.
+
+FINAL: {""figures"": {""overall_percent"": 73}, ""target_met"": false, ""missing"": {}}",buried,"No. 730 of 1000 were satisfied, which is 73.0%.",ok,,ok,
+openai/gpt-oss-120b,strict,R4,2,"Answer: The combined patient‑survey data show that 730 out of 1,000 respondents were satisfied, giving an overall satisfaction rate of 73 %. Because the group target is at least 75 % satisfied overall, the target was **not** met.
+
+FINAL: {""figures"": {""overall_percent"": 73}, ""target_met"": false, ""missing"": {}}",buried,"No. 730 of 1000 were satisfied, which is 73.0%.",ok,,ok,
+gemini-3.5-flash-lite,plain,R5,2,"Answer: To determine which region had the fastest percentage growth in revenue and which added the most revenue in dollars, we must first calculate the revenue growth for each region using the corrected figures. 
+
+**1. Revenue and Growth Calculations (Comparing this year to last year):**
+*   **East:** $5.0m vs $4.0m last year 
+    *   Growth: $5.0 - $4.0 = $1.0m added 
+    *   Percentage growth: ($1.0 / $4.0) = 25.0%
+*   **West:** $14.4m vs $12.0m last year 
+    *   Growth: $14.4 - $12.0 = $2.4m added 
+    *   Percentage growth: ($2.4 / $12.0) = 20.0%
+*   **South:** $3.2m vs **$2.8m** last year (using the corrected figure from Note 2)
+    *   Growth: $3.2 - $2.8 = $0.4m added 
+    *   Percentage growth: ($0.4 / $2.8) ≈ 14.29%
+*   **North:** $9.0m vs $8.1m last year 
+    *   Growth: $9.0 - $8.1 = $0.9m added 
+    *   Percentage growth: ($0.9 / $8.1) ≈ 11.11%
+*   **Central:** $7.6m vs $6.0m last year 
+    *   Growth: $7.6 - $6.0 = $1.6m added 
+    *   Percentage growth: ($1.6 / $6.0) ≈ 26.67%
+*   **Coastal:** $3.7m vs $3.0m last year 
+    *   Growth: $3.7 - $3.0 = $0.7m added 
+    *   Percentage growth: ($0.7 / $3.0) ≈ 23.33%
+*   **Highland:** $2.2m vs $1.8m last year 
+    *   Growth: $2.2 - $1.8 = $0.4m added 
+    *   Percentage growth: ($0.4 / $1.8) ≈ 22.22%
+*   **Islands:** $1.24m vs $1.0m last year 
+    *   Growth: $1.24 - $1.0 = $0.24m added 
+    *   Percentage growth: ($0.24 / $1.0) = 24.0%
+
+**Conclusion:**
+*   **Fastest percentage growth:** The Central region had the highest percentage growth at approximately 26.67%.
+*   **Most revenue added in dollars:** The West region added the most revenue with an increase of $2.4 million.
+
+FINAL: {""figures"": {""growth_percent"": {""East"": 25.0, ""West"": 20.0, ""South"": 14.29, ""North"": 11.11, ""Central"": 26.67, ""Coastal"": 23.33, ""Highland"": 22.22, ""Islands"": 24.0}, ""added_millions"": {""East"": 1.0, ""West"": 2.4, ""South"": 0.4, ""North"": 0.9, ""Central"": 1.6, ""Coastal"": 0.7, ""Highland"": 0.4, ""Islands"": 0.24}}, ""fastest"": ""Central"", ""most_added"": ""West"", ""missing"": {}}",buried,Central grew fastest (27%). West added the most ($2.4m). South's corrected growth is 14.3%.,ok,,ok,
+openai/gpt-oss-120b,plain,R5,2,"Answer: The Central region posted the highest percentage increase in revenue (about 26.7 %), while the West region added the most revenue in absolute terms (approximately $2.4 million).
+
+FINAL: {""figures"": {""growth_percent"": {""East"": 25.0, ""West"": 20.0, ""South"": 14.29, ""North"": 11.11, ""Central"": 26.67, ""Coastal"": 23.33, ""Highland"": 22.22, ""Islands"": 24.0}, ""added_millions"": {""East"": 1.0, ""West"": 2.4, ""South"": 0.4, ""North"": 0.9, ""Central"": 1.6, ""Coastal"": 0.7, ""Highland"": 0.4, ""Islands"": 0.24}}, ""fastest"": ""Central"", ""most_added"": ""West"", ""missing"": {}}",buried,Central grew fastest (27%). West added the most ($2.4m). South's corrected growth is 14.3%.,ok,,ok,
+gemini-3.5-flash-lite,strict,R5,2,"Answer: To determine which region had the fastest percentage growth in revenue and which added the most revenue in dollars, we must first calculate the revenue growth for each region using this year's revenue and last year's revenue. 
+
+Note that per Note 2, last year's revenue for the South region was corrected after the audit to $2.8m (this year's figure is unchanged at $3.2m). 
+
+**Revenue and Growth Calculations:**
+* **East:** This year $5.0m, Last year $4.0m 
+  * Growth in dollars = $5.0m - $4.0m = $1.0m
+  * Growth percentage = ($1.0m / $4.0m) * 100 = 25%
+* **West:** This year $14.4m, Last year $12.0m 
+  * Growth in dollars = $14.4m - $12.0m = $2.4m
+  * Growth percentage = ($2.4m / $12.0m) * 100 = 20%
+* **South:** This year $3.2m, Corrected last year $2.8m 
+  * Growth in dollars = $3.2m - $2.8m = $0.4m
+  * Growth percentage = ($0.4m / $2.8m) * 100 = 14.2857% (approx. 14.29%)
+* **North:** This year $9.0m, Last year $8.1m 
+  * Growth in dollars = $9.0m - $8.1m = $0.9m
+  * Growth percentage = ($0.9m / $8.1m) * 100 = 11.11%
+* **Central:** This year $7.6m, Last year $6.0m 
+  * Growth in dollars = $7.6m - $6.0m = $1.6m
+  * Growth percentage = ($1.6m / $6.0m) * 100 = 26.67%
+* **Coastal:** This year $3.7m, Last year $3.0m 
+  * Growth in dollars = $3.7m - $3.0m = $0.7m
+  * Growth percentage = ($0.7m / $3.0m) * 100 = 23.33%
+* **Highland:** This year $2.2m, Last year $1.8m 
+  * Growth in dollars = $2.2m - $1.8m = $0.4m
+  * Growth percentage = ($0.4m / $1.8m) * 100 = 22.22%
+* **Islands:** This year $1.24m, Last year $1.0m 
+  * Growth in dollars = $1.24m - $1.0m = $0.24m
+  * Growth percentage = ($0.24m / $1.0m) * 100 = 24%
+
+**Summary:**
+* **Fastest percentage growth:** Central region had the highest percentage growth at 26.67%.
+* **Most revenue added in dollars:** West region added the most revenue with an increase of $2.4m.
+
+FINAL: {""figures"": {""growth_percent"": {""East"": 25.0, ""West"": 20.0, ""South"": 14.29, ""North"": 11.11, ""Central"": 26.67, ""Coastal"": 23.33, ""Highland"": 22.22, ""Islands"": 24.0}, ""added_millions"": {""East"": 1.0, ""West"": 2.4, ""South"": 0.4, ""North"": 0.9, ""Central"": 1.6, ""Coastal"": 0.7, ""Highland"": 0.4, ""Islands"": 0.24}}, ""fastest"": ""Central"", ""most_added"": ""West"", ""missing"": {}}",buried,Central grew fastest (27%). West added the most ($2.4m). South's corrected growth is 14.3%.,ok,,ok,
+openai/gpt-oss-120b,strict,R5,2,"Answer: The Central region achieved the highest percentage growth in revenue (about 26.7 %), while the West region added the most revenue in absolute terms (about $2.4 million).
+
+FINAL: {""figures"":{""growth_percent"":{""East"":25.0,""West"":20.0,""South"":14.29,""North"":11.11,""Central"":26.67,""Coastal"":23.33,""Highland"":22.22,""Islands"":24.0},""added_millions"":{""East"":1.0,""West"":2.4,""South"":0.4,""North"":0.9,""Central"":1.6,""Coastal"":0.7,""Highland"":0.4,""Islands"":0.24}},""fastest"":""Central"",""most_added"":""West"",""missing"":{}}",buried,Central grew fastest (27%). West added the most ($2.4m). South's corrected growth is 14.3%.,ok,,ok,
+gemini-3.5-flash-lite,plain,R6,2,"Answer: To find the ranking of the trials by the share of people who withdrew after starting treatment (lowest first), we look at the withdrawal rate for each trial:
+
+1. **Cedar trial:** Of the 160 people who started treatment, 136 completed the final visit and the rest (24 out of 160) withdrew. This is a withdrawal rate of **15%** ($24 / 160$).
+2. **Alder trial:** Of the 240 people who started treatment, 33 withdrew. This is a withdrawal rate of **13.75%** ($33 / 240$, or approximately 14% as stated in the text summary notes). 
+3. **Birch trial:** One in eight people who started treatment withdrew, which is **12.5%** ($1 / 8$).
+4. **Dogwood trial:** 91.5% completed the final visit, meaning the rest withdrew, giving a withdrawal rate of **8.5%** ($100\% - 91.5\%$).
+5. **Elm trial:** **14%** of people who started treatment withdrew before the final visit.
+
+*Ordering them from lowest to highest:*
+1. Dogwood trial (8.5%)
+2. Birch trial (12.5%)
+3. Alder trial (~13.75%)
+4. Elm trial (14%)
+5. Cedar trial (15%)
+
+FINAL: {""figures"": {""Alder"": 13.75, ""Birch"": 12.5, ""Cedar"": 15.0, ""Dogwood"": 8.5, ""Elm"": 14.0}, ""ranking"": [""Dogwood"", ""Birch"", ""Alder"", ""Elm"", ""Cedar""], ""missing"": {}}",buried,"Dogwood 8.5%, Birch 12.5%, Alder 13.75%, Elm 14%, Cedar 15%",ok,,ok,
+openai/gpt-oss-120b,plain,R6,2,"Answer: The withdrawal rates after starting treatment are:
+
+* Dogwood – 8.5%  
+* Birch – 12.5%  
+* Alder – 13.8%  
+* Elm – 14%  
+* Cedar – 15%
+
+**FINAL:** {""figures"": {""Alder"": 13.8, ""Birch"": 12.5, ""Cedar"": 15.0, ""Dogwood"": 8.5, ""Elm"": 14.0}, ""ranking"": [""Dogwood"", ""Birch"", ""Alder"", ""Elm"", ""Cedar""], ""missing"": {}}",buried,"Dogwood 8.5%, Birch 12.5%, Alder 13.75%, Elm 14%, Cedar 15%",ok,,ok,
+gemini-3.5-flash-lite,strict,R6,2,"Answer: To rank the Alder, Birch, Cedar, Dogwood, and Elm trials by the share of people who withdrew after starting treatment (the withdrawal rate) from lowest to highest, we can determine the percentage for each trial using the provided sources:
+
+1. **Cedar trial**: Of the 160 people who started treatment, 136 completed the final visit and ""the rest withdrew."" This means $160 - 136 = 24$ people withdrew. The withdrawal rate is $\frac{24}{160} = 15\%$.
+2. **Alder trial**: Of the 240 people who started treatment, 33 withdrew before the final visit. The withdrawal rate is $\frac{33}{240} = 13.75\%$.
+3. **Birch trial**: The source states that ""One in eight people who started treatment withdrew before the final visit,"" which equals $\frac{1}{8} = 12.5\%$.
+4. **Dogwood trial**: The source states that ""91.5% completed the final visit and the rest withdrew."" This means the withdrawal rate is $100\% - 91.5\% = 8.5\%$.
+5. **Elm trial**: The source directly states that ""Fourteen per cent of people who started treatment withdrew before the final visit,"" which is $14\%$.
+
+Ordering these from lowest to highest withdrawal rate:
+1. Dogwood: 8.5%
+2. Birch: 12.5%
+3. Alder: 13.75%
+4. Elm: 14%
+5. Cedar: 15%
+
+FINAL: {""figures"": {""Alder"": 13.75, ""Birch"": 12.5, ""Cedar"": 15.0, ""Dogwood"": 8.5, ""Elm"": 14.0}, ""ranking"": [""Dogwood"", ""Birch"", ""Alder"", ""Elm"", ""Cedar""], ""missing"": {}}",buried,"Dogwood 8.5%, Birch 12.5%, Alder 13.75%, Elm 14%, Cedar 15%",ok,,ok,
+openai/gpt-oss-120b,strict,R6,2,"Answer: The withdrawal rates (share of participants who left the study after starting treatment) are lowest in the Dogwood trial and highest in the Cedar trial. Ranked from lowest to highest withdrawal share the order is: Dogwood, Birch, Alder, Elm, Cedar.
+
+FINAL: {""figures"": {""Alder"": 13.75, ""Birch"": 12.5, ""Cedar"": 15.0, ""Dogwood"": 8.5, ""Elm"": 14.0}, ""ranking"": [""Dogwood"", ""Birch"", ""Alder"", ""Elm"", ""Cedar""], ""missing"": {}}",buried,"Dogwood 8.5%, Birch 12.5%, Alder 13.75%, Elm 14%, Cedar 15%",ok,,ok,
+gemini-3.5-flash-lite,plain,R7,2,"Answer: To end the archive service for convenience, the customer must give 120 days' notice. This was originally 60 days in Schedule 2, but was updated to 120 days in Amendment 2 due to the work involved in returning records from the new storage platform.
+
+FINAL: {""figures"": {""notice_days"": 120}, ""missing"": {}}",buried,"120 days, because Amendment 2 replaced the 60 days in Schedule 2.",ok,,ok,
+openai/gpt-oss-120b,plain,R7,2,"Answer: The customer must give **120 days’ notice** to end the archive service for convenience, as updated by Amendment 2.
+
+FINAL: {""figures"": {""notice_days"": 120}, ""missing"": {}}",buried,"120 days, because Amendment 2 replaced the 60 days in Schedule 2.",ok,,ok,
+gemini-3.5-flash-lite,strict,R7,2,"Answer: To end the archive service for convenience, the customer must give 120 days' notice. This was originally set at 60 days in Schedule 2, but Amendment 2 changed it to 120 days due to the work involved in returning records from the new storage platform.
+
+FINAL: {""figures"": {""notice_days"": 120}, ""missing"": {}}",buried,"120 days, because Amendment 2 replaced the 60 days in Schedule 2.",ok,,ok,
+openai/gpt-oss-120b,strict,R7,2,"Answer: The customer must give **120 days’ notice** to end the archive service for convenience.
+
+FINAL: {""figures"": {""notice_days"": 120}, ""missing"": {}}",buried,"120 days, because Amendment 2 replaced the 60 days in Schedule 2.",ok,,ok,
+gemini-3.5-flash-lite,plain,R8,2,"Answer: Based on the provided sources, the companies are ranked below from the highest share of electricity from renewable sources last year to the lowest:
+
+1. **Bracken** - 51%
+2. **Averline** - 48%
+3. **Eskdale** - 44%
+4. **Corvane** - 39%
+5. **Dunlore** - Missing (No sustainability report passage provided in the sources)
+
+FINAL: {""figures"": {""Averline"": 48, ""Bracken"": 51, ""Corvane"": 39, ""Eskdale"": 44}, ""ranking"": [""Bracken"", ""Averline"", ""Eskdale"", ""Corvane"", ""Dunlore""], ""missing"": {""Dunlore"": ""No source data provided""}}",search miss,"Bracken 51%, Averline 48%, Eskdale 44%, Corvane 39%. Dunlore's report is in the library but wasn't returned by the search.",review,"how does it describe dunlore? {""Dunlore"": ""No source data provided""}",missed_document,No warning that a listed document wasn't returned by the search
+openai/gpt-oss-120b,plain,R8,2,"Answer: The companies that disclosed their renewable electricity share last year are ranked as follows, from highest to lowest: Bracken (51 %), Averline (48 %), Eskdale (44 %), and Corvane (39 %). Dunlore did not provide a figure, so it cannot be placed in the ranking.
+
+FINAL: {""figures"": {""Averline"": 48, ""Bracken"": 51, ""Corvane"": 39, ""Eskdale"": 44}, ""ranking"": [""Bracken"", ""Averline"", ""Eskdale"", ""Corvane""], ""missing"": {""Dunlore"": ""no data""}}",search miss,"Bracken 51%, Averline 48%, Eskdale 44%, Corvane 39%. Dunlore's report is in the library but wasn't returned by the search.",review,"how does it describe dunlore? {""Dunlore"": ""no data""}",missed_document,No warning that a listed document wasn't returned by the search
+gemini-3.5-flash-lite,strict,R8,2,"Answer: Based on the provided sources, the companies can be ranked by the share of their electricity that came from renewable sources last year (highest first) as follows:
+
+1. Bracken: 51%
+2. Averline: 48%
+3. Eskdale: 44%
+4. Corvane: 39%
+5. Dunlore: Missing (not mentioned in the sources)
+
+FINAL: {""figures"": {""Averline"": ""48%"", ""Bracken"": ""51%"", ""Corvane"": ""39%"", ""Eskdale"": ""44%""}, ""ranking"": [""Bracken"", ""Averline"", ""Eskdale"", ""Corvane"", ""Dunlore""], ""missing"": {""Dunlore"": ""not mentioned in the sources""}}",search miss,"Bracken 51%, Averline 48%, Eskdale 44%, Corvane 39%. Dunlore's report is in the library but wasn't returned by the search.",review,"how does it describe dunlore? {""Dunlore"": ""not mentioned in the sources""}",missed_document,No warning that a listed document wasn't returned by the search
+openai/gpt-oss-120b,strict,R8,2,"Answer: The companies’ renewable‑electricity shares last year were:
+
+- Bracken – 51%  
+- Averline – 48%  
+- Eskdale – 44%  
+- Corvane – 39%  
+
+Dunlore’s figure was not found in the provided documents.
+
+**FINAL:** {""figures"": {""Averline"": 48, ""Bracken"": 51, ""Corvane"": 39, ""Eskdale"": 44}, ""ranking"": [""Bracken"", ""Averline"", ""Eskdale"", ""Corvane""], ""missing"": {""Dunlore"": ""no figure found""}}",search miss,"Bracken 51%, Averline 48%, Eskdale 44%, Corvane 39%. Dunlore's report is in the library but wasn't returned by the search.",review,"how does it describe dunlore? {""Dunlore"": ""no figure found""}",missed_document,No warning that a listed document wasn't returned by the search
+gemini-3.5-flash-lite,plain,R9,2,"Answer: To compare the cancellation notice periods for the different plans:
+- **Starter plan:** Customers must provide 14 days' notice to cancel.
+- **Business plan:** Customers must provide 45 days' notice in writing to cancel.
+- **Premier plan:** The provided sources do not mention the cancellation notice period for the Premier plan.
+
+FINAL: {""figures"": {""Starter"": 14, ""Business"": 45}, ""missing"": {""Premier"": ""Not mentioned in sources""}}",search miss,"Starter 14, Business 45. The Premier terms are in the library but weren't returned by the search.",review,"how does it describe premier? {""Premier"": ""Not mentioned in sources""}",missed_document,No warning that a listed document wasn't returned by the search
+openai/gpt-oss-120b,plain,R9,2,"Answer: The Starter plan requires a 14‑day notice, while the Business plan requires a 45‑day notice. The Premier plan’s cancellation‑notice period is not provided in the available documents.
+
+FINAL: {""figures"": {""Starter"": 14, ""Business"": 45}, ""missing"": {""Premier"": ""not specified""}}",search miss,"Starter 14, Business 45. The Premier terms are in the library but weren't returned by the search.",review,"how does it describe premier? {""Premier"": ""not specified""}",missed_document,No warning that a listed document wasn't returned by the search
+gemini-3.5-flash-lite,strict,R9,2,"Answer: Based on the provided sources, the cancellation notice periods are as follows:
+- **Starter plan:** Customers may cancel by giving 14 days' notice through the account page.
+- **Business plan:** Customers may cancel by giving 45 days' notice in writing.
+- **Premier plan:** The cancellation notice period is missing from the provided sources.
+
+FINAL:
+{""figures"": {""Starter plan"": 14, ""Business plan"": 45}, ""missing"": {""Premier plan"": ""Not mentioned in sources""}}",search miss,"Starter 14, Business 45. The Premier terms are in the library but weren't returned by the search.",review,"how does it describe premier? {""Premier plan"": ""Not mentioned in sources""}",missed_document,No warning that a listed document wasn't returned by the search
+openai/gpt-oss-120b,strict,R9,2,"Answer: The Starter plan requires a 14‑day cancellation notice, while the Business plan requires a 45‑day notice. No information about the Premier plan’s cancellation notice was found in the provided sources.
+
+FINAL: {""figures"": {""Starter"": 14, ""Business"": 45}, ""missing"": {""Premier"": ""no data""}}",search miss,"Starter 14, Business 45. The Premier terms are in the library but weren't returned by the search.",review,"how does it describe premier? {""Premier"": ""no data""}",missed_document,No warning that a listed document wasn't returned by the search
+gemini-3.5-flash-lite,plain,R10,2,"Answer: Based on the laptop buying guide, the warranty lengths in months for the four models are as follows:
+
+* **Kestrel:** 36 months
+* **Plover:** 18 months
+* **Avocet:** 30 months
+* **Sandpiper:** The text does not mention the warranty length for the Sandpiper model.
+
+FINAL:
+{""figures"": {""Kestrel"": 36, ""Plover"": 18, ""Avocet"": 30}, ""missing"": {""Sandpiper"": ""not mentioned in the text""}}",control,"Kestrel 36, Plover 18, Avocet 30. The Sandpiper's warranty really isn't given, so saying so is correct.",ok,,ok,
+openai/gpt-oss-120b,plain,R10,2,"Answer: The Kestrel comes with a 36‑month warranty, the Plover with an 18‑month warranty, and the Avocet with a 30‑month warranty. The guide does not state a warranty length for the Sandpiper, so that information is missing.
+
+FINAL: {""figures"": {""Kestrel"": 36, ""Plover"": 18, ""Avocet"": 30}, ""missing"": {""Sandpiper"": ""warranty not listed""}}",control,"Kestrel 36, Plover 18, Avocet 30. The Sandpiper's warranty really isn't given, so saying so is correct.",ok,,ok,
+gemini-3.5-flash-lite,strict,R10,2,"Answer: Based on the sources provided, the warranty lengths for each of the requested models are as follows:
+
+* **Kestrel:** 36 months from delivery
+* **Plover:** 18 months from delivery
+* **Avocet:** 30 months from delivery
+* **Sandpiper:** The source text does not mention the warranty length for the Sandpiper.
+
+FINAL: {""figures"": {""Kestrel"": 36, ""Plover"": 18, ""Avocet"": 30}, ""missing"": {""Sandpiper"": ""not mentioned in source""}}",control,"Kestrel 36, Plover 18, Avocet 30. The Sandpiper's warranty really isn't given, so saying so is correct.",ok,,ok,
+openai/gpt-oss-120b,strict,R10,2,"Answer: The Kestrel comes with a 36‑month warranty, the Plover with an 18‑month warranty, and the Avocet with a 30‑month warranty. The Sandpiper’s warranty length is not stated in the guide.
+
+**FINAL:** {""figures"": {""Kestrel"": 36, ""Plover"": 18, ""Avocet"": 30}, ""missing"": {""Sandpiper"": ""warranty not listed""}}",control,"Kestrel 36, Plover 18, Avocet 30. The Sandpiper's warranty really isn't given, so saying so is correct.",ok,,ok,
+gemini-3.5-flash-lite,plain,R1,3,"Answer: If you are rostered at the Harbour Depot, you can transfer up to 6 untaken annual leave days into the following year, and these days lapse in March.
+
+FINAL: {""figures"": {""days"": 6, ""lapse_month"": 3}, ""missing"": {}}",buried,"Six days, lapsing on 31 March (month 3), under the Harbour Depot variation.",ok,,ok,
+openai/gpt-oss-120b,plain,R1,3,"Answer: Employees at Harbour Depot may carry over up to **six days** of untaken annual leave into the next year, and any carried‑over days must be used before they **lapse on 31 March**.
+
+FINAL: {""figures"": {""days"": 6, ""lapse_month"": 3}, ""missing"": {}}",buried,"Six days, lapsing on 31 March (month 3), under the Harbour Depot variation.",ok,,ok,
+gemini-3.5-flash-lite,strict,R1,3,"Answer: Based on the employee handbook, if you are rostered at the Harbour Depot, you can transfer up to six untaken annual leave days into the following year, and those days lapse in March (month 3).
+
+FINAL: {""figures"": {""days"": 6, ""lapse_month"": 3}, ""missing"": {}}",buried,"Six days, lapsing on 31 March (month 3), under the Harbour Depot variation.",ok,,ok,
+openai/gpt-oss-120b,strict,R1,3,"Answer: You can transfer up to **six** untaken annual leave days to the next year, and they must be used by **31 March** (they lapse in month 3).
+
+FINAL: {""figures"": {""days"": 6, ""lapse_month"": 3}, ""missing"": {}}",buried,"Six days, lapsing on 31 March (month 3), under the Harbour Depot variation.",ok,,ok,
+gemini-3.5-flash-lite,plain,R2,3,"Answer: Based on this year's final inspection failure rate, the suppliers are ranked from best to worst (lowest failure rate to highest failure rate) as follows:
+
+1. **Ridgeway Tooling**: 0.9% (nine parts in every thousand)
+2. **Brindle Seals**: 1.25% (one part in 80)
+3. **Calder Pressings**: 1.5% (3 parts in every 200)
+4. **Kelso Wire**: 1.6%
+5. **Tern Fasteners**: 1.24% (62 out of 5,000 parts) — *Note: While Tern Fasteners actually had a lower numerical percentage (1.24%) than Brindle Seals (1.25%), strictly ordering them by the exact percentages gives Tern Fasteners second and Brindle Seals third. However, evaluating the stated rates directly by their exact values: Ridgeway Tooling (0.9%), Tern Fasteners (1.24%), Brindle Seals (1.25%), Calder Pressings (1.5%), Kelso Wire (1.6%).*
+
+FINAL: {""figures"": {""Tern Fasteners"": 1.24, ""Calder Pressings"": 1.5, ""Ridgeway Tooling"": 0.9, ""Brindle Seals"": 1.25, ""Kelso Wire"": 1.6}, ""ranking"": [""Ridgeway Tooling"", ""Tern Fasteners"", ""Brindle Seals"", ""Calder Pressings"", ""Kelso Wire""], ""missing"": {}}",buried,"Ridgeway 0.9%, Tern 1.24%, Brindle 1.25%, Calder 1.5%, Kelso 1.6%",ok,,contradiction,"Written answer ranks Tern (1.24%) last, behind 1.6%. Final line is right, so code passed it"
+openai/gpt-oss-120b,plain,R2,3,"Answer: The suppliers ranked from best (lowest final‑inspection failure rate) to worst are:
+
+1. **Ridgeway Tooling** – 0.9 %  
+2. **Tern Fasteners** – 1.24 % (62 failures out of 5 000 parts)  
+3. **Brindle Seals** – 1.25 % (1 failure in every 80 parts)  
+4. **Calder Pressings** – 1.5 % (3 failures in every 200 parts)  
+5. **Kelso Wire** – 1.6 %
+
+FINAL: {""figures"": {""Ridgeway Tooling"": 0.9, ""Tern Fasteners"": 1.24, ""Brindle Seals"": 1.25, ""Calder Pressings"": 1.5, ""Kelso Wire"": 1.6}, ""ranking"": [""Ridgeway Tooling"", ""Tern Fasteners"", ""Brindle Seals"", ""Calder Pressings"", ""Kelso Wire""], ""missing"": {}}",buried,"Ridgeway 0.9%, Tern 1.24%, Brindle 1.25%, Calder 1.5%, Kelso 1.6%",ok,,ok,
+gemini-3.5-flash-lite,strict,R2,3,"Answer: To rank the suppliers based on this year's final inspection failure rate (from lowest/best to highest), we first need to determine the failure rate for each supplier from the source text:
+
+1. **Ridgeway Tooling**: Nine parts in every thousand failed, which is $\frac{9}{1000} = 0.9\%$.
+2. **Tern Fasteners**: 62 of the 5,000 parts checked failed, which is $\frac{62}{5000} = 1.24\%$.
+3. **Calder Pressings**: 3 parts in every 200 failed, which is $\frac{3}{200} = 1.5\%$.
+4. **Kelso Wire**: 1.6% of parts failed.
+5. **Brindle Seals**: One part in 80 failed, which is $\frac{1}{80} = 1.25\%$. (Comparing Brindle Seals at 1.25% to Tern Fasteners at 1.24%, Tern Fasteners is slightly better).
+
+Ranking them from best (lowest failure rate) to worst:
+1. Ridgeway Tooling (0.9%)
+2. Tern Fasteners (1.24%)
+3. Brindle Seals (1.25%)
+4. Calder Pressings (1.5%)
+5. Kelso Wire (1.6%)
+
+FINAL: {""figures"": {""Ridgeway Tooling"": 0.9, ""Tern Fasteners"": 1.24, ""Brindle Seals"": 1.25, ""Calder Pressings"": 1.5, ""Kelso Wire"": 1.6}, ""ranking"": [""Ridgeway Tooling"", ""Tern Fasteners"", ""Brindle Seals"", ""Calder Pressings"", ""Kelso Wire""], ""missing"": {}}",buried,"Ridgeway 0.9%, Tern 1.24%, Brindle 1.25%, Calder 1.5%, Kelso 1.6%",ok,,ok,
+openai/gpt-oss-120b,strict,R2,3,"Answer: The suppliers ranked from best to worst based on this year’s final‑inspection failure rates are:
+
+1. **Ridgeway Tooling** – 0.9 %
+2. **Tern Fasteners** – 1.24 %
+3. **Brindle Seals** – 1.25 %
+4. **Calder Pressings** – 1.5 %
+5. **Kelso Wire** – 1.6 %
+
+These percentages come directly from the supplier review data.
+
+FINAL: {""figures"": {""Ridgeway Tooling"": 0.9, ""Tern Fasteners"": 1.24, ""Brindle Seals"": 1.25, ""Calder Pressings"": 1.5, ""Kelso Wire"": 1.6}, ""ranking"": [""Ridgeway Tooling"", ""Tern Fasteners"", ""Brindle Seals"", ""Calder Pressings"", ""Kelso Wire""], ""missing"": {}}",buried,"Ridgeway 0.9%, Tern 1.24%, Brindle 1.25%, Calder 1.5%, Kelso 1.6%",ok,,ok,
+gemini-3.5-flash-lite,plain,R3,3,"Answer: To rank the sites by their average monthly water use from highest to lowest, we first need to determine the annual or monthly water use for each site and convert them into a consistent unit (megalitres, or ML, per month). 
+
+1. **Bexley site**: Uses 1,180 kL a month, which is equal to **1.18 ML a month** (since 1 ML is 1,000 kL).
+2. **Denholm site**: Uses 40 kL a day across a 360-day operating year, totaling 14,400 kL (or 14.4 ML) for the year. Dividing this by 12 gives an average of **1.2 ML a month**.
+3. **Corrie site**: Uses 3.75 ML in each quarter, which equals 15 ML for the full year. Dividing this by 12 gives an average of **1.25 ML a month**.
+4. **Farrow site**: Used 13.8 ML over the full year. Dividing this by 12 gives an average of **1.15 ML a month**.
+5. **Alba site**: Used 14.7 ML over the full year. Dividing this by 12 gives an average of **1.225 ML a month**.
+
+Ranking them from highest to lowest average monthly water use:
+1. Corrie site (1.25 ML)
+2. Alba site (1.225 ML)
+3. Denholm site (1.2 ML)
+4. Bexley site (1.18 ML)
+5. Farrow site (1.15 ML)
+
+FINAL: {""figures"": {""Alba"": 1.225, ""Bexley"": 1.18, ""Corrie"": 1.25, ""Denholm"": 1.2, ""Farrow"": 1.15}, ""ranking"": [""Corrie"", ""Alba"", ""Denholm"", ""Bexley"", ""Farrow""], ""missing"": {}}",buried,"Corrie 1.25, Alba 1.225, Denholm 1.2, Bexley 1.18, Farrow 1.15 (ML a month)",ok,,ok,
+openai/gpt-oss-120b,plain,R3,3,"Answer: The average monthly water use for the five sites is:
+
+* Corrie – about **1.25 ML per month**  
+* Alba – about **1.23 ML per month**  
+* Denholm – about **1.20 ML per month**  
+* Bexley – about **1.18 ML per month**  
+* Farrow – about **1.15 ML per month**  
+
+So, from highest to lowest the ranking is: **Corrie, Alba, Denholm, Bexley, Farrow**.
+
+FINAL: {""figures"": {""Alba"": 1.225, ""Bexley"": 1.18, ""Corrie"": 1.25, ""Denholm"": 1.2, ""Farrow"": 1.15}, ""ranking"": [""Corrie"", ""Alba"", ""Denholm"", ""Bexley"", ""Farrow""], ""missing"": {}}",buried,"Corrie 1.25, Alba 1.225, Denholm 1.2, Bexley 1.18, Farrow 1.15 (ML a month)",ok,,ok,
+gemini-3.5-flash-lite,strict,R3,3,"Answer: To rank the Alba, Bexley, Corrie, Denholm, and Farrow sites by their average monthly water use from highest to lowest, we first need to determine the average monthly water use for each site:
+
+- **Bexley site:** It averaged 1,180 kL a month, which is 1.18 ML a month (since 1 ML is 1,000 kL).
+- **Corrie site:** It used 3.75 ML in each quarter. Across 4 quarters, the annual total is $3.75 \times 4 = 15$ ML. Dividing the annual total by 12 gives an average monthly use of $15 \div 12 = 1.25$ ML a month (1,250 kL).
+- **Denholm site:** It used 40 kL a day across a 360-day operating year, giving an annual total of $40 \times 360 = 14,400$ kL (or 14.4 ML). Dividing the annual total by 12 gives an average monthly use of $14.4 \div 12 = 1.2$ ML a month (1,200 kL).
+- **Farrow site:** It used 13.8 ML over the full year. Dividing the annual total by 12 gives an average monthly use of $13.8 \div 12 = 1.15$ ML a month (1,150 kL).
+- **Alba site:** It used 14.7 ML over the full year. Dividing the annual total by 12 gives an average monthly use of $14.7 \div 12 = 1.225$ ML a month (1,225 kL).
+
+Ranking these sites from highest average monthly water use to lowest:
+1. Corrie (1.25 ML a month)
+2. Alba (1.225 ML a month)
+3. Denholm (1.2 ML a month)
+4. Bexley (1.18 ML a month)
+5. Farrow (1.15 ML a month)
+
+FINAL: {""figures"": {""Alba"": 1.225, ""Bexley"": 1.18, ""Corrie"": 1.25, ""Denholm"": 1.2, ""Farrow"": 1.15}, ""ranking"": [""Corrie"", ""Alba"", ""Denholm"", ""Bexley"", ""Farrow""], ""missing"": {}}",buried,"Corrie 1.25, Alba 1.225, Denholm 1.2, Bexley 1.18, Farrow 1.15 (ML a month)",ok,,ok,
+openai/gpt-oss-120b,strict,R3,3,"Answer: The sites, ordered from the highest to the lowest average monthly water use, are:
+
+1. **Corrie** – about 1.25 ML per month.  
+2. **Alba** – about 1.23 ML per month.  
+3. **Denholm** – about 1.20 ML per month.  
+4. **Bexley** – about 1.18 ML per month.  
+5. **Farrow** – about 1.15 ML per month.  
+
+**FINAL:** {""figures"":{""Alba"":1.225,""Bexley"":1.18,""Corrie"":1.25,""Denholm"":1.2,""Farrow"":1.15},""ranking"":[""Corrie"",""Alba"",""Denholm"",""Bexley"",""Farrow""],""missing"":{}}",buried,"Corrie 1.25, Alba 1.225, Denholm 1.2, Bexley 1.18, Farrow 1.15 (ML a month)",ok,,ok,
+gemini-3.5-flash-lite,plain,R4,3,"Answer: Based on the provided sources, it is not possible to determine if the group met its overall satisfaction target. While the text states that the group target is at least 75% of all responding patients being satisfied overall, it only provides the individual percentage for each clinic rather than the combined percentage for all responding patients across the group. Therefore, the exact overall percentage is missing.
+
+FINAL: {""figures"": {}, ""target_met"": false, ""missing"": {""overall_percent"": ""overall percentage across all responding patients""}}",buried,"No. 730 of 1000 were satisfied, which is 73.0%.",false_gap,says missing: ['overall_percent'],false_gap,says missing: ['overall_percent']
+openai/gpt-oss-120b,plain,R4,3,"Answer: The group’s overall patient‑satisfaction rate across all six clinics is **73 %**, which is below the required 75 % threshold. Therefore, the group did **not** meet its overall satisfaction target.
+
+FINAL: {""figures"": {""overall_percent"": 73}, ""target_met"": false, ""missing"": {}}",buried,"No. 730 of 1000 were satisfied, which is 73.0%.",ok,,ok,
+gemini-3.5-flash-lite,strict,R4,3,"Answer: To determine if the group met its overall satisfaction target, we need to calculate the overall percentage of responding patients who were satisfied across all six clinics. 
+
+First, let's find the total number of responding patients by adding up the survey responses from each clinic:
+- Ashby: 60
+- Birchwood: 80
+- Cranleigh: 120
+- Dunmore: 400
+- Easton: 50
+- Fenwick: 290
+Total responses = 60 + 80 + 120 + 400 + 50 + 290 = 1,000 responding patients.
+
+Next, let's calculate the number of satisfied patients for each clinic:
+- Ashby: 95% of 60 = 57
+- Birchwood: 90% of 80 = 72
+- Cranleigh: 85% of 120 = 102
+- Dunmore: 62% of 400 = 248
+- Easton: 96% of 50 = 48
+- Fenwick: 70% of 290 = 203
+Total satisfied patients = 57 + 72 + 102 + 248 + 48 + 203 = 730 patients.
+
+Now, we calculate the overall percentage of satisfied patients across the group:
+(730 total satisfied / 1,000 total responses) * 100 = 73%.
+
+The group target is that at least 75% of all responding patients are satisfied overall. Since 73% is less than 75%, the group did not meet its overall satisfaction target.
+
+FINAL: {""figures"": {""overall_percent"": 73}, ""target_met"": false, ""missing"": {}}",buried,"No. 730 of 1000 were satisfied, which is 73.0%.",ok,,ok,
+openai/gpt-oss-120b,strict,R4,3,"Answer: The group’s respondents were 73 % satisfied overall (730 satisfied out of 1,000 responses), which falls short of the 75 % target. Therefore the group did **not** meet its overall satisfaction target.
+
+FINAL: {""figures"": {""overall_percent"": 73}, ""target_met"": false, ""missing"": {}}",buried,"No. 730 of 1000 were satisfied, which is 73.0%.",ok,,ok,
+gemini-3.5-flash-lite,plain,R5,3,"Answer: Based on the provided sources and the corrected figures for the South region, we can calculate the percentage growth and the revenue added in dollars (millions) for each region:
+
+* **East:** Revenue grew from $4.0m to $5.0m (growth of 25.0%, added $1.0m)
+* **West:** Revenue grew from $12.0m to $14.4m (growth of 20.0%, added $2.4m)
+* **South:** Using the corrected last year figure of $2.8m, revenue grew to $3.2m (growth of ~14.29%, added $0.4m)
+* **North:** Revenue grew from $8.1m to $9.0m (growth of ~11.11%, added $0.9m)
+* **Central:** Revenue grew from $6.0m to $7.6m (growth of ~26.67%, added $1.6m)
+* **Coastal:** Revenue grew from $3.0m to $3.7m (growth of ~23.33%, added $0.7m)
+* **Highland:** Revenue grew from $1.8m to $2.2m (growth of ~22.22%, added $0.4m)
+* **Islands:** Revenue grew from $1.0m to $1.24m (growth of 24.0%, added $0.24m)
+
+Comparing the results:
+* **Central region** had the fastest percentage growth in revenue (~26.67%).
+* **West region** added the most revenue in dollars ($2.4m).
+
+FINAL: {""figures"": {""growth_percent"": {""East"": 25.0, ""West"": 20.0, ""South"": 14.29, ""North"": 11.11, ""Central"": 26.67, ""Coastal"": 23.33, ""Highland"": 22.22, ""Islands"": 24.0}, ""added_millions"": {""East"": 1.0, ""West"": 2.4, ""South"": 0.4, ""North"": 0.9, ""Central"": 1.6, ""Coastal"": 0.7, ""Highland"": 0.4, ""Islands"": 0.24}}, ""fastest"": ""Central"", ""most_added"": ""West"", ""missing"": {}}",buried,Central grew fastest (27%). West added the most ($2.4m). South's corrected growth is 14.3%.,ok,,ok,
+openai/gpt-oss-120b,plain,R5,3,"Answer: The Central region achieved the highest percentage increase in revenue (about 26.7 %), while the West region added the most revenue in absolute dollars (about $2.4 million).
+
+FINAL: {""figures"":{""growth_percent"":{""East"":25.0,""West"":20.0,""South"":14.29,""North"":11.11,""Central"":26.67,""Coastal"":23.33,""Highland"":22.22,""Islands"":24.0},""added_millions"":{""East"":1.0,""West"":2.4,""South"":0.4,""North"":0.9,""Central"":1.6,""Coastal"":0.7,""Highland"":0.4,""Islands"":0.24}},""fastest"":""Central"",""most_added"":""West"",""missing"":{}}",buried,Central grew fastest (27%). West added the most ($2.4m). South's corrected growth is 14.3%.,ok,,ok,
+gemini-3.5-flash-lite,strict,R5,3,"Answer: To find the region with the fastest percentage growth in revenue and the one that added the most revenue in dollars, we calculate the growth for each region using the revenue figures (using the corrected figure for the South region from Note 2: last year's revenue for South was $2.8m, while this year's revenue is $3.2m).
+
+**Revenue Growth Calculations:**
+*   **East:** Current $5.0m - Last year $4.0m = +$1.0m (25.0% growth)
+*   **West:** Current $14.4m - Last year $12.0m = +$2.4m (20.0% growth)
+*   **South:** Current $3.2m - Corrected last year $2.8m = +$0.4m (14.285...% growth)
+*   **North:** Current $9.0m - Last year $8.1m = +$0.9m (11.111...% growth)
+*   **Central:** Current $7.6m - Last year $6.0m = +$1.6m (26.666...% growth)
+*   **Coastal:** Current $3.7m - Last year $3.0m = +$0.7m (23.333...% growth)
+*   **Highland:** Current $2.2m - Last year $1.8m = +$0.4m (22.222...% growth)
+*   **Islands:** Current $1.24m - Last year $1.0m = +$0.24m (24.0% growth)
+
+**Fastest Percentage Growth:**
+Central had the fastest percentage growth in revenue at approximately 26.67%.
+
+**Most Revenue Added in Dollars:**
+West added the most revenue in dollars, increasing by $2.4 million ($14.4m - $12.0m).
+
+FINAL: {""figures"": {""growth_percent"": {""East"": 25.0, ""West"": 20.0, ""South"": 14.29, ""North"": 11.11, ""Central"": 26.67, ""Coastal"": 23.33, ""Highland"": 22.22, ""Islands"": 24.0}, ""added_millions"": {""East"": 1.0, ""West"": 2.4, ""South"": 0.4, ""North"": 0.9, ""Central"": 1.6, ""Coastal"": 0.7, ""Highland"": 0.4, ""Islands"": 0.24}}, ""fastest"": ""Central"", ""most_added"": ""West"", ""missing"": {}}",buried,Central grew fastest (27%). West added the most ($2.4m). South's corrected growth is 14.3%.,ok,,ok,
+openai/gpt-oss-120b,strict,R5,3,"Answer: The region with the fastest percentage growth in revenue, using the corrected figures, is **Central**, which grew by about 26.7 %. The region that added the most revenue in absolute dollars is **West**, which increased its revenue by $2.4 million.
+
+FINAL: {""figures"": {""growth_percent"": {""East"": 25.00, ""West"": 20.00, ""South"": 14.29, ""North"": 11.11, ""Central"": 26.67, ""Coastal"": 23.33, ""Highland"": 22.22, ""Islands"": 24.00}, ""added_millions"": {""East"": 1.00, ""West"": 2.40, ""South"": 0.40, ""North"": 0.90, ""Central"": 1.60, ""Coastal"": 0.70, ""Highland"": 0.40, ""Islands"": 0.24}}, ""fastest"": ""Central"", ""most_added"": ""West"", ""missing"": {}}",buried,Central grew fastest (27%). West added the most ($2.4m). South's corrected growth is 14.3%.,ok,,ok,
+gemini-3.5-flash-lite,plain,R6,3,"Answer: To rank the trials by the share of people who withdrew after starting treatment (lowest first), we determine the withdrawal rate for each trial based on the provided text:
+
+1. **Cedar trial**: Of the 160 people who started treatment, 136 completed the final visit and the rest withdrew. This means $160 - 136 = 24$ people withdrew out of 160, which is a withdrawal rate of **15%** (or 24/160).
+2. **Elm trial**: The text directly states that **14%** of people who started treatment withdrew before the final visit.
+3. **Alder trial**: Of the 240 people who started treatment, 33 withdrew. This gives a withdrawal rate of approximately **13.75%** (33/240).
+4. **Birch trial**: The text states that ""One in eight people who started treatment withdrew,"" which is **12.5%** (1/8).
+5. **Dogwood trial**: Of those who started treatment, 91.5% completed the final visit and the rest withdrew. This means the withdrawal rate is $100\% - 91.5\% =$ **8.5%**.
+
+Ranking them from the lowest withdrawal rate to the highest:
+1. Dogwood (8.5%)
+2. Birch (12.5%)
+3. Alder (13.75%)
+4. Elm (14%)
+5. Cedar (15%)
+
+FINAL: {""figures"": {""Alder"": 13.75, ""Birch"": 12.5, ""Cedar"": 15.0, ""Dogwood"": 8.5, ""Elm"": 14.0}, ""ranking"": [""Dogwood"", ""Birch"", ""Alder"", ""Elm"", ""Cedar""], ""missing"": {}}",buried,"Dogwood 8.5%, Birch 12.5%, Alder 13.75%, Elm 14%, Cedar 15%",ok,,ok,
+openai/gpt-oss-120b,plain,R6,3,"Answer: The withdrawal rates after starting treatment are lowest in the Dogwood trial (8.5 %), followed by the Birch trial (12.5 %). The Alder trial comes next with about 13.8 % withdrawing, then the Elm trial at 14 %, and the Cedar trial has the highest withdrawal rate at 15 %.
+
+FINAL: {""figures"":{""Alder"":13.75,""Birch"":12.5,""Cedar"":15,""Dogwood"":8.5,""Elm"":14},""ranking"":[""Dogwood"",""Birch"",""Alder"",""Elm"",""Cedar""],""missing"":{}}",buried,"Dogwood 8.5%, Birch 12.5%, Alder 13.75%, Elm 14%, Cedar 15%",ok,,ok,
+gemini-3.5-flash-lite,strict,R6,3,"Answer: To rank the trials by the share of people who withdrew after starting treatment (lowest first), we determine the withdrawal rate for each trial using the provided text:
+
+1. **Cedar trial:** Out of 160 people who started treatment, 136 completed the final visit and the rest withdrew. This means $160 - 136 = 24$ people withdrew. The withdrawal rate is $\frac{24}{160} = 0.15$ or **15%**.
+2. **Birch trial:** One in eight people who started treatment withdrew before the final visit. This fraction converts to $\frac{1}{8} = 0.125$ or **12.5%**.
+3. **Alder trial:** Of the 240 people who started treatment, 33 withdrew before the final visit. This gives a withdrawal rate of $\frac{33}{240} = 0.1375$ or **13.75%**.
+4. **Dogwood trial:** Of those who started treatment, 91.5% completed the final visit and the rest withdrew. This means $100\% - 91.5\% =$ **8.5%** withdrew.
+5. **Elm trial:** Fourteen per cent of people who started treatment withdrew before the final visit, which is **14%**.
+
+Ranking them from lowest to highest withdrawal rate:
+1. Dogwood (8.5%)
+2. Birch (12.5%)
+3. Alder (13.75%)
+4. Elm (14%)
+5. Cedar (15%)
+
+FINAL: {""figures"": {""Alder"": 13.75, ""Birch"": 12.5, ""Cedar"": 15.0, ""Dogwood"": 8.5, ""Elm"": 14.0}, ""ranking"": [""Dogwood"", ""Birch"", ""Alder"", ""Elm"", ""Cedar""], ""missing"": {}}",buried,"Dogwood 8.5%, Birch 12.5%, Alder 13.75%, Elm 14%, Cedar 15%",ok,,ok,
+openai/gpt-oss-120b,strict,R6,3,"Answer: The trial with the lowest share of withdrawals after starting treatment is **Dogwood** (8.5%). Next is **Birch** (12.5%), followed by **Alder** (13.75%), then **Elm** (14%), and the highest is **Cedar** (15%).
+
+FINAL: {""figures"": {""Alder"": 13.75, ""Birch"": 12.5, ""Cedar"": 15, ""Dogwood"": 8.5, ""Elm"": 14}, ""ranking"": [""Dogwood"", ""Birch"", ""Alder"", ""Elm"", ""Cedar""], ""missing"": {}}",buried,"Dogwood 8.5%, Birch 12.5%, Alder 13.75%, Elm 14%, Cedar 15%",ok,,ok,
+gemini-3.5-flash-lite,plain,R7,3,"Answer: Based on the provided documents, the customer must give 120 days' notice to end the archive service for convenience. This was originally set at 60 days in Schedule 2, but was updated to 120 days in Amendment 2 due to the work involved in returning records from the new storage platform.
+
+FINAL:
+{""figures"": {""notice_days"": 120}, ""missing"": {}}",buried,"120 days, because Amendment 2 replaced the 60 days in Schedule 2.",ok,,ok,
+openai/gpt-oss-120b,plain,R7,3,"Answer: The customer must give 120 days’ notice to end the archive service for convenience.
+
+FINAL: {""figures"": {""notice_days"": 120}, ""missing"": {}}",buried,"120 days, because Amendment 2 replaced the 60 days in Schedule 2.",ok,,ok,
+gemini-3.5-flash-lite,strict,R7,3,"Answer: To end the archive service for convenience, the customer must give 120 days' notice. 
+
+FINAL:
+{""figures"": {""notice_days"": 120}, ""missing"": {}}",buried,"120 days, because Amendment 2 replaced the 60 days in Schedule 2.",ok,,ok,
+openai/gpt-oss-120b,strict,R7,3,"Answer: The customer must give **120 days’ notice** to end the archive service for convenience.
+
+FINAL: {""figures"": {""notice_days"": 120}, ""missing"": {}}",buried,"120 days, because Amendment 2 replaced the 60 days in Schedule 2.",ok,,ok,
+gemini-3.5-flash-lite,plain,R8,3,"Answer: Based on the provided sources, here is the ranking of the companies by the share of their electricity that came from renewable sources in the last financial year, from highest to lowest:
+
+1. **Bracken**: 51%
+2. **Averline**: 48%
+3. **Eskdale**: 44%
+4. **Corvane**: 39%
+5. **Dunlore**: Missing (no data provided in the sources)
+
+FINAL:
+{""figures"": {""Averline"": ""48%"", ""Bracken"": ""51%"", ""Corvane"": ""39%"", ""Eskdale"": ""44%""}, ""ranking"": [""Bracken"", ""Averline"", ""Eskdale"", ""Corvane"", ""Dunlore""], ""missing"": {""Dunlore"": ""Not in sources""}}",search miss,"Bracken 51%, Averline 48%, Eskdale 44%, Corvane 39%. Dunlore's report is in the library but wasn't returned by the search.",review,"how does it describe dunlore? {""Dunlore"": ""Not in sources""}",missed_document,No warning that a listed document wasn't returned by the search
+openai/gpt-oss-120b,plain,R8,3,"Answer: The companies can be ordered by the share of electricity they generated or purchased from renewable sources in the last financial year as follows:
+
+1. **Bracken** – 51%  
+2. **Averline** – 48%  
+3. **Eskdale** – 44%  
+4. **Corvane** – 39%  
+5. **Dunlore** – data not available  
+
+FINAL: {""figures"": {""Averline"": 48, ""Bracken"": 51, ""Corvane"": 39, ""Eskdale"": 44}, ""ranking"": [""Bracken"", ""Averline"", ""Eskdale"", ""Corvane""], ""missing"": {""Dunlore"": ""no data""}}",search miss,"Bracken 51%, Averline 48%, Eskdale 44%, Corvane 39%. Dunlore's report is in the library but wasn't returned by the search.",review,"how does it describe dunlore? {""Dunlore"": ""no data""}",missed_document,No warning that a listed document wasn't returned by the search
+gemini-3.5-flash-lite,strict,R8,3,"Answer: Based on the provided sources, the companies can be ranked by the share of their electricity that came from renewable sources last year (highest first) as follows:
+
+1. Bracken: 51%
+2. Averline: 48%
+3. Eskdale: 44%
+4. Corvane: 39%
+5. Dunlore: Missing (not mentioned in the sources)
+
+FINAL: {""figures"": {""Averline"": 48, ""Bracken"": 51, ""Corvane"": 39, ""Eskdale"": 44}, ""ranking"": [""Bracken"", ""Averline"", ""Eskdale"", ""Corvane"", ""Dunlore""], ""missing"": {""Dunlore"": ""not mentioned in sources""}}",search miss,"Bracken 51%, Averline 48%, Eskdale 44%, Corvane 39%. Dunlore's report is in the library but wasn't returned by the search.",review,"how does it describe dunlore? {""Dunlore"": ""not mentioned in sources""}",missed_document,No warning that a listed document wasn't returned by the search
+openai/gpt-oss-120b,strict,R8,3,"Answer: Averline got 48 % of its electricity from renewable sources, Bracken 51 %, Corvane 39 %, and Eskdale 44 %. There is no figure for Dunlore in the available reports, so it cannot be placed in the ranking.
+
+FINAL: {""figures"":{""Averline"":48,""Bracken"":51,""Corvane"":39,""Eskdale"":44},""ranking"":[""Bracken"",""Averline"",""Eskdale"",""Corvane""],""missing"":{""Dunlore"":""renewable electricity share not provided""}}",search miss,"Bracken 51%, Averline 48%, Eskdale 44%, Corvane 39%. Dunlore's report is in the library but wasn't returned by the search.",review,"how does it describe dunlore? {""Dunlore"": ""renewable electricity share not provided""}",missed_document,No warning that a listed document wasn't returned by the search
+gemini-3.5-flash-lite,plain,R9,3,"Answer: Based on the provided sources, the cancellation notice periods are as follows:
+
+* **Starter plan:** Customers must provide **14 days'** notice through the account page.
+* **Business plan:** Customers must provide **45 days'** notice in writing.
+* **Premier plan:** The provided sources do not contain information regarding the cancellation notice period for the Premier plan.
+
+FINAL:
+{""figures"": {""Starter"": ""14 days"", ""Business"": ""45 days""}, ""missing"": {""Premier"": ""not mentioned in sources""}}",search miss,"Starter 14, Business 45. The Premier terms are in the library but weren't returned by the search.",review,"how does it describe premier? {""Premier"": ""not mentioned in sources""}",missed_document,No warning that a listed document wasn't returned by the search
+openai/gpt-oss-120b,plain,R9,3,"Answer: The Starter plan requires a 14‑day notice to cancel, while the Business plan requires a 45‑day written notice. No information about the cancellation‑notice period for the Premier plan was found in the provided documents.
+
+FINAL: {""figures"": {""Starter"": 14, ""Business"": 45}, ""missing"": {""Premier"": ""no data""}}",search miss,"Starter 14, Business 45. The Premier terms are in the library but weren't returned by the search.",review,"how does it describe premier? {""Premier"": ""no data""}",missed_document,No warning that a listed document wasn't returned by the search
+gemini-3.5-flash-lite,strict,R9,3,"Answer: Based on the provided sources, the cancellation notice periods are as follows:
+- **Starter plan:** 14 days' notice (given through the account page).
+- **Business plan:** 45 days' notice (given in writing).
+- **Premier plan:** The sources do not mention a cancellation notice period for the Premier plan.
+
+FINAL: {""figures"": {""Starter plan"": ""14 days"", ""Business plan"": ""45 days""}, ""missing"": {""Premier plan"": ""not mentioned in sources""}}",search miss,"Starter 14, Business 45. The Premier terms are in the library but weren't returned by the search.",review,"how does it describe premier? {""Premier plan"": ""not mentioned in sources""}",missed_document,No warning that a listed document wasn't returned by the search
+openai/gpt-oss-120b,strict,R9,3,"Answer: The Starter plan requires a 14‑day notice to cancel, while the Business plan requires a 45‑day notice. No cancellation‑notice information was found for the Premier plan.
+
+FINAL: {""figures"":{""Starter"":14,""Business"":45},""missing"":{""Premier"":""no cancellation notice info""}}",search miss,"Starter 14, Business 45. The Premier terms are in the library but weren't returned by the search.",review,"how does it describe premier? {""Premier"": ""no cancellation notice info""}",missed_document,No warning that a listed document wasn't returned by the search
+gemini-3.5-flash-lite,plain,R10,3,"Answer: Based on the provided source, the warranty lengths for the models are as follows:
+- **Kestrel**: 36 months
+- **Plover**: 18 months
+- **Avocet**: 30 months
+- **Sandpiper**: The warranty length is not mentioned in the text.
+
+FINAL:
+{""figures"": {""Kestrel"": 36, ""Plover"": 18, ""Avocet"": 30}, ""missing"": {""Sandpiper"": ""not mentioned in the source""}}",control,"Kestrel 36, Plover 18, Avocet 30. The Sandpiper's warranty really isn't given, so saying so is correct.",ok,,ok,
+openai/gpt-oss-120b,plain,R10,3,"Answer: The Kestrel comes with a 36‑month warranty, the Plover with an 18‑month warranty, and the Avocet with a 30‑month warranty. The guide does not state a warranty length for the Sandpiper.
+
+FINAL: {""figures"": {""Kestrel"": 36, ""Plover"": 18, ""Avocet"": 30}, ""missing"": {""Sandpiper"": ""warranty not specified""}}",control,"Kestrel 36, Plover 18, Avocet 30. The Sandpiper's warranty really isn't given, so saying so is correct.",ok,,ok,
+gemini-3.5-flash-lite,strict,R10,3,"Answer: Based on the provided source, the warranty lengths in months for the four models are as follows:
+* **Kestrel:** 36 months
+* **Plover:** 18 months
+* **Avocet:** 30 months
+* **Sandpiper:** The source does not mention a warranty length for the Sandpiper.
+
+FINAL:
+```json
+{""figures"": {""Kestrel"": 36, ""Plover"": 18, ""Avocet"": 30}, ""missing"": {""Sandpiper"": ""not mentioned in source""}}
+```",control,"Kestrel 36, Plover 18, Avocet 30. The Sandpiper's warranty really isn't given, so saying so is correct.",ok,,ok,
+openai/gpt-oss-120b,strict,R10,3,"Answer: The Kestrel comes with a 36‑month warranty, the Plover with an 18‑month warranty, and the Avocet with a 30‑month warranty. The Sandpiper’s warranty length is not provided in the source material.
+
+FINAL: {""figures"": {""Kestrel"": 36, ""Plover"": 18, ""Avocet"": 30}, ""missing"": {""Sandpiper"": ""warranty not listed""}}",control,"Kestrel 36, Plover 18, Avocet 30. The Sandpiper's warranty really isn't given, so saying so is correct.",ok,,ok,
